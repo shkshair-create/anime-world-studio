@@ -1,0 +1,202 @@
+{
+  "batch": 2,
+  "browser": "headless Chromium",
+  "pieces": {
+    "kaito-hero-02": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 365705,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 365705
+        },
+        {
+          "name": "overcast",
+          "bytes": 317564
+        }
+      ],
+      "stats": {
+        "triangles": 28160,
+        "materials": [
+          "MeshPhysicalMaterial",
+          "MeshStandardMaterial",
+          "MeshBasicMaterial"
+        ],
+        "features": [
+          "sheen",
+          "clearcoat"
+        ],
+        "pieceId": "kaito-hero-02",
+        "qaErrors": []
+      },
+      "ms": 79449
+    },
+    "ryu-sports-car-02": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 236479,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 236479
+        },
+        {
+          "name": "overcast",
+          "bytes": 180217
+        }
+      ],
+      "stats": {
+        "triangles": 13488,
+        "materials": [
+          "MeshPhysicalMaterial",
+          "MeshStandardMaterial",
+          "MeshBasicMaterial"
+        ],
+        "features": [
+          "clearcoat",
+          "emissive"
+        ],
+        "pieceId": "ryu-sports-car-02",
+        "qaErrors": []
+      },
+      "ms": 94232
+    },
+    "hana-sakura-burst-02": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 209455,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 209455
+        },
+        {
+          "name": "overcast",
+          "bytes": 147192
+        }
+      ],
+      "stats": {
+        "triangles": 98,
+        "materials": [
+          "ShaderMaterial",
+          "MeshStandardMaterial"
+        ],
+        "features": [
+          "shader"
+        ],
+        "pieceId": "hana-sakura-burst-02",
+        "qaErrors": []
+      },
+      "ms": 74214
+    },
+    "sora-lighting-presets-02": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 156923,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 156925
+        },
+        {
+          "name": "neon-night",
+          "bytes": 139916
+        },
+        {
+          "name": "overcast",
+          "bytes": 111701
+        }
+      ],
+      "stats": {
+        "triangles": 40474,
+        "materials": [
+          "MeshStandardMaterial",
+          "MeshPhysicalMaterial"
+        ],
+        "features": [
+          "clearcoat",
+          "sheen"
+        ],
+        "pieceId": "sora-lighting-presets-02",
+        "qaErrors": []
+      },
+      "ms": 124977
+    },
+    "mei-material-library-02": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 311368,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 311368
+        },
+        {
+          "name": "overcast",
+          "bytes": 222754
+        }
+      ],
+      "stats": {
+        "triangles": 39948,
+        "materials": [
+          "MeshPhysicalMaterial",
+          "MeshStandardMaterial"
+        ],
+        "features": [
+          "anisotropy",
+          "transmission",
+          "clearcoat",
+          "sheen"
+        ],
+        "pieceId": "mei-material-library-02",
+        "qaErrors": []
+      },
+      "ms": 243636
+    },
+    "daichi-sfx-pack-02": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 49525,
+      "presetShots": [],
+      "stats": {
+        "triangles": 0,
+        "materials": [],
+        "features": [],
+        "pieceId": "daichi-sfx-pack-02",
+        "qaErrors": []
+      },
+      "ms": 16860
+    },
+    "yuki-street-scene-02": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 347799,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 347799
+        },
+        {
+          "name": "overcast",
+          "bytes": 302072
+        }
+      ],
+      "stats": {
+        "triangles": 7124,
+        "materials": [
+          "MeshStandardMaterial",
+          "MeshPhysicalMaterial",
+          "MeshBasicMaterial"
+        ],
+        "features": [
+          "emissive",
+          "clearcoat"
+        ],
+        "pieceId": "yuki-street-scene-02",
+        "qaErrors": []
+      },
+      "ms": 121313
+    }
+  }
+}

@@ -16,5 +16,22 @@
       "Batch 1 boss review done. Standard from Batch 2: PBR spec (anime-world-pbr-spec). Priority: skin+eyes, car paint, hair, cloth, car motion.",
       "Batch 2: Mei reworks Batch 1 materials first; Kaito gets a full face redo."
     ]
+  },
+  {
+    "batch": 2,
+    "date": "2026-12-28",
+    "summary": "Second batch: one new piece from each agent, built to the PBR spec. Mei reworks the material library, Kaito redoes the face and hair, Ryu adds car paint, Hana fixes the bloom and adds smoke and heat haze, Sora fixes the horizon and adds shadow softness, Daichi adds layered sounds, Yuki fixes the shelter glass and billboards.",
+    "pieces": [
+      "kaito-hero-02",
+      "ryu-sports-car-02",
+      "hana-sakura-burst-02",
+      "sora-lighting-presets-02",
+      "mei-material-library-02",
+      "daichi-sfx-pack-02",
+      "yuki-street-scene-02"
+    ],
+    "bossDecisions": [
+      "Batch 2 is built to the PBR spec. Hero mode (desktop) and lighter mode (phone) are labelled on each piece. Boss review is pending for all seven."
+    ]
   }
 ]

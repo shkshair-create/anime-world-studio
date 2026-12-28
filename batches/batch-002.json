@@ -1,0 +1,80 @@
+{
+  "batch": 2,
+  "date": "2026-12-28",
+  "summary": "Second batch: one new piece from each agent, built to the PBR spec. Mei reworks the material library, Kaito redoes the face and hair, Ryu adds car paint, Hana fixes the bloom and adds smoke and heat haze, Sora fixes the horizon and adds shadow softness, Daichi adds layered sounds, Yuki fixes the shelter glass and billboards.",
+  "pieces": [
+    {
+      "id": "kaito-hero-02",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/kaito-hero-02.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "ryu-sports-car-02",
+      "agent": "Ryu",
+      "role": "Vehicles",
+      "entry": "assets/vehicles/ryu-sports-car-02.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "hana-sakura-burst-02",
+      "agent": "Hana",
+      "role": "VFX and particles",
+      "entry": "assets/vfx/hana-sakura-burst-02.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "sora-lighting-presets-02",
+      "agent": "Sora",
+      "role": "Lighting and cameras",
+      "entry": "assets/lighting/sora-lighting-presets-02.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "mei-material-library-02",
+      "agent": "Mei",
+      "role": "Materials",
+      "entry": "assets/materials/mei-material-library-02.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "daichi-sfx-pack-02",
+      "agent": "Daichi",
+      "role": "Sound and music",
+      "entry": "assets/sound/daichi-sfx-pack-02.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "yuki-street-scene-02",
+      "agent": "Yuki",
+      "role": "Environment, props and graphics",
+      "entry": "assets/environment/yuki-street-scene-02.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    }
+  ],
+  "bossDecisions": [
+    "Batch 2 is built to the PBR spec. Hero mode (desktop) and lighter mode (phone) are labelled on each piece. Boss review is pending for all seven."
+  ]
+}

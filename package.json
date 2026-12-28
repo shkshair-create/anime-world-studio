@@ -8,8 +8,8 @@
   "scripts": {
     "audio": "node tools/make-audio.mjs",
     "site": "node tools/build-site.mjs",
-    "qa": "node tools/qa-browser.mjs 001",
-    "score": "node tools/score.mjs 001",
+    "qa": "node tools/qa-browser.mjs",
+    "score": "node tools/score.mjs",
     "build": "node tools/make-audio.mjs && node tools/build-site.mjs",
     "all": "npm run build && npm run qa && npm run score && node tools/build-site.mjs"
   },

@@ -7,7 +7,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { Reflector } from 'three/addons/objects/Reflector.js';
-import * as sora from '../assets/lighting/sora-presets.js';
+import * as sora from '../assets/lighting/sora-lighting-presets-02.js';
 
 const $ = (id) => document.getElementById(id);
 const query = new URLSearchParams(location.search);
@@ -105,7 +105,15 @@ function computeStats(root) {
 }
 
 function applyLighting() {
-  const r = sora.applyPreset(THREE, scene, state.preset, { renderer, Reflector });
+  // Optional numbers in the settings block (0 to 1) override the preset defaults.
+  const p = state.params || {};
+  const r = sora.applyPreset(THREE, scene, state.preset, {
+    renderer,
+    Reflector,
+    softness: typeof p.shadowSoftness === 'number' ? p.shadowSoftness : undefined,
+    floorBlur: typeof p.floorBlur === 'number' ? p.floorBlur : undefined,
+    floorReflect: typeof p.floorReflect === 'number' ? p.floorReflect : undefined,
+  });
   renderer.toneMappingExposure = r.exposure;
   bloom.strength = r.bloom;
 }
@@ -271,12 +279,14 @@ $('apply').addEventListener('click', () => {
     return;
   }
   state.params = Object.assign(JSON.parse(JSON.stringify(state.mod.meta.params || {})), parsed);
+  applyLighting();
   buildPiece();
 });
 
 $('reset').addEventListener('click', () => {
   state.params = JSON.parse(JSON.stringify(state.mod.meta.params || {}));
   $('params').value = JSON.stringify(state.params, null, 2);
+  applyLighting();
   buildPiece();
 });
 

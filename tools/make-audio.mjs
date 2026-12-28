@@ -166,6 +166,91 @@ function ambientLoop() {
   return normalise(buf, 0.6);
 }
 
+// ---- Batch 2 (Daichi). Batch 1 outputs above are unchanged. ----
+// Peak target for batch 2 files: -1 dBFS, the same level for every file.
+const PEAK_2 = 0.89;
+
+// Bank of sines at whole-Hz frequencies with seeded random phases. Because every
+// frequency is a whole number of cycles per second, a 20 s buffer ends exactly where it starts.
+function sineBank(buf, lo, hi, step, seed, gainAt) {
+  const r = rng(seed);
+  for (let f = lo; f <= hi; f += step) {
+    const ph = r() * 2 * Math.PI;
+    const w = (2 * Math.PI * f) / RATE;
+    for (let i = 0; i < buf.length; i++) buf[i] += Math.sin(w * i + ph) * gainAt(i / RATE);
+  }
+  return buf;
+}
+
+// 7. Engine loop, 20 s: a harmonic stack on a 36 Hz base (eight harmonics, falling weights),
+// a 2 Hz throb in the level, and an intake layer of sines between 180 and 900 Hz.
+function engineLoop() {
+  const buf = makeBuf(20);
+  const r = rng(707);
+  const base = 36;
+  for (let k = 1; k <= 8; k++) {
+    const amp = 1 / Math.pow(k, 0.9);
+    const ph = r() * 2 * Math.PI;
+    for (let i = 0; i < buf.length; i++) {
+      const t = i / RATE;
+      const throb = 0.8 + 0.2 * Math.sin(2 * Math.PI * 2 * t);
+      buf[i] += Math.sin(2 * Math.PI * base * k * t + ph) * amp * throb * 0.5;
+    }
+  }
+  sineBank(buf, 180, 900, 6, 708, (t) => 0.02 * (0.7 + 0.3 * Math.sin(2 * Math.PI * 2 * t)));
+  return normalise(buf, PEAK_2);
+}
+
+// 8. Whoosh, layered: a rising band-passed noise sweep, a falling sub thump at the pass point,
+// and a high-passed air tail that decays after it.
+function whooshLayered() {
+  const dur = 1.4;
+  const buf = makeBuf(dur);
+  const r = rng(801);
+  let lo = 0, bp = 0, hpState = 0;
+  const pass = 0.55;
+  for (let i = 0; i < buf.length; i++) {
+    const t = i / RATE;
+    const x = r() * 2 - 1;
+    // Layer 1: sweep
+    const fc = 300 + 2600 * Math.pow(Math.min(1, t / pass), 2);
+    const f = 2 * Math.sin((Math.PI * fc) / RATE);
+    const hp1 = x - lo - 0.18 * bp;
+    bp += f * hp1;
+    lo += f * bp;
+    const sweepEnv = Math.sin((Math.PI * Math.min(1, t / pass)) / 2) ** 1.5 * (t < pass ? 1 : Math.exp(-(t - pass) * 9));
+    const layer1 = bp * sweepEnv * 0.9;
+    // Layer 2: sub thump, falling from 90 Hz to 45 Hz, starting at the pass point
+    const tt = t - pass;
+    const sub = tt >= 0 ? Math.sin(2 * Math.PI * (45 + 45 * Math.exp(-tt * 14)) * tt) * Math.exp(-tt * 9) * 0.7 : 0;
+    // Layer 3: air tail, high-passed noise after the pass point
+    hpState += 0.08 * (x - hpState);
+    const air = tt >= 0 ? (x - hpState) * Math.exp(-tt * 4) * 0.25 : 0;
+    buf[i] = layer1 + sub + air;
+  }
+  return normalise(buf, PEAK_2);
+}
+
+// 9. Ambience loop, 20 s: a wind bed (sines 200 to 1400 Hz, gusts at 0.05 and 0.15 Hz),
+// and three soft high chirps placed inside the loop at fixed times.
+function ambienceLoop() {
+  const buf = makeBuf(20);
+  sineBank(buf, 200, 1400, 5, 901, (t) =>
+    0.012 * (0.6 + 0.25 * Math.sin(2 * Math.PI * 0.05 * t) + 0.15 * Math.sin(2 * Math.PI * 0.15 * t + 1.1)));
+  for (const start of [4.0, 11.3, 16.8]) {
+    const s0 = Math.round(start * RATE);
+    const len = Math.round(0.16 * RATE);
+    let ph = 0;
+    for (let j = 0; j < len; j++) {
+      const u = j / len;
+      const f = 2600 + 800 * u;
+      ph += (2 * Math.PI * f) / RATE;
+      buf[s0 + j] += Math.sin(ph) * Math.sin(Math.PI * u) * 0.06;
+    }
+  }
+  return normalise(buf, PEAK_2);
+}
+
 mkdirSync(OUT, { recursive: true });
 const files = {
   'sfx-whoosh.wav': whoosh,
@@ -174,6 +259,9 @@ const files = {
   'sfx-impact-boom.wav': impactBoom,
   'sfx-sparkle.wav': sparkle,
   'ambient-loop-20s.wav': ambientLoop,
+  'engine-loop-20s.wav': engineLoop,
+  'sfx-whoosh-layered.wav': whooshLayered,
+  'ambience-loop-20s.wav': ambienceLoop,
 };
 for (const [name, make] of Object.entries(files)) {
   const buf = make();

@@ -1,15 +1,18 @@
 // Browser check for one batch. Serves docs/ on localhost, opens each piece in the viewer
 // in headless Chromium, records errors and stats, and saves preview pictures.
-// Usage: node tools/qa-browser.mjs 001
+// Usage: node tools/qa-browser.mjs [NNN]   (default: the newest batch in batches/)
 import { createServer } from 'node:http';
 import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { extname, join, normalize, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
+import { pathToFileURL } from 'node:url';
+import { readdirSync } from 'node:fs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const docs = join(root, 'docs');
-const batchNo = String(process.argv[2] || '001').padStart(3, '0');
+const newest = readdirSync(join(root, 'batches')).filter((f) => /^batch-\d{3}\.json$/.test(f)).map((f) => f.slice(6, 9)).sort().pop();
+const batchNo = String(process.argv[2] || newest).padStart(3, '0');
 const batch = JSON.parse(readFileSync(join(root, 'batches', `batch-${batchNo}.json`), 'utf8'));
 const CHROME = process.env.CHROME_PATH || '/usr/bin/chromium';
 const TYPES = {
@@ -61,8 +64,10 @@ for (const item of batch.pieces) {
     const shot = join(previewDir, `${id}.png`);
     await page.screenshot({ path: shot });
     r.previewBytes = statSync(shot).size;
-    if (item.agent === 'Sora') {
-      for (const name of ['golden-hour', 'neon-night', 'overcast']) {
+    const mod = await import(pathToFileURL(join(docs, item.entry)).href);
+    const presets = Array.isArray(mod.meta.presets) && mod.meta.presets.length >= 2 ? mod.meta.presets : [];
+    if (presets.length) {
+      for (const name of presets) {
         await page.evaluate((n) => window.__qa.setPreset(n), name);
         await new Promise((res) => setTimeout(res, 1200));
         const f = join(previewDir, `${id}-${name}.png`);

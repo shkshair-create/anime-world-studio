@@ -1,154 +1,167 @@
 {
   "updated": "2026-12-28",
   "scale": "70 automated points plus 30 boss review points",
-  "latestBatch": 1,
+  "latestBatch": 2,
   "entries": [
+    {
+      "rank": 1,
+      "agent": "Daichi",
+      "role": "Sound and music",
+      "pieceId": "daichi-sfx-pack-02",
+      "pieceName": "Layered sound pack: engine, whoosh and ambience",
+      "score": 70,
+      "auto": 70,
+      "boss": 0,
+      "bossPending": true,
+      "parts": {
+        "loads": 20,
+        "preview": 15,
+        "size": 15,
+        "pbr": 10,
+        "originality": 10,
+        "boss": 0
+      },
+      "notes": [],
+      "tier": "Not ranked yet (boss review pending)"
+    },
+    {
+      "rank": 1,
+      "agent": "Mei",
+      "role": "Materials",
+      "pieceId": "mei-material-library-02",
+      "pieceName": "PBR material library: eight surfaces with nine maps each",
+      "score": 70,
+      "auto": 70,
+      "boss": 0,
+      "bossPending": true,
+      "parts": {
+        "loads": 20,
+        "preview": 15,
+        "size": 15,
+        "pbr": 10,
+        "originality": 10,
+        "boss": 0
+      },
+      "notes": [],
+      "tier": "Not ranked yet (boss review pending)"
+    },
     {
       "rank": 1,
       "agent": "Yuki",
       "role": "Environment, props and graphics",
-      "pieceId": "yuki-street-scene-01",
-      "pieceName": "Tora Street, evening street scene",
-      "score": 95,
+      "pieceId": "yuki-street-scene-02",
+      "pieceName": "Tora Street, redo with lane slot and more props",
+      "score": 70,
       "auto": 70,
-      "boss": 25,
-      "bossPending": false,
+      "boss": 0,
+      "bossPending": true,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
         "pbr": 10,
         "originality": 10,
-        "boss": 25
+        "boss": 0
       },
       "notes": [],
-      "tier": "Legend Leader"
+      "tier": "Not ranked yet (boss review pending)"
     },
     {
-      "rank": 2,
-      "agent": "Hana",
-      "role": "VFX and particles",
-      "pieceId": "hana-sakura-burst-01",
-      "pieceName": "Sakura wind and energy burst",
-      "score": 91,
-      "auto": 70,
-      "boss": 21,
-      "bossPending": false,
+      "rank": 4,
+      "agent": "Kaito",
+      "role": "Characters",
+      "pieceId": "kaito-hero-02",
+      "pieceName": "Kaito, face and hair redo",
+      "score": 66,
+      "auto": 66,
+      "boss": 0,
+      "bossPending": true,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
-        "pbr": 10,
+        "pbr": 6,
         "originality": 10,
-        "boss": 21
+        "boss": 0
       },
-      "notes": [],
-      "tier": "Elite"
-    },
-    {
-      "rank": 3,
-      "agent": "Mei",
-      "role": "Materials",
-      "pieceId": "mei-material-library-01",
-      "pieceName": "Material library: eight surfaces",
-      "score": 90,
-      "auto": 70,
-      "boss": 20,
-      "bossPending": false,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 10,
-        "originality": 10,
-        "boss": 20
-      },
-      "notes": [],
-      "tier": "Pro"
+      "notes": [
+        "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+        "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+      ],
+      "tier": "Not ranked yet (boss review pending)"
     },
     {
       "rank": 4,
       "agent": "Ryu",
       "role": "Vehicles",
-      "pieceId": "ryu-sports-car-01",
-      "pieceName": "Tora GT, sports car",
-      "score": 90,
-      "auto": 70,
-      "boss": 20,
-      "bossPending": false,
+      "pieceId": "ryu-sports-car-02",
+      "pieceName": "Tora GT, paint, lights and motion",
+      "score": 66,
+      "auto": 66,
+      "boss": 0,
+      "bossPending": true,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
-        "pbr": 10,
+        "pbr": 6,
         "originality": 10,
-        "boss": 20
+        "boss": 0
       },
-      "notes": [],
-      "tier": "Rising"
+      "notes": [
+        "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+        "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+      ],
+      "tier": "Not ranked yet (boss review pending)"
     },
     {
-      "rank": 5,
-      "agent": "Daichi",
-      "role": "Sound and music",
-      "pieceId": "daichi-sfx-pack-01",
-      "pieceName": "Sound pack: five effects and a 20-second loop",
-      "score": 88,
-      "auto": 70,
-      "boss": 18,
-      "bossPending": false,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 10,
-        "originality": 10,
-        "boss": 18
-      },
-      "notes": [],
-      "tier": "Apprentice"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "agent": "Sora",
       "role": "Lighting and cameras",
-      "pieceId": "sora-lighting-presets-01",
-      "pieceName": "Lighting presets: golden hour, neon night, overcast",
-      "score": 87,
-      "auto": 70,
-      "boss": 17,
-      "bossPending": false,
+      "pieceId": "sora-lighting-presets-02",
+      "pieceName": "Lighting test set: three presets, soft shadows, blurred reflections",
+      "score": 66,
+      "auto": 66,
+      "boss": 0,
+      "bossPending": true,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
-        "pbr": 10,
+        "pbr": 6,
         "originality": 10,
-        "boss": 17
+        "boss": 0
       },
-      "notes": [],
-      "tier": "Trainee"
+      "notes": [
+        "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+        "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+      ],
+      "tier": "Not ranked yet (boss review pending)"
     },
     {
       "rank": 7,
-      "agent": "Kaito",
-      "role": "Characters",
-      "pieceId": "kaito-hero-01",
-      "pieceName": "Kaito, hero character",
-      "score": 81,
-      "auto": 70,
-      "boss": 11,
-      "bossPending": false,
+      "agent": "Hana",
+      "role": "VFX and particles",
+      "pieceId": "hana-sakura-burst-02",
+      "pieceName": "Sakura petals and exhaust smoke",
+      "score": 64,
+      "auto": 64,
+      "boss": 0,
+      "bossPending": true,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
-        "pbr": 10,
+        "pbr": 4,
         "originality": 10,
-        "boss": 11
+        "boss": 0
       },
-      "notes": [],
-      "tier": "Rework Desk"
+      "notes": [
+        "Few surface features were found. Fix: add a clear-coat, gradient, emissive or similar detail.",
+        "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+        "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+      ],
+      "tier": "Not ranked yet (boss review pending)"
     }
   ],
   "history": [
@@ -162,86 +175,27 @@
           "role": "Environment, props and graphics",
           "pieceId": "yuki-street-scene-01",
           "pieceName": "Tora Street, evening street scene",
-          "score": 95,
-          "auto": 70,
+          "score": 89,
+          "auto": 64,
           "boss": 25,
           "bossPending": false,
           "parts": {
             "loads": 20,
             "preview": 15,
             "size": 15,
-            "pbr": 10,
+            "pbr": 4,
             "originality": 10,
             "boss": 25
           },
-          "notes": [],
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
+            "Fewer than two light presets. Fix: list at least two presets in the settings block so the piece shows under two lights."
+          ],
           "tier": "Legend Leader"
         },
         {
           "rank": 2,
-          "agent": "Hana",
-          "role": "VFX and particles",
-          "pieceId": "hana-sakura-burst-01",
-          "pieceName": "Sakura wind and energy burst",
-          "score": 91,
-          "auto": 70,
-          "boss": 21,
-          "bossPending": false,
-          "parts": {
-            "loads": 20,
-            "preview": 15,
-            "size": 15,
-            "pbr": 10,
-            "originality": 10,
-            "boss": 21
-          },
-          "notes": [],
-          "tier": "Elite"
-        },
-        {
-          "rank": 3,
-          "agent": "Mei",
-          "role": "Materials",
-          "pieceId": "mei-material-library-01",
-          "pieceName": "Material library: eight surfaces",
-          "score": 90,
-          "auto": 70,
-          "boss": 20,
-          "bossPending": false,
-          "parts": {
-            "loads": 20,
-            "preview": 15,
-            "size": 15,
-            "pbr": 10,
-            "originality": 10,
-            "boss": 20
-          },
-          "notes": [],
-          "tier": "Pro"
-        },
-        {
-          "rank": 4,
-          "agent": "Ryu",
-          "role": "Vehicles",
-          "pieceId": "ryu-sports-car-01",
-          "pieceName": "Tora GT, sports car",
-          "score": 90,
-          "auto": 70,
-          "boss": 20,
-          "bossPending": false,
-          "parts": {
-            "loads": 20,
-            "preview": 15,
-            "size": 15,
-            "pbr": 10,
-            "originality": 10,
-            "boss": 20
-          },
-          "notes": [],
-          "tier": "Rising"
-        },
-        {
-          "rank": 5,
           "agent": "Daichi",
           "role": "Sound and music",
           "pieceId": "daichi-sfx-pack-01",
@@ -259,6 +213,81 @@
             "boss": 18
           },
           "notes": [],
+          "tier": "Elite"
+        },
+        {
+          "rank": 3,
+          "agent": "Hana",
+          "role": "VFX and particles",
+          "pieceId": "hana-sakura-burst-01",
+          "pieceName": "Sakura wind and energy burst",
+          "score": 85,
+          "auto": 64,
+          "boss": 21,
+          "bossPending": false,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 4,
+            "originality": 10,
+            "boss": 21
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
+            "Fewer than two light presets. Fix: list at least two presets in the settings block so the piece shows under two lights."
+          ],
+          "tier": "Pro"
+        },
+        {
+          "rank": 4,
+          "agent": "Mei",
+          "role": "Materials",
+          "pieceId": "mei-material-library-01",
+          "pieceName": "Material library: eight surfaces",
+          "score": 84,
+          "auto": 64,
+          "boss": 20,
+          "bossPending": false,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 4,
+            "originality": 10,
+            "boss": 20
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
+            "Fewer than two light presets. Fix: list at least two presets in the settings block so the piece shows under two lights."
+          ],
+          "tier": "Rising"
+        },
+        {
+          "rank": 5,
+          "agent": "Ryu",
+          "role": "Vehicles",
+          "pieceId": "ryu-sports-car-01",
+          "pieceName": "Tora GT, sports car",
+          "score": 84,
+          "auto": 64,
+          "boss": 20,
+          "bossPending": false,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 4,
+            "originality": 10,
+            "boss": 20
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
+            "Fewer than two light presets. Fix: list at least two presets in the settings block so the piece shows under two lights."
+          ],
           "tier": "Apprentice"
         },
         {
@@ -267,19 +296,22 @@
           "role": "Lighting and cameras",
           "pieceId": "sora-lighting-presets-01",
           "pieceName": "Lighting presets: golden hour, neon night, overcast",
-          "score": 87,
-          "auto": 70,
+          "score": 83,
+          "auto": 66,
           "boss": 17,
           "bossPending": false,
           "parts": {
             "loads": 20,
             "preview": 15,
             "size": 15,
-            "pbr": 10,
+            "pbr": 6,
             "originality": 10,
             "boss": 17
           },
-          "notes": [],
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
           "tier": "Trainee"
         },
         {
@@ -288,20 +320,190 @@
           "role": "Characters",
           "pieceId": "kaito-hero-01",
           "pieceName": "Kaito, hero character",
-          "score": 81,
-          "auto": 70,
+          "score": 75,
+          "auto": 64,
           "boss": 11,
           "bossPending": false,
           "parts": {
             "loads": 20,
             "preview": 15,
             "size": 15,
-            "pbr": 10,
+            "pbr": 4,
             "originality": 10,
             "boss": 11
           },
-          "notes": [],
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
+            "Fewer than two light presets. Fix: list at least two presets in the settings block so the piece shows under two lights."
+          ],
           "tier": "Rework Desk"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "date": "2026-12-28",
+      "entries": [
+        {
+          "rank": 1,
+          "agent": "Daichi",
+          "role": "Sound and music",
+          "pieceId": "daichi-sfx-pack-02",
+          "pieceName": "Layered sound pack: engine, whoosh and ambience",
+          "score": 70,
+          "auto": 70,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 10,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 1,
+          "agent": "Mei",
+          "role": "Materials",
+          "pieceId": "mei-material-library-02",
+          "pieceName": "PBR material library: eight surfaces with nine maps each",
+          "score": 70,
+          "auto": 70,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 10,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 1,
+          "agent": "Yuki",
+          "role": "Environment, props and graphics",
+          "pieceId": "yuki-street-scene-02",
+          "pieceName": "Tora Street, redo with lane slot and more props",
+          "score": 70,
+          "auto": 70,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 10,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 4,
+          "agent": "Kaito",
+          "role": "Characters",
+          "pieceId": "kaito-hero-02",
+          "pieceName": "Kaito, face and hair redo",
+          "score": 66,
+          "auto": 66,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 6,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 4,
+          "agent": "Ryu",
+          "role": "Vehicles",
+          "pieceId": "ryu-sports-car-02",
+          "pieceName": "Tora GT, paint, lights and motion",
+          "score": 66,
+          "auto": 66,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 6,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 4,
+          "agent": "Sora",
+          "role": "Lighting and cameras",
+          "pieceId": "sora-lighting-presets-02",
+          "pieceName": "Lighting test set: three presets, soft shadows, blurred reflections",
+          "score": 66,
+          "auto": 66,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 6,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 7,
+          "agent": "Hana",
+          "role": "VFX and particles",
+          "pieceId": "hana-sakura-burst-02",
+          "pieceName": "Sakura petals and exhaust smoke",
+          "score": 64,
+          "auto": 64,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 4,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Few surface features were found. Fix: add a clear-coat, gradient, emissive or similar detail.",
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
         }
       ]
     }
