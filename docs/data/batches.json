@@ -31,7 +31,8 @@
       "yuki-street-scene-02"
     ],
     "bossDecisions": [
-      "Batch 2 is built to the PBR spec. Hero mode (desktop) and lighter mode (phone) are labelled on each piece. Boss review is pending for all seven."
+      "Batch 2 boss review done.",
+      "Batch 3 priorities: Kaito head shape + hair strands + hair shadow; Ryu paint reflections, panel gaps, brake disc; Sora horizon and test scene; Yuki shelter glass + car in lane; Hana smoke/haze tied to car; Mei fingerprints and full maps; Kaito, Ryu, Sora, Hana declare PBR maps."
     ]
   }
 ]

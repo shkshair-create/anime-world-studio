@@ -9,8 +9,8 @@
       "role": "Characters",
       "entry": "assets/characters/kaito-hero-02.js",
       "bossReview": {
-        "score": null,
-        "notes": ""
+        "score": 20,
+        "notes": "Big step up from Batch 1: eyes now have catchlight, lashes, brows; skin has pore texture and warm tint; fabric weave visible; hair has many strands. Still needs rework: head is a plain ball, hair strands are thick tubes with a flat cap line, nose and mouth are simple. Fix: shaped head, thinner hair strands, hair shadow on face, softer skin glow."
       }
     },
     {
@@ -19,8 +19,8 @@
       "role": "Vehicles",
       "entry": "assets/vehicles/ryu-sports-car-02.js",
       "bossReview": {
-        "score": null,
-        "notes": ""
+        "score": 21,
+        "notes": "Embossed tyre text, paint flakes and headlight units are in. Paint still looks flat and the headlights are boxy and brownish; no visible panel gaps or rust brake disc in the frame. Fix: stronger clear-coat reflection, visible panel lines, brighter reflector lights, show brake disc."
       }
     },
     {
@@ -29,8 +29,8 @@
       "role": "VFX and particles",
       "entry": "assets/vfx/hana-sakura-burst-02.js",
       "bossReview": {
-        "score": null,
-        "notes": ""
+        "score": 22,
+        "notes": "Bloom blobs fixed; petals now rotate and look natural. Exhaust smoke column shows. Smoke is a flat overlay and the car stand-in is tiny. Fix: wider soft smoke with fade, real heat haze, tie to Ryu's car."
       }
     },
     {
@@ -39,8 +39,8 @@
       "role": "Lighting and cameras",
       "entry": "assets/lighting/sora-lighting-presets-02.js",
       "bossReview": {
-        "score": null,
-        "notes": ""
+        "score": 16,
+        "notes": "Extra presets and shadow control added, but the horizon still has a kink and the test set is still plain. Fix: smooth horizon, richer test scene, visible soft vs hard shadow comparison."
       }
     },
     {
@@ -49,8 +49,8 @@
       "role": "Materials",
       "entry": "assets/materials/mei-material-library-02.js",
       "bossReview": {
-        "score": null,
-        "notes": ""
+        "score": 24,
+        "notes": "Best improvement: 12 materials with real variation (wear, dust, metal, glass, rubber) and consistent layout. Fix: show fingerprints more clearly on glass and metal and add the other required maps in the viewer."
       }
     },
     {
@@ -59,8 +59,8 @@
       "role": "Sound and music",
       "entry": "assets/sound/daichi-sfx-pack-02.js",
       "bossReview": {
-        "score": null,
-        "notes": ""
+        "score": 20,
+        "notes": "Engine loop, layered whoosh and ambience loop added and format is valid. Checked by file analysis only, not by ear. Fix: add a short level meter or waveform in the viewer."
       }
     },
     {
@@ -69,12 +69,13 @@
       "role": "Environment, props and graphics",
       "entry": "assets/environment/yuki-street-scene-02.js",
       "bossReview": {
-        "score": null,
-        "notes": ""
+        "score": 22,
+        "notes": "Billboards fixed, traffic light and bike rack added, street feels fuller. The new shelter glass shows a blocky pixel pattern that looks like a bug. Fix: smooth fingerprint texture, put a car in the lane."
       }
     }
   ],
   "bossDecisions": [
-    "Batch 2 is built to the PBR spec. Hero mode (desktop) and lighter mode (phone) are labelled on each piece. Boss review is pending for all seven."
+    "Batch 2 boss review done.",
+    "Batch 3 priorities: Kaito head shape + hair strands + hair shadow; Ryu paint reflections, panel gaps, brake disc; Sora horizon and test scene; Yuki shelter glass + car in lane; Hana smoke/haze tied to car; Mei fingerprints and full maps; Kaito, Ryu, Sora, Hana declare PBR maps."
   ]
 }

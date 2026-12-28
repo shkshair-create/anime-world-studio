@@ -36,21 +36,22 @@ Second batch: one new piece from each agent, built to the PBR spec. Mei reworks 
 
 | Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
 |---|---|---|---|---|---|---|---|
-| 1 | Daichi | Sound and music | Layered sound pack: engine, whoosh and ambience | 70 | 70 | pending | Not ranked yet (boss review pending) |
-| 1 | Mei | Materials | PBR material library: eight surfaces with nine maps each | 70 | 70 | pending | Not ranked yet (boss review pending) |
-| 1 | Yuki | Environment, props and graphics | Tora Street, redo with lane slot and more props | 70 | 70 | pending | Not ranked yet (boss review pending) |
-| 4 | Kaito | Characters | Kaito, face and hair redo | 66 | 66 | pending | Not ranked yet (boss review pending) |
-| 4 | Ryu | Vehicles | Tora GT, paint, lights and motion | 66 | 66 | pending | Not ranked yet (boss review pending) |
-| 4 | Sora | Lighting and cameras | Lighting test set: three presets, soft shadows, blurred reflections | 66 | 66 | pending | Not ranked yet (boss review pending) |
-| 7 | Hana | VFX and particles | Sakura petals and exhaust smoke | 64 | 64 | pending | Not ranked yet (boss review pending) |
+| 1 | Mei | Materials | PBR material library: eight surfaces with nine maps each | 94 | 70 | 24 | Legend Leader |
+| 2 | Yuki | Environment, props and graphics | Tora Street, redo with lane slot and more props | 92 | 70 | 22 | Elite |
+| 3 | Daichi | Sound and music | Layered sound pack: engine, whoosh and ambience | 90 | 70 | 20 | Pro |
+| 4 | Ryu | Vehicles | Tora GT, paint, lights and motion | 87 | 66 | 21 | Rising |
+| 5 | Kaito | Characters | Kaito, face and hair redo | 86 | 66 | 20 | Apprentice |
+| 6 | Hana | VFX and particles | Sakura petals and exhaust smoke | 86 | 64 | 22 | Trainee |
+| 7 | Sora | Lighting and cameras | Lighting test set: three presets, soft shadows, blurred reflections | 82 | 66 | 16 | Rework Desk |
 
 ### Needs rework
 
-- Kaito: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
 - Ryu: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
-- Sora: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+- Kaito: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
 - Hana: Few surface features were found. Fix: add a clear-coat, gradient, emissive or similar detail. No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+- Sora: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
 
 ### Boss decisions
 
-- Batch 2 is built to the PBR spec. Hero mode (desktop) and lighter mode (phone) are labelled on each piece. Boss review is pending for all seven.
+- Batch 2 boss review done.
+- Batch 3 priorities: Kaito head shape + hair strands + hair shadow; Ryu paint reflections, panel gaps, brake disc; Sora horizon and test scene; Yuki shelter glass + car in lane; Hana smoke/haze tied to car; Mei fingerprints and full maps; Kaito, Ryu, Sora, Hana declare PBR maps.
