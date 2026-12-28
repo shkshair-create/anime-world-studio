@@ -34,5 +34,22 @@
       "Batch 2 boss review done.",
       "Batch 3 priorities: Kaito head shape + hair strands + hair shadow; Ryu paint reflections, panel gaps, brake disc; Sora horizon and test scene; Yuki shelter glass + car in lane; Hana smoke/haze tied to car; Mei fingerprints and full maps; Kaito, Ryu, Sora, Hana declare PBR maps."
     ]
+  },
+  {
+    "batch": 3,
+    "date": "2026-12-28",
+    "summary": "Third batch: one new piece from each agent, each an improvement on its batch 2 version and built from the batch 2 boss fix list. Kaito reshapes the head, thins the hair strands and adds hair shadow. Ryu adds clearer paint reflections, panel gaps and brighter lights. Hana ties the smoke and heat haze to a car-sized stand-in. Sora smooths the horizon and adds a soft versus hard shadow test scene. Mei makes the fingerprints clearer and adds reusable skin, fabric and paint materials. Daichi adds a tyre screech, a door close and a wind loop. Yuki smooths the shelter glass and places a car in the lane. Hero mode (desktop) and lighter mode (phone) are labelled on each piece.",
+    "pieces": [
+      "kaito-hero-03",
+      "ryu-sports-car-03",
+      "hana-sakura-burst-03",
+      "sora-lighting-presets-03",
+      "mei-material-library-03",
+      "daichi-sfx-pack-03",
+      "yuki-street-scene-03"
+    ],
+    "bossDecisions": [
+      "Batch 3 built from the batch 2 boss fix list (priorities quoted in batch-002.json). Boss review pending for all seven pieces."
+    ]
   }
 ]

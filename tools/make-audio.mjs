@@ -251,6 +251,59 @@ function ambienceLoop() {
   return normalise(buf, PEAK_2);
 }
 
+// ---- Batch 3 (Daichi). Batch 1 and 2 outputs above are unchanged. ----
+
+// 10. Tyre screech, 1.2 s: band-passed noise near 2.6 kHz with a 38 Hz rattle, plus a thin tone that wobbles.
+function tyreScreech() {
+  const dur = 1.2;
+  const buf = makeBuf(dur);
+  const r = rng(1001);
+  let lo = 0, bp = 0;
+  for (let i = 0; i < buf.length; i++) {
+    const t = i / RATE;
+    const x = r() * 2 - 1;
+    const fc = 2200 + 400 * Math.sin(2 * Math.PI * 3 * t);
+    const f = 2 * Math.sin((Math.PI * fc) / RATE);
+    const hp = x - lo - 0.1 * bp;
+    bp += f * hp;
+    lo += f * bp;
+    const rattle = 0.6 + 0.4 * Math.sin(2 * Math.PI * 38 * t);
+    const env = Math.min(1, t / 0.02) * Math.max(0, 1 - Math.max(0, t - 0.9) / 0.3);
+    const tone = Math.sin(2 * Math.PI * (2050 + 60 * Math.sin(2 * Math.PI * 5 * t)) * t) * 0.12;
+    buf[i] = (bp * rattle * 0.9 + tone) * env;
+  }
+  return normalise(buf, PEAK_2);
+}
+
+// 11. Door close, 0.8 s: a falling low thump, a short click at the start, and a small latch tick at 0.35 s.
+function doorClose() {
+  const dur = 0.8;
+  const buf = makeBuf(dur);
+  const r = rng(1101);
+  let phase = 0;
+  const latch = Math.round(0.35 * RATE);
+  for (let i = 0; i < buf.length; i++) {
+    const t = i / RATE;
+    const f = 60 + 50 * Math.exp(-t * 18);
+    phase += (2 * Math.PI * f) / RATE;
+    const thump = Math.sin(phase) * Math.exp(-t * 14) * 0.9;
+    const click = t < 0.006 ? (r() * 2 - 1) * (1 - t / 0.006) * 0.5 : 0;
+    const j = i - latch;
+    const tick = j >= 0 && j < 0.03 * RATE ? (r() * 2 - 1) * Math.exp(-(j / RATE) * 120) * 0.35 : 0;
+    buf[i] = thump + click + tick;
+  }
+  return normalise(buf, PEAK_2);
+}
+
+// 12. Wind loop, 20 s: a low sine bank (80 to 420 Hz, whole-Hz steps) with gusts at 0.05 and 0.1 Hz.
+// Whole-cycle gust rates and whole-Hz tones mean the 20 s buffer joins with no click.
+function windLoop() {
+  const buf = makeBuf(20);
+  sineBank(buf, 80, 420, 4, 1201, (t) =>
+    0.014 * (0.5 + 0.3 * Math.sin(2 * Math.PI * 0.05 * t) + 0.2 * Math.sin(2 * Math.PI * 0.1 * t + 2.0)));
+  return normalise(buf, PEAK_2);
+}
+
 mkdirSync(OUT, { recursive: true });
 const files = {
   'sfx-whoosh.wav': whoosh,
@@ -262,6 +315,9 @@ const files = {
   'engine-loop-20s.wav': engineLoop,
   'sfx-whoosh-layered.wav': whooshLayered,
   'ambience-loop-20s.wav': ambienceLoop,
+  'sfx-tyre-screech.wav': tyreScreech,
+  'sfx-door-close.wav': doorClose,
+  'wind-loop-20s.wav': windLoop,
 };
 for (const [name, make] of Object.entries(files)) {
   const buf = make();

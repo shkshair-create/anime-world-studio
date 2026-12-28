@@ -1,0 +1,59 @@
+{
+  "batch": 3,
+  "date": "2026-12-28",
+  "summary": "Third batch: one new piece from each agent, each an improvement on its batch 2 version and built from the batch 2 boss fix list. Kaito reshapes the head, thins the hair strands and adds hair shadow. Ryu adds clearer paint reflections, panel gaps and brighter lights. Hana ties the smoke and heat haze to a car-sized stand-in. Sora smooths the horizon and adds a soft versus hard shadow test scene. Mei makes the fingerprints clearer and adds reusable skin, fabric and paint materials. Daichi adds a tyre screech, a door close and a wind loop. Yuki smooths the shelter glass and places a car in the lane. Hero mode (desktop) and lighter mode (phone) are labelled on each piece.",
+  "pieces": [
+    {
+      "id": "kaito-hero-03",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/kaito-hero-03.js",
+      "bossReview": { "score": null, "notes": "" }
+    },
+    {
+      "id": "ryu-sports-car-03",
+      "agent": "Ryu",
+      "role": "Vehicles",
+      "entry": "assets/vehicles/ryu-sports-car-03.js",
+      "bossReview": { "score": null, "notes": "" }
+    },
+    {
+      "id": "hana-sakura-burst-03",
+      "agent": "Hana",
+      "role": "VFX and particles",
+      "entry": "assets/vfx/hana-sakura-burst-03.js",
+      "bossReview": { "score": null, "notes": "" }
+    },
+    {
+      "id": "sora-lighting-presets-03",
+      "agent": "Sora",
+      "role": "Lighting and cameras",
+      "entry": "assets/lighting/sora-lighting-presets-03.js",
+      "bossReview": { "score": null, "notes": "" }
+    },
+    {
+      "id": "mei-material-library-03",
+      "agent": "Mei",
+      "role": "Materials",
+      "entry": "assets/materials/mei-material-library-03.js",
+      "bossReview": { "score": null, "notes": "" }
+    },
+    {
+      "id": "daichi-sfx-pack-03",
+      "agent": "Daichi",
+      "role": "Sound and music",
+      "entry": "assets/sound/daichi-sfx-pack-03.js",
+      "bossReview": { "score": null, "notes": "" }
+    },
+    {
+      "id": "yuki-street-scene-03",
+      "agent": "Yuki",
+      "role": "Environment, props and graphics",
+      "entry": "assets/environment/yuki-street-scene-03.js",
+      "bossReview": { "score": null, "notes": "" }
+    }
+  ],
+  "bossDecisions": [
+    "Batch 3 built from the batch 2 boss fix list (priorities quoted in batch-002.json). Boss review pending for all seven pieces."
+  ]
+}

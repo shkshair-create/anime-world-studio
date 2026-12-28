@@ -5,15 +5,15 @@
     "kaito-hero-02": {
       "errors": [],
       "ready": true,
-      "previewBytes": 365705,
+      "previewBytes": 365560,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 365705
+          "bytes": 365560
         },
         {
           "name": "overcast",
-          "bytes": 317564
+          "bytes": 318032
         }
       ],
       "stats": {
@@ -30,20 +30,20 @@
         "pieceId": "kaito-hero-02",
         "qaErrors": []
       },
-      "ms": 79449
+      "ms": 73653
     },
     "ryu-sports-car-02": {
       "errors": [],
       "ready": true,
-      "previewBytes": 236479,
+      "previewBytes": 236008,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 236479
+          "bytes": 236008
         },
         {
           "name": "overcast",
-          "bytes": 180217
+          "bytes": 179715
         }
       ],
       "stats": {
@@ -60,20 +60,20 @@
         "pieceId": "ryu-sports-car-02",
         "qaErrors": []
       },
-      "ms": 94232
+      "ms": 58228
     },
     "hana-sakura-burst-02": {
       "errors": [],
       "ready": true,
-      "previewBytes": 209455,
+      "previewBytes": 209402,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 209455
+          "bytes": 209402
         },
         {
           "name": "overcast",
-          "bytes": 147192
+          "bytes": 146846
         }
       ],
       "stats": {
@@ -88,24 +88,24 @@
         "pieceId": "hana-sakura-burst-02",
         "qaErrors": []
       },
-      "ms": 74214
+      "ms": 77440
     },
     "sora-lighting-presets-02": {
       "errors": [],
       "ready": true,
-      "previewBytes": 156923,
+      "previewBytes": 155988,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 156925
+          "bytes": 155827
         },
         {
           "name": "neon-night",
-          "bytes": 139916
+          "bytes": 139236
         },
         {
           "name": "overcast",
-          "bytes": 111701
+          "bytes": 112460
         }
       ],
       "stats": {
@@ -121,20 +121,20 @@
         "pieceId": "sora-lighting-presets-02",
         "qaErrors": []
       },
-      "ms": 124977
+      "ms": 102944
     },
     "mei-material-library-02": {
       "errors": [],
       "ready": true,
-      "previewBytes": 311368,
+      "previewBytes": 287832,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 311368
+          "bytes": 287832
         },
         {
           "name": "overcast",
-          "bytes": 222754
+          "bytes": 197192
         }
       ],
       "stats": {
@@ -152,7 +152,7 @@
         "pieceId": "mei-material-library-02",
         "qaErrors": []
       },
-      "ms": 243636
+      "ms": 148092
     },
     "daichi-sfx-pack-02": {
       "errors": [],
@@ -166,20 +166,20 @@
         "pieceId": "daichi-sfx-pack-02",
         "qaErrors": []
       },
-      "ms": 16860
+      "ms": 14634
     },
     "yuki-street-scene-02": {
       "errors": [],
       "ready": true,
-      "previewBytes": 347799,
+      "previewBytes": 348474,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 347799
+          "bytes": 348474
         },
         {
           "name": "overcast",
-          "bytes": 302072
+          "bytes": 303630
         }
       ],
       "stats": {
@@ -196,7 +196,7 @@
         "pieceId": "yuki-street-scene-02",
         "qaErrors": []
       },
-      "ms": 121313
+      "ms": 113389
     }
   }
 }

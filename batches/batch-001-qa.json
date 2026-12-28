@@ -5,7 +5,7 @@
     "kaito-hero-01": {
       "errors": [],
       "ready": true,
-      "previewBytes": 146663,
+      "previewBytes": 134486,
       "presetShots": [],
       "stats": {
         "triangles": 43620,
@@ -20,12 +20,12 @@
         "pieceId": "kaito-hero-01",
         "qaErrors": []
       },
-      "ms": 18640
+      "ms": 37791
     },
     "ryu-sports-car-01": {
       "errors": [],
       "ready": true,
-      "previewBytes": 219603,
+      "previewBytes": 203880,
       "presetShots": [],
       "stats": {
         "triangles": 11932,
@@ -40,12 +40,12 @@
         "pieceId": "ryu-sports-car-01",
         "qaErrors": []
       },
-      "ms": 21649
+      "ms": 50342
     },
     "hana-sakura-burst-01": {
       "errors": [],
       "ready": true,
-      "previewBytes": 448476,
+      "previewBytes": 396088,
       "presetShots": [],
       "stats": {
         "triangles": 192,
@@ -59,24 +59,24 @@
         "pieceId": "hana-sakura-burst-01",
         "qaErrors": []
       },
-      "ms": 18806
+      "ms": 49499
     },
     "sora-lighting-presets-01": {
       "errors": [],
       "ready": true,
-      "previewBytes": 144280,
+      "previewBytes": 132329,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 144215
+          "bytes": 132340
         },
         {
           "name": "neon-night",
-          "bytes": 117957
+          "bytes": 128668
         },
         {
           "name": "overcast",
-          "bytes": 115518
+          "bytes": 109351
         }
       ],
       "stats": {
@@ -91,12 +91,12 @@
         "pieceId": "sora-lighting-presets-01",
         "qaErrors": []
       },
-      "ms": 67388
+      "ms": 178557
     },
     "mei-material-library-01": {
       "errors": [],
       "ready": true,
-      "previewBytes": 309102,
+      "previewBytes": 274063,
       "presetShots": [],
       "stats": {
         "triangles": 48140,
@@ -116,7 +116,7 @@
         "pieceId": "mei-material-library-01",
         "qaErrors": []
       },
-      "ms": 40337
+      "ms": 118330
     },
     "daichi-sfx-pack-01": {
       "errors": [],
@@ -130,12 +130,12 @@
         "pieceId": "daichi-sfx-pack-01",
         "qaErrors": []
       },
-      "ms": 10720
+      "ms": 21649
     },
     "yuki-street-scene-01": {
       "errors": [],
       "ready": true,
-      "previewBytes": 350362,
+      "previewBytes": 370852,
       "presetShots": [],
       "stats": {
         "triangles": 3218,
@@ -148,7 +148,7 @@
         "pieceId": "yuki-street-scene-01",
         "qaErrors": []
       },
-      "ms": 20632
+      "ms": 62522
     }
   }
 }

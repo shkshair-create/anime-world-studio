@@ -27,6 +27,15 @@ Batch 2 notes:
 - Batch 2 sound: the engine loop, the layered whoosh and the ambience loop are added to the sound files (22050 Hz, mono, 16-bit, peak at -1 dBFS).
 - Boss review fields are left empty for Hyv to fill in.
 
+Batch 3 notes (added by hand; `npm run score -- 003` rewrites BATCHES.md and ranking.json, so check them after a run):
+
+- Seven new pieces, one per agent, each built from the batch 2 boss fix list. Earlier pieces stay in the gallery.
+- Each piece is labelled hero mode (desktop) or lighter mode (phone). The phone mode has not been checked on a real phone.
+- PBR map lists are declared only for materials whose maps the piece actually builds in code. Some maps are declared but not painted yet; see `batch3-report.md` for the honest status.
+- Sound: three new original sounds are added (tyre screech, door close, a 20-second wind loop). The batch 2 sounds stay as they were. All files are 22050 Hz, mono, 16-bit, peaked at -1 dBFS. Checked by file analysis, not by ear.
+- The viewer's shared lighting module moved to the batch 3 version, so batch 1 and 2 pieces were re-checked in the browser after the change.
+- Boss review fields are left empty for Hyv to fill in.
+
 The site is plain static files in `docs/`. three.js is vendored in `docs/vendor/three/` (MIT), so no CDN is needed.
 
 ## Rules

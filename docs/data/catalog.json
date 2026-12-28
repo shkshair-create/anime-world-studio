@@ -307,6 +307,176 @@
         "golden-hour",
         "overcast"
       ]
+    },
+    {
+      "id": "kaito-hero-03",
+      "name": "Kaito, shaped head, thin hair and hair shadow",
+      "role": "Characters",
+      "agent": "Kaito",
+      "batch": 3,
+      "view": "3d",
+      "entry": "assets/characters/kaito-hero-03.js",
+      "description": "Kaito redone for close-ups. Skin with a pore and micro-wrinkle normal map, a warm sheen approximation (not real subsurface scattering), oil shine only on the forehead and nose. Eyes with a cornea layer, iris depth, pupil, catchlight, wet tear line, faint red veins and single lashes. Hair as instanced strands. Relaxed arms, elbow and knee folds, a woven jacket. Hero mode on desktop, lighter mode on phones (fewer strands, smaller maps).",
+      "tags": [
+        "character",
+        "face",
+        "eyes",
+        "hair",
+        "instanced",
+        "cloth",
+        "close-up"
+      ],
+      "preview": "previews/kaito-hero-03.png",
+      "presets": [
+        "golden-hour",
+        "overcast"
+      ]
+    },
+    {
+      "id": "ryu-sports-car-03",
+      "name": "Tora GT, reflections, panel gaps and brighter lights",
+      "role": "Vehicles",
+      "agent": "Ryu",
+      "batch": 3,
+      "view": "3d",
+      "entry": "assets/vehicles/ryu-sports-car-03.js",
+      "description": "Batch 3 Tora GT. The Tora GT with a car-paint standard (metallic flakes, clear coat 1.0 at roughness 0.03, slight orange peel), dark panel gaps, matte black rubber seals, headlights with glass over an internal reflector, brake discs with a rust edge, and embossed sidewall text with the made-up word VELRA. Motion: suspension bounce, body roll, front steering sync and wheel spin. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "vehicle",
+        "car paint",
+        "flakes",
+        "clearcoat",
+        "headlight",
+        "brake disc",
+        "tyre text",
+        "motion"
+      ],
+      "preview": "previews/ryu-sports-car-03.png",
+      "presets": [
+        "golden-hour",
+        "overcast"
+      ]
+    },
+    {
+      "id": "hana-sakura-burst-03",
+      "name": "Sakura petals, wide exhaust smoke and heat haze",
+      "role": "VFX",
+      "agent": "Hana",
+      "batch": 3,
+      "view": "3d",
+      "entry": "assets/vfx/hana-sakura-burst-03.js",
+      "description": "Batch 3 Hana. Petals spin and fade with distance. Exhaust smoke is wider and softer, fades as it rises, and comes from the rear of a car-sized stand-in body. A heat-haze shimmer sits at the pipe exit. The haze is a moving overlay, not real refraction. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "vfx",
+        "particles",
+        "petals",
+        "smoke",
+        "heat haze",
+        "shader",
+        "bloom"
+      ],
+      "preview": "previews/hana-sakura-burst-03.png",
+      "presets": [
+        "golden-hour",
+        "overcast"
+      ]
+    },
+    {
+      "id": "sora-lighting-presets-03",
+      "name": "Lighting test set: smooth horizon, soft vs hard shadow",
+      "role": "Lighting",
+      "agent": "Sora",
+      "batch": 3,
+      "view": "3d",
+      "entry": "assets/lighting/sora-lighting-presets-03.js",
+      "description": "Batch 3 test stage: a row of spheres from mirror-smooth to fully rough, a chrome ball, a gold ring, a satin knot, a matte cube, a cyan prism and a grey card, under three original lighting presets. The floor is larger and fades into fog, so there is no corner. A soft-shadow pillar and a hard-shadow pillar sit side by side.",
+      "tags": [
+        "lighting",
+        "shadows",
+        "soft vs hard",
+        "reflections",
+        "sky",
+        "roughness test",
+        "camera looks"
+      ],
+      "preview": "previews/sora-lighting-presets-03.png",
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
+    },
+    {
+      "id": "mei-material-library-03",
+      "name": "PBR material library: clear fingerprints and reusable skin, fabric and paint",
+      "role": "Materials",
+      "agent": "Mei",
+      "batch": 3,
+      "view": "3d",
+      "entry": "assets/materials/mei-material-library-03.js",
+      "description": "Eight surfaces on one stage: brushed steel, glass, car paint, fabric, skin, rubber, painted metal and chrome. Every surface is built from nine generated maps (albedo, roughness, normal at strength 0.8, bump, AO, cavity, edge wear, dust and fingerprints). Shown under two original light presets. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "pbr",
+        "materials",
+        "skin",
+        "fabric",
+        "car paint",
+        "glass",
+        "metal",
+        "maps"
+      ],
+      "preview": "previews/mei-material-library-03.png",
+      "presets": [
+        "golden-hour",
+        "overcast"
+      ]
+    },
+    {
+      "id": "daichi-sfx-pack-03",
+      "name": "Sound pack: tyre screech, door close and wind loop",
+      "role": "Sound and music",
+      "agent": "Daichi",
+      "batch": 3,
+      "view": "audio",
+      "entry": "assets/sound/daichi-sfx-pack-03.js",
+      "description": "Three new sounds: a tyre screech with a rattle, a door close with a latch tick, and a 20-second wind loop. The batch 2 engine, whoosh and ambience sounds stay in their own piece. The loop is 20 seconds. All files are normalised to the same peak level.",
+      "tags": [
+        "sound",
+        "tyre",
+        "screech",
+        "door",
+        "wind",
+        "loop",
+        "synthesised"
+      ],
+      "preview": "previews/daichi-sfx-pack-03.png",
+      "presets": []
+    },
+    {
+      "id": "yuki-street-scene-03",
+      "name": "Tora Street, smooth glass and a car in the lane",
+      "role": "Environment, props and graphics",
+      "agent": "Yuki",
+      "batch": 3,
+      "view": "3d",
+      "entry": "assets/environment/yuki-street-scene-03.js",
+      "description": "Batch 2 street, reworked again. Bus shelter glass is clearer with fingerprints. Signs and shopfronts are toned down so they do not blow out. A marked car lane slot is set aside for a car. New props: traffic light, postbox, hydrant, planters and a bike rack. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "environment",
+        "street",
+        "glass",
+        "signs",
+        "props",
+        "lane",
+        "car",
+        "title card"
+      ],
+      "preview": "previews/yuki-street-scene-03.png",
+      "presets": [
+        "golden-hour",
+        "overcast",
+        "neon-night"
+      ]
     }
   ],
   "batches": [
@@ -336,6 +506,20 @@
         "mei-material-library-02",
         "daichi-sfx-pack-02",
         "yuki-street-scene-02"
+      ]
+    },
+    {
+      "batch": 3,
+      "date": "2026-12-28",
+      "summary": "Third batch: one new piece from each agent, each an improvement on its batch 2 version and built from the batch 2 boss fix list. Kaito reshapes the head, thins the hair strands and adds hair shadow. Ryu adds clearer paint reflections, panel gaps and brighter lights. Hana ties the smoke and heat haze to a car-sized stand-in. Sora smooths the horizon and adds a soft versus hard shadow test scene. Mei makes the fingerprints clearer and adds reusable skin, fabric and paint materials. Daichi adds a tyre screech, a door close and a wind loop. Yuki smooths the shelter glass and places a car in the lane. Hero mode (desktop) and lighter mode (phone) are labelled on each piece.",
+      "pieces": [
+        "kaito-hero-03",
+        "ryu-sports-car-03",
+        "hana-sakura-burst-03",
+        "sora-lighting-presets-03",
+        "mei-material-library-03",
+        "daichi-sfx-pack-03",
+        "yuki-street-scene-03"
       ]
     }
   ]

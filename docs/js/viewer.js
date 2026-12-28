@@ -7,7 +7,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { Reflector } from 'three/addons/objects/Reflector.js';
-import * as sora from '../assets/lighting/sora-lighting-presets-02.js';
+import * as sora from '../assets/lighting/sora-lighting-presets-03.js';
 
 const $ = (id) => document.getElementById(id);
 const query = new URLSearchParams(location.search);
@@ -140,6 +140,7 @@ function buildPiece() {
       `Triangles: ${qa.stats.triangles.toLocaleString('en-GB')}`,
       `Surfaces: ${qa.stats.materials.join(', ') || 'none'}`,
       `Effects: ${qa.stats.features.join(', ') || 'none'}`,
+      ...(group.userData.label ? [group.userData.label] : []),
       `Original work, MIT licence. Made by ${meta.agent}.`,
     ];
     $('info').replaceChildren(...lines.map((t) => {
