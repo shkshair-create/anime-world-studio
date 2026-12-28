@@ -1,0 +1,161 @@
+{
+  "pieces": [
+    {
+      "id": "kaito-hero-01",
+      "name": "Kaito, hero character",
+      "role": "Characters",
+      "agent": "Kaito",
+      "batch": 1,
+      "view": "3d",
+      "entry": "assets/characters/kaito-hero-01.js",
+      "description": "An original young hero with layered hair strands, a simple face, a jacket and trousers. Shaded with a 3-step toon ramp and an inked outline shell.",
+      "tags": [
+        "character",
+        "toon",
+        "outline",
+        "hair",
+        "hero"
+      ],
+      "preview": "previews/kaito-hero-01.png",
+      "presets": []
+    },
+    {
+      "id": "ryu-sports-car-01",
+      "name": "Tora GT, sports car",
+      "role": "Vehicles",
+      "agent": "Ryu",
+      "batch": 1,
+      "view": "3d",
+      "entry": "assets/vehicles/ryu-sports-car-01.js",
+      "description": "A fictional two-seat sports car with a clear-coated body, tinted glass cabin, five-spoke rims, and lit headlights and tail lights. Shape and name are original.",
+      "tags": [
+        "vehicle",
+        "car",
+        "clearcoat",
+        "glass",
+        "wheels",
+        "lights"
+      ],
+      "preview": "previews/ryu-sports-car-01.png",
+      "presets": []
+    },
+    {
+      "id": "hana-sakura-burst-01",
+      "name": "Sakura wind and energy burst",
+      "role": "VFX and particles",
+      "agent": "Hana",
+      "batch": 1,
+      "view": "3d",
+      "entry": "assets/vfx/hana-sakura-burst-01.js",
+      "description": "Petals fall and sway in a loop, while sparks burst from a centre point every half second with a fading ring. Additive blending gives a soft glow. Everything is drawn procedurally.",
+      "tags": [
+        "vfx",
+        "particles",
+        "additive",
+        "petals",
+        "burst",
+        "shock ring"
+      ],
+      "preview": "previews/hana-sakura-burst-01.png",
+      "presets": []
+    },
+    {
+      "id": "sora-lighting-presets-01",
+      "name": "Lighting presets: golden hour, neon night, overcast",
+      "role": "Lighting",
+      "agent": "Sora",
+      "batch": 1,
+      "view": "3d",
+      "entry": "assets/lighting/sora-presets.js",
+      "description": "A small stage with a chrome ball, a satin knot and blocks, shown under three original lighting presets. Each preset has its own sky, fog, soft shadows and a mirror-like floor.",
+      "tags": [
+        "lighting",
+        "shadows",
+        "reflections",
+        "sky",
+        "camera looks"
+      ],
+      "preview": "previews/sora-lighting-presets-01.png",
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
+    },
+    {
+      "id": "mei-material-library-01",
+      "name": "Material library: eight surfaces",
+      "role": "Materials",
+      "agent": "Mei",
+      "batch": 1,
+      "view": "3d",
+      "entry": "assets/materials/mei-material-library.js",
+      "description": "Eight test spheres showing brushed metal, chrome, glass, car paint, velvet fabric, a toon skin, a neon glow and a cel-shaded gold. Use it to check how a surface reacts to light.",
+      "tags": [
+        "materials",
+        "pbr",
+        "toon",
+        "metal",
+        "glass",
+        "fabric",
+        "emissive"
+      ],
+      "preview": "previews/mei-material-library-01.png",
+      "presets": []
+    },
+    {
+      "id": "daichi-sfx-pack-01",
+      "name": "Sound pack: five effects and a 20-second loop",
+      "role": "Sound and music",
+      "agent": "Daichi",
+      "batch": 1,
+      "view": "audio",
+      "entry": "assets/sound/daichi-sfx-pack-01.js",
+      "description": "Five short effects (whoosh, chime, power-up, impact boom, sparkle) and one 20-second ambient loop. Made from synthesised tones and noise. 16-bit mono, 22050 Hz.",
+      "tags": [
+        "sound",
+        "sfx",
+        "loop",
+        "synthesised"
+      ],
+      "preview": "previews/daichi-sfx-pack-01.png",
+      "presets": []
+    },
+    {
+      "id": "yuki-street-scene-01",
+      "name": "Tora Street, evening street scene",
+      "role": "Environment, props and graphics",
+      "agent": "Yuki",
+      "batch": 1,
+      "view": "3d",
+      "entry": "assets/environment/yuki-street-scene-01.js",
+      "description": "A short street with four original buildings, glowing signs, lamps, a bus stop, a bench, a vending machine, cones and a crossing. Includes a title card graphic.",
+      "tags": [
+        "environment",
+        "street",
+        "buildings",
+        "signs",
+        "props",
+        "title card"
+      ],
+      "preview": "previews/yuki-street-scene-01.png",
+      "presets": []
+    }
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "date": "2026-12-28",
+      "summary": "First batch: one piece each from the seven agents.",
+      "pieces": [
+        "kaito-hero-01",
+        "ryu-sports-car-01",
+        "hana-sakura-burst-01",
+        "sora-lighting-presets-01",
+        "mei-material-library-01",
+        "daichi-sfx-pack-01",
+        "yuki-street-scene-01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "batch": 1,
+  "date": "2026-12-28",
+  "summary": "First batch: one piece each from the seven agents.",
+  "pieces": [
+    { "id": "kaito-hero-01", "agent": "Kaito", "role": "Characters", "entry": "assets/characters/kaito-hero-01.js", "bossReview": { "score": null, "notes": "" } },
+    { "id": "ryu-sports-car-01", "agent": "Ryu", "role": "Vehicles", "entry": "assets/vehicles/ryu-sports-car-01.js", "bossReview": { "score": null, "notes": "" } },
+    { "id": "hana-sakura-burst-01", "agent": "Hana", "role": "VFX and particles", "entry": "assets/vfx/hana-sakura-burst-01.js", "bossReview": { "score": null, "notes": "" } },
+    { "id": "sora-lighting-presets-01", "agent": "Sora", "role": "Lighting and cameras", "entry": "assets/lighting/sora-presets.js", "bossReview": { "score": null, "notes": "" } },
+    { "id": "mei-material-library-01", "agent": "Mei", "role": "Materials", "entry": "assets/materials/mei-material-library.js", "bossReview": { "score": null, "notes": "" } },
+    { "id": "daichi-sfx-pack-01", "agent": "Daichi", "role": "Sound and music", "entry": "assets/sound/daichi-sfx-pack-01.js", "bossReview": { "score": null, "notes": "" } },
+    { "id": "yuki-street-scene-01", "agent": "Yuki", "role": "Environment, props and graphics", "entry": "assets/environment/yuki-street-scene-01.js", "bossReview": { "score": null, "notes": "" } }
+  ],
+  "bossDecisions": []
+}

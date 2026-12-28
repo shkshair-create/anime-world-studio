@@ -1,0 +1,11 @@
+{
+  "note": "Names of famous characters, brands and car makers that must not appear in piece source. Matching is case-insensitive whole-word. Extend when a new batch needs it.",
+  "terms": [
+    "pikachu", "pokemon", "mario", "nintendo", "zelda", "naruto", "goku", "dragon ball",
+    "one piece", "sailor moon", "ghibli", "totoro", "pixar", "disney", "marvel", "batman",
+    "superman", "spider-man", "ferrari", "lamborghini", "porsche", "mercedes", "bmw", "toyota",
+    "honda", "nissan", "mazda", "subaru", "lexus", "audi", "volkswagen", "chevrolet", "ford",
+    "mustang", "corvette", "tesla", "lego", "coca-cola", "pepsi", "starbucks", "playstation",
+    "xbox", "unreal", "getty", "shutterstock"
+  ]
+}

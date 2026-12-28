@@ -1,0 +1,14 @@
+{
+  "studio": "Anime World Studio",
+  "boss": "Boss Hyv",
+  "audience": "noor",
+  "agents": [
+    { "name": "Kaito", "role": "Characters", "does": "Original anime characters: body, hair, face, outlines, toon shading." },
+    { "name": "Ryu", "role": "Vehicles", "does": "Fictional cars and bikes with clear-coat paint, glass, wheels and lights." },
+    { "name": "Hana", "role": "VFX and particles", "does": "Glowing particle effects, sparks, petals and shock rings." },
+    { "name": "Sora", "role": "Lighting and cameras", "does": "Light presets, soft shadows, reflective floors and camera looks." },
+    { "name": "Mei", "role": "Materials", "does": "Physically based and toon surfaces for testing how light reacts." },
+    { "name": "Daichi", "role": "Sound and music", "does": "Original synthesised sound effects and loops. No samples." },
+    { "name": "Yuki", "role": "Environment, props and graphics", "does": "Streets, buildings, signs, props and title cards." }
+  ]
+}

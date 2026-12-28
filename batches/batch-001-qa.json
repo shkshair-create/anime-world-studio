@@ -1,0 +1,154 @@
+{
+  "batch": 1,
+  "browser": "headless Chromium",
+  "pieces": {
+    "kaito-hero-01": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 146663,
+      "presetShots": [],
+      "stats": {
+        "triangles": 43620,
+        "materials": [
+          "MeshToonMaterial",
+          "MeshBasicMaterial"
+        ],
+        "features": [
+          "gradientMap",
+          "outline"
+        ],
+        "pieceId": "kaito-hero-01",
+        "qaErrors": []
+      },
+      "ms": 18640
+    },
+    "ryu-sports-car-01": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 219603,
+      "presetShots": [],
+      "stats": {
+        "triangles": 11932,
+        "materials": [
+          "MeshPhysicalMaterial",
+          "MeshStandardMaterial"
+        ],
+        "features": [
+          "clearcoat",
+          "emissive"
+        ],
+        "pieceId": "ryu-sports-car-01",
+        "qaErrors": []
+      },
+      "ms": 21649
+    },
+    "hana-sakura-burst-01": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 448476,
+      "presetShots": [],
+      "stats": {
+        "triangles": 192,
+        "materials": [
+          "ShaderMaterial"
+        ],
+        "features": [
+          "additive",
+          "shader"
+        ],
+        "pieceId": "hana-sakura-burst-01",
+        "qaErrors": []
+      },
+      "ms": 18806
+    },
+    "sora-lighting-presets-01": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 144280,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 144215
+        },
+        {
+          "name": "neon-night",
+          "bytes": 117957
+        },
+        {
+          "name": "overcast",
+          "bytes": 115518
+        }
+      ],
+      "stats": {
+        "triangles": 18648,
+        "materials": [
+          "MeshStandardMaterial",
+          "MeshPhysicalMaterial"
+        ],
+        "features": [
+          "clearcoat"
+        ],
+        "pieceId": "sora-lighting-presets-01",
+        "qaErrors": []
+      },
+      "ms": 67388
+    },
+    "mei-material-library-01": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 309102,
+      "presetShots": [],
+      "stats": {
+        "triangles": 48140,
+        "materials": [
+          "MeshPhysicalMaterial",
+          "MeshStandardMaterial",
+          "MeshToonMaterial"
+        ],
+        "features": [
+          "anisotropy",
+          "transmission",
+          "clearcoat",
+          "sheen",
+          "gradientMap",
+          "emissive"
+        ],
+        "pieceId": "mei-material-library-01",
+        "qaErrors": []
+      },
+      "ms": 40337
+    },
+    "daichi-sfx-pack-01": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 39024,
+      "presetShots": [],
+      "stats": {
+        "triangles": 0,
+        "materials": [],
+        "features": [],
+        "pieceId": "daichi-sfx-pack-01",
+        "qaErrors": []
+      },
+      "ms": 10720
+    },
+    "yuki-street-scene-01": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 350362,
+      "presetShots": [],
+      "stats": {
+        "triangles": 3218,
+        "materials": [
+          "MeshStandardMaterial"
+        ],
+        "features": [
+          "emissive"
+        ],
+        "pieceId": "yuki-street-scene-01",
+        "qaErrors": []
+      },
+      "ms": 20632
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "batch": 1,
+    "date": "2026-12-28",
+    "summary": "First batch: one piece each from the seven agents.",
+    "pieces": [
+      "kaito-hero-01",
+      "ryu-sports-car-01",
+      "hana-sakura-burst-01",
+      "sora-lighting-presets-01",
+      "mei-material-library-01",
+      "daichi-sfx-pack-01",
+      "yuki-street-scene-01"
+    ],
+    "bossDecisions": []
+  }
+]

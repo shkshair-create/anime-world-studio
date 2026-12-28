@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="icon" href="data:,">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piece viewer - Anime World Studio</title>
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three/three.module.js",
+    "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+</head>
+<body class="viewer">
+<header class="bar">
+  <a href="index.html">&larr; Studio</a>
+  <h1 id="title">Loading piece...</h1>
+  <span id="sub"></span>
+</header>
+<main id="wrap">
+  <canvas id="c" aria-label="3D preview"></canvas>
+  <div id="status">Loading piece...</div>
+  <aside id="panel">
+    <label>Lighting
+      <select id="preset">
+        <option value="golden-hour">Golden hour</option>
+        <option value="neon-night">Neon night</option>
+        <option value="overcast">Overcast</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="spin" checked> Turn slowly</label>
+    <label class="check"><input type="checkbox" id="bloom" checked> Glow (bloom)</label>
+    <div class="row">
+      <button id="shot" type="button">Save screenshot</button>
+      <button id="title-btn" type="button" hidden>Title card</button>
+    </div>
+    <details open>
+      <summary>Editable settings (JSON)</summary>
+      <textarea id="params" spellcheck="false" aria-label="Editable settings"></textarea>
+      <div class="row">
+        <button id="apply" type="button">Apply</button>
+        <button id="reset" type="button">Reset</button>
+      </div>
+      <p id="perr" class="err"></p>
+    </details>
+    <div id="info"></div>
+  </aside>
+  <div id="audio" hidden></div>
+  <div id="titlecard" hidden>
+    <div id="tc-svg"></div>
+    <button id="tc-close" type="button">Close</button>
+  </div>
+</main>
+<script type="module" src="js/viewer.js"></script>
+</body>
+</html>

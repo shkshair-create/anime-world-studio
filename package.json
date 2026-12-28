@@ -1,0 +1,19 @@
+{
+  "name": "anime-world-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static site of original 3D anime assets made by a small AI studio team. MIT licensed.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "audio": "node tools/make-audio.mjs",
+    "site": "node tools/build-site.mjs",
+    "qa": "node tools/qa-browser.mjs 001",
+    "score": "node tools/score.mjs 001",
+    "build": "node tools/make-audio.mjs && node tools/build-site.mjs",
+    "all": "npm run build && npm run qa && npm run score && node tools/build-site.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "26.3.0"
+  }
+}
