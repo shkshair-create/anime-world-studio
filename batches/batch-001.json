@@ -3,13 +3,79 @@
   "date": "2026-12-28",
   "summary": "First batch: one piece each from the seven agents.",
   "pieces": [
-    { "id": "kaito-hero-01", "agent": "Kaito", "role": "Characters", "entry": "assets/characters/kaito-hero-01.js", "bossReview": { "score": null, "notes": "" } },
-    { "id": "ryu-sports-car-01", "agent": "Ryu", "role": "Vehicles", "entry": "assets/vehicles/ryu-sports-car-01.js", "bossReview": { "score": null, "notes": "" } },
-    { "id": "hana-sakura-burst-01", "agent": "Hana", "role": "VFX and particles", "entry": "assets/vfx/hana-sakura-burst-01.js", "bossReview": { "score": null, "notes": "" } },
-    { "id": "sora-lighting-presets-01", "agent": "Sora", "role": "Lighting and cameras", "entry": "assets/lighting/sora-presets.js", "bossReview": { "score": null, "notes": "" } },
-    { "id": "mei-material-library-01", "agent": "Mei", "role": "Materials", "entry": "assets/materials/mei-material-library.js", "bossReview": { "score": null, "notes": "" } },
-    { "id": "daichi-sfx-pack-01", "agent": "Daichi", "role": "Sound and music", "entry": "assets/sound/daichi-sfx-pack-01.js", "bossReview": { "score": null, "notes": "" } },
-    { "id": "yuki-street-scene-01", "agent": "Yuki", "role": "Environment, props and graphics", "entry": "assets/environment/yuki-street-scene-01.js", "bossReview": { "score": null, "notes": "" } }
+    {
+      "id": "kaito-hero-01",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/kaito-hero-01.js",
+      "bossReview": {
+        "score": 11,
+        "notes": "Needs rework: body is blocky, arms stiff, hair thin, face has no eye detail (no catchlight, tear line, lashes) and no skin shader. Fix: new head with SSS skin, detailed eyes, fuller hair strands, relaxed arm pose, folds at joints."
+      }
+    },
+    {
+      "id": "ryu-sports-car-01",
+      "agent": "Ryu",
+      "role": "Vehicles",
+      "entry": "assets/vehicles/ryu-sports-car-01.js",
+      "bossReview": {
+        "score": 20,
+        "notes": "Good silhouette, readable gloss and reflections. Missing: metallic flakes, clear coat, panel gaps, rubber seals, detailed headlights, brake discs, tyre text. Fix: apply car paint standard next."
+      }
+    },
+    {
+      "id": "hana-sakura-burst-01",
+      "agent": "Hana",
+      "role": "VFX and particles",
+      "entry": "assets/vfx/hana-sakura-burst-01.js",
+      "bossReview": {
+        "score": 21,
+        "notes": "Pretty petal burst and ground ring. Petals over-bloom into white blobs at top. Fix: lower bloom, add petal rotation and depth fade."
+      }
+    },
+    {
+      "id": "sora-lighting-presets-01",
+      "agent": "Sora",
+      "role": "Lighting and cameras",
+      "entry": "assets/lighting/sora-presets.js",
+      "bossReview": {
+        "score": 17,
+        "notes": "Three looks work but the test objects are plain and the sky horizon has a visible kink. Fix: better test set, softer horizon, add shadow softness control."
+      }
+    },
+    {
+      "id": "mei-material-library-01",
+      "agent": "Mei",
+      "role": "Materials",
+      "entry": "assets/materials/mei-material-library.js",
+      "bossReview": {
+        "score": 20,
+        "notes": "Nice variety of 12 spheres (glass, metal, emissive). Not yet to the PBR standard: no maps, no edge wear, dust or fingerprints; emissive sphere blows out. Fix: Mei reworks the library first in Batch 2."
+      }
+    },
+    {
+      "id": "daichi-sfx-pack-01",
+      "agent": "Daichi",
+      "role": "Sound and music",
+      "entry": "assets/sound/daichi-sfx-pack-01.js",
+      "bossReview": {
+        "score": 18,
+        "notes": "Sound pack is valid and loads. Boss cannot judge by ear yet. Fix: add layered whoosh and ambience, loudness normalisation."
+      }
+    },
+    {
+      "id": "yuki-street-scene-01",
+      "agent": "Yuki",
+      "role": "Environment, props and graphics",
+      "entry": "assets/environment/yuki-street-scene-01.js",
+      "bossReview": {
+        "score": 25,
+        "notes": "Strongest piece: believable street, buildings, lamps, bench, cones, good depth. Issues: bus shelter glass looks odd and billboards blow out to white. Fix: shelter frame, tone down billboards."
+      }
+    }
   ],
-  "bossDecisions": []
+  "bossDecisions": [
+    "Batch 1 boss review done. Standard from Batch 2: PBR spec (anime-world-pbr-spec). Priority: skin+eyes, car paint, hair, cloth, car motion.",
+    "Batch 2: Mei reworks Batch 1 materials first; Kaito gets a full face redo."
+  ]
 }

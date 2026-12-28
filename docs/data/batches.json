@@ -12,6 +12,9 @@
       "daichi-sfx-pack-01",
       "yuki-street-scene-01"
     ],
-    "bossDecisions": []
+    "bossDecisions": [
+      "Batch 1 boss review done. Standard from Batch 2: PBR spec (anime-world-pbr-spec). Priority: skin+eyes, car paint, hair, cloth, car motion.",
+      "Batch 2: Mei reworks Batch 1 materials first; Kaito gets a full face redo."
+    ]
   }
 ]
