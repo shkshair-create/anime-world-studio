@@ -62,22 +62,22 @@ Third batch: one new piece from each agent, each an improvement on its batch 2 v
 
 | Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
 |---|---|---|---|---|---|---|---|
-| 1 | Daichi | Sound and music | Sound pack: tyre screech, door close and wind loop | 70 | 70 | pending | Not ranked yet (boss review pending) |
-| 1 | Mei | Materials | PBR material library: clear fingerprints and reusable skin, fabric and paint | 70 | 70 | pending | Not ranked yet (boss review pending) |
-| 3 | Kaito | Characters | Kaito, shaped head, thin hair and hair shadow | 68 | 68 | pending | Not ranked yet (boss review pending) |
-| 3 | Yuki | Environment, props and graphics | Tora Street, smooth glass and a car in the lane | 68 | 68 | pending | Not ranked yet (boss review pending) |
-| 5 | Ryu | Vehicles | Tora GT, reflections, panel gaps and brighter lights | 67 | 67 | pending | Not ranked yet (boss review pending) |
-| 6 | Hana | VFX and particles | Sakura petals, wide exhaust smoke and heat haze | 66 | 66 | pending | Not ranked yet (boss review pending) |
-| 6 | Sora | Lighting and cameras | Lighting test set: smooth horizon, soft vs hard shadow | 66 | 66 | pending | Not ranked yet (boss review pending) |
+| 1 | Mei | Materials | PBR material library: clear fingerprints and reusable skin, fabric and paint | 94 | 70 | 24 | Legend Leader |
+| 2 | Yuki | Environment, props and graphics | Tora Street, smooth glass and a car in the lane | 92 | 68 | 24 | Elite |
+| 3 | Daichi | Sound and music | Sound pack: tyre screech, door close and wind loop | 90 | 70 | 20 | Pro |
+| 4 | Hana | VFX and particles | Sakura petals, wide exhaust smoke and heat haze | 88 | 66 | 22 | Rising |
+| 5 | Kaito | Characters | Kaito, shaped head, thin hair and hair shadow | 87 | 68 | 19 | Apprentice |
+| 6 | Ryu | Vehicles | Tora GT, reflections, panel gaps and brighter lights | 86 | 67 | 19 | Trainee |
+| 7 | Sora | Lighting and cameras | Lighting test set: smooth horizon, soft vs hard shadow | 84 | 66 | 18 | Rework Desk |
 
 ### Needs rework
 
-- Kaito: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
 - Yuki: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
-- Ryu: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8. Glass or metal materials are missing fingerprints. Fix: add a fingerprints map to each glass and metal material.
 - Hana: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+- Kaito: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Ryu: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8. Glass or metal materials are missing fingerprints. Fix: add a fingerprints map to each glass and metal material.
 - Sora: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
 
 ### Boss decisions
 
-- Batch 3 built from the batch 2 boss fix list (priorities quoted in batch-002.json). Boss review pending for all seven pieces.
+- Batch 3 boss review done. Progress is incremental: shapes are still basic. Batch 4 focus: Kaito head sculpt, Ryu wheel close-up and panel lines, smoke on the real car, hair shadow.

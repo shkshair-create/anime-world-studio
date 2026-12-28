@@ -5,165 +5,165 @@
   "entries": [
     {
       "rank": 1,
-      "agent": "Daichi",
-      "role": "Sound and music",
-      "pieceId": "daichi-sfx-pack-03",
-      "pieceName": "Sound pack: tyre screech, door close and wind loop",
-      "score": 70,
-      "auto": 70,
-      "boss": 0,
-      "bossPending": true,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 10,
-        "originality": 10,
-        "boss": 0
-      },
-      "notes": [],
-      "tier": "Not ranked yet (boss review pending)"
-    },
-    {
-      "rank": 1,
       "agent": "Mei",
       "role": "Materials",
       "pieceId": "mei-material-library-03",
       "pieceName": "PBR material library: clear fingerprints and reusable skin, fabric and paint",
-      "score": 70,
+      "score": 94,
       "auto": 70,
-      "boss": 0,
-      "bossPending": true,
+      "boss": 24,
+      "bossPending": false,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
         "pbr": 10,
         "originality": 10,
-        "boss": 0
+        "boss": 24
       },
       "notes": [],
-      "tier": "Not ranked yet (boss review pending)"
+      "tier": "Legend Leader"
     },
     {
-      "rank": 3,
-      "agent": "Kaito",
-      "role": "Characters",
-      "pieceId": "kaito-hero-03",
-      "pieceName": "Kaito, shaped head, thin hair and hair shadow",
-      "score": 68,
-      "auto": 68,
-      "boss": 0,
-      "bossPending": true,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 8,
-        "originality": 10,
-        "boss": 0
-      },
-      "notes": [
-        "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
-      ],
-      "tier": "Not ranked yet (boss review pending)"
-    },
-    {
-      "rank": 3,
+      "rank": 2,
       "agent": "Yuki",
       "role": "Environment, props and graphics",
       "pieceId": "yuki-street-scene-03",
       "pieceName": "Tora Street, smooth glass and a car in the lane",
-      "score": 68,
+      "score": 92,
       "auto": 68,
-      "boss": 0,
-      "bossPending": true,
+      "boss": 24,
+      "bossPending": false,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
         "pbr": 8,
         "originality": 10,
-        "boss": 0
+        "boss": 24
       },
       "notes": [
         "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
         "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
       ],
-      "tier": "Not ranked yet (boss review pending)"
+      "tier": "Elite"
+    },
+    {
+      "rank": 3,
+      "agent": "Daichi",
+      "role": "Sound and music",
+      "pieceId": "daichi-sfx-pack-03",
+      "pieceName": "Sound pack: tyre screech, door close and wind loop",
+      "score": 90,
+      "auto": 70,
+      "boss": 20,
+      "bossPending": false,
+      "parts": {
+        "loads": 20,
+        "preview": 15,
+        "size": 15,
+        "pbr": 10,
+        "originality": 10,
+        "boss": 20
+      },
+      "notes": [],
+      "tier": "Pro"
+    },
+    {
+      "rank": 4,
+      "agent": "Hana",
+      "role": "VFX and particles",
+      "pieceId": "hana-sakura-burst-03",
+      "pieceName": "Sakura petals, wide exhaust smoke and heat haze",
+      "score": 88,
+      "auto": 66,
+      "boss": 22,
+      "bossPending": false,
+      "parts": {
+        "loads": 20,
+        "preview": 15,
+        "size": 15,
+        "pbr": 6,
+        "originality": 10,
+        "boss": 22
+      },
+      "notes": [
+        "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+        "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+      ],
+      "tier": "Rising"
     },
     {
       "rank": 5,
+      "agent": "Kaito",
+      "role": "Characters",
+      "pieceId": "kaito-hero-03",
+      "pieceName": "Kaito, shaped head, thin hair and hair shadow",
+      "score": 87,
+      "auto": 68,
+      "boss": 19,
+      "bossPending": false,
+      "parts": {
+        "loads": 20,
+        "preview": 15,
+        "size": 15,
+        "pbr": 8,
+        "originality": 10,
+        "boss": 19
+      },
+      "notes": [
+        "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
+      ],
+      "tier": "Apprentice"
+    },
+    {
+      "rank": 6,
       "agent": "Ryu",
       "role": "Vehicles",
       "pieceId": "ryu-sports-car-03",
       "pieceName": "Tora GT, reflections, panel gaps and brighter lights",
-      "score": 67,
+      "score": 86,
       "auto": 67,
-      "boss": 0,
-      "bossPending": true,
+      "boss": 19,
+      "bossPending": false,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
         "pbr": 7,
         "originality": 10,
-        "boss": 0
+        "boss": 19
       },
       "notes": [
         "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
         "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
         "Glass or metal materials are missing fingerprints. Fix: add a fingerprints map to each glass and metal material."
       ],
-      "tier": "Not ranked yet (boss review pending)"
+      "tier": "Trainee"
     },
     {
-      "rank": 6,
-      "agent": "Hana",
-      "role": "VFX and particles",
-      "pieceId": "hana-sakura-burst-03",
-      "pieceName": "Sakura petals, wide exhaust smoke and heat haze",
-      "score": 66,
-      "auto": 66,
-      "boss": 0,
-      "bossPending": true,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 6,
-        "originality": 10,
-        "boss": 0
-      },
-      "notes": [
-        "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
-        "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
-      ],
-      "tier": "Not ranked yet (boss review pending)"
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "agent": "Sora",
       "role": "Lighting and cameras",
       "pieceId": "sora-lighting-presets-03",
       "pieceName": "Lighting test set: smooth horizon, soft vs hard shadow",
-      "score": 66,
+      "score": 84,
       "auto": 66,
-      "boss": 0,
-      "bossPending": true,
+      "boss": 18,
+      "bossPending": false,
       "parts": {
         "loads": 20,
         "preview": 15,
         "size": 15,
         "pbr": 6,
         "originality": 10,
-        "boss": 0
+        "boss": 18
       },
       "notes": [
         "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
         "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
       ],
-      "tier": "Not ranked yet (boss review pending)"
+      "tier": "Rework Desk"
     }
   ],
   "history": [
@@ -515,165 +515,165 @@
       "entries": [
         {
           "rank": 1,
-          "agent": "Daichi",
-          "role": "Sound and music",
-          "pieceId": "daichi-sfx-pack-03",
-          "pieceName": "Sound pack: tyre screech, door close and wind loop",
-          "score": 70,
-          "auto": 70,
-          "boss": 0,
-          "bossPending": true,
-          "parts": {
-            "loads": 20,
-            "preview": 15,
-            "size": 15,
-            "pbr": 10,
-            "originality": 10,
-            "boss": 0
-          },
-          "notes": [],
-          "tier": "Not ranked yet (boss review pending)"
-        },
-        {
-          "rank": 1,
           "agent": "Mei",
           "role": "Materials",
           "pieceId": "mei-material-library-03",
           "pieceName": "PBR material library: clear fingerprints and reusable skin, fabric and paint",
-          "score": 70,
+          "score": 94,
           "auto": 70,
-          "boss": 0,
-          "bossPending": true,
+          "boss": 24,
+          "bossPending": false,
           "parts": {
             "loads": 20,
             "preview": 15,
             "size": 15,
             "pbr": 10,
             "originality": 10,
-            "boss": 0
+            "boss": 24
           },
           "notes": [],
-          "tier": "Not ranked yet (boss review pending)"
+          "tier": "Legend Leader"
         },
         {
-          "rank": 3,
-          "agent": "Kaito",
-          "role": "Characters",
-          "pieceId": "kaito-hero-03",
-          "pieceName": "Kaito, shaped head, thin hair and hair shadow",
-          "score": 68,
-          "auto": 68,
-          "boss": 0,
-          "bossPending": true,
-          "parts": {
-            "loads": 20,
-            "preview": 15,
-            "size": 15,
-            "pbr": 8,
-            "originality": 10,
-            "boss": 0
-          },
-          "notes": [
-            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
-          ],
-          "tier": "Not ranked yet (boss review pending)"
-        },
-        {
-          "rank": 3,
+          "rank": 2,
           "agent": "Yuki",
           "role": "Environment, props and graphics",
           "pieceId": "yuki-street-scene-03",
           "pieceName": "Tora Street, smooth glass and a car in the lane",
-          "score": 68,
+          "score": 92,
           "auto": 68,
-          "boss": 0,
-          "bossPending": true,
+          "boss": 24,
+          "bossPending": false,
           "parts": {
             "loads": 20,
             "preview": 15,
             "size": 15,
             "pbr": 8,
             "originality": 10,
-            "boss": 0
+            "boss": 24
           },
           "notes": [
             "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
             "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
           ],
-          "tier": "Not ranked yet (boss review pending)"
+          "tier": "Elite"
+        },
+        {
+          "rank": 3,
+          "agent": "Daichi",
+          "role": "Sound and music",
+          "pieceId": "daichi-sfx-pack-03",
+          "pieceName": "Sound pack: tyre screech, door close and wind loop",
+          "score": 90,
+          "auto": 70,
+          "boss": 20,
+          "bossPending": false,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 10,
+            "originality": 10,
+            "boss": 20
+          },
+          "notes": [],
+          "tier": "Pro"
+        },
+        {
+          "rank": 4,
+          "agent": "Hana",
+          "role": "VFX and particles",
+          "pieceId": "hana-sakura-burst-03",
+          "pieceName": "Sakura petals, wide exhaust smoke and heat haze",
+          "score": 88,
+          "auto": 66,
+          "boss": 22,
+          "bossPending": false,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 6,
+            "originality": 10,
+            "boss": 22
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Rising"
         },
         {
           "rank": 5,
+          "agent": "Kaito",
+          "role": "Characters",
+          "pieceId": "kaito-hero-03",
+          "pieceName": "Kaito, shaped head, thin hair and hair shadow",
+          "score": 87,
+          "auto": 68,
+          "boss": 19,
+          "bossPending": false,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 8,
+            "originality": 10,
+            "boss": 19
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
+          ],
+          "tier": "Apprentice"
+        },
+        {
+          "rank": 6,
           "agent": "Ryu",
           "role": "Vehicles",
           "pieceId": "ryu-sports-car-03",
           "pieceName": "Tora GT, reflections, panel gaps and brighter lights",
-          "score": 67,
+          "score": 86,
           "auto": 67,
-          "boss": 0,
-          "bossPending": true,
+          "boss": 19,
+          "bossPending": false,
           "parts": {
             "loads": 20,
             "preview": 15,
             "size": 15,
             "pbr": 7,
             "originality": 10,
-            "boss": 0
+            "boss": 19
           },
           "notes": [
             "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
             "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
             "Glass or metal materials are missing fingerprints. Fix: add a fingerprints map to each glass and metal material."
           ],
-          "tier": "Not ranked yet (boss review pending)"
+          "tier": "Trainee"
         },
         {
-          "rank": 6,
-          "agent": "Hana",
-          "role": "VFX and particles",
-          "pieceId": "hana-sakura-burst-03",
-          "pieceName": "Sakura petals, wide exhaust smoke and heat haze",
-          "score": 66,
-          "auto": 66,
-          "boss": 0,
-          "bossPending": true,
-          "parts": {
-            "loads": 20,
-            "preview": 15,
-            "size": 15,
-            "pbr": 6,
-            "originality": 10,
-            "boss": 0
-          },
-          "notes": [
-            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
-            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
-          ],
-          "tier": "Not ranked yet (boss review pending)"
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "agent": "Sora",
           "role": "Lighting and cameras",
           "pieceId": "sora-lighting-presets-03",
           "pieceName": "Lighting test set: smooth horizon, soft vs hard shadow",
-          "score": 66,
+          "score": 84,
           "auto": 66,
-          "boss": 0,
-          "bossPending": true,
+          "boss": 18,
+          "bossPending": false,
           "parts": {
             "loads": 20,
             "preview": 15,
             "size": 15,
             "pbr": 6,
             "originality": 10,
-            "boss": 0
+            "boss": 18
           },
           "notes": [
             "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
             "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
           ],
-          "tier": "Not ranked yet (boss review pending)"
+          "tier": "Rework Desk"
         }
       ]
     }

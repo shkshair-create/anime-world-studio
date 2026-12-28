@@ -8,52 +8,73 @@
       "agent": "Kaito",
       "role": "Characters",
       "entry": "assets/characters/kaito-hero-03.js",
-      "bossReview": { "score": null, "notes": "" }
+      "bossReview": {
+        "score": 19,
+        "notes": "Hair strands are thinner and more numerous, but the head is still a plain ball and there is no visible hair shadow on the face. Fix: sculpt a jaw and chin, add hair shadow, shape the cap into a hairline."
+      }
     },
     {
       "id": "ryu-sports-car-03",
       "agent": "Ryu",
       "role": "Vehicles",
       "entry": "assets/vehicles/ryu-sports-car-03.js",
-      "bossReview": { "score": null, "notes": "" }
+      "bossReview": {
+        "score": 19,
+        "notes": "Looks almost the same as Batch 2: headlights glow a little more, but panel gaps, brake disc and a stronger clear coat are not visible in the frame. Fix: show the wheel close-up, add visible panel lines, deeper paint reflection."
+      }
     },
     {
       "id": "hana-sakura-burst-03",
       "agent": "Hana",
       "role": "VFX and particles",
       "entry": "assets/vfx/hana-sakura-burst-03.js",
-      "bossReview": { "score": null, "notes": "" }
+      "bossReview": {
+        "score": 22,
+        "notes": "Smoke is now wider and softer and rises from a car-sized block. The block is a stand-in, and heat haze is not visible. Fix: place the smoke on Ryu's car, add real haze distortion."
+      }
     },
     {
       "id": "sora-lighting-presets-03",
       "agent": "Sora",
       "role": "Lighting and cameras",
       "entry": "assets/lighting/sora-lighting-presets-03.js",
-      "bossReview": { "score": null, "notes": "" }
+      "bossReview": {
+        "score": 18,
+        "notes": "Horizon kink is gone and there are extra props. Soft versus hard shadow comparison is still not clear on screen. Fix: two side-by-side shadow tests."
+      }
     },
     {
       "id": "mei-material-library-03",
       "agent": "Mei",
       "role": "Materials",
       "entry": "assets/materials/mei-material-library-03.js",
-      "bossReview": { "score": null, "notes": "" }
+      "bossReview": {
+        "score": 24,
+        "notes": "Fingerprint swirls are now faintly visible on glass and metal. Library is consistent and strong. Fix: make fingerprints a bit stronger, add skin and fabric spheres."
+      }
     },
     {
       "id": "daichi-sfx-pack-03",
       "agent": "Daichi",
       "role": "Sound and music",
       "entry": "assets/sound/daichi-sfx-pack-03.js",
-      "bossReview": { "score": null, "notes": "" }
+      "bossReview": {
+        "score": 20,
+        "notes": "New sounds and valid format, checked by file only, not by ear. Fix: add a waveform view and a short loudness note."
+      }
     },
     {
       "id": "yuki-street-scene-03",
       "agent": "Yuki",
       "role": "Environment, props and graphics",
       "entry": "assets/environment/yuki-street-scene-03.js",
-      "bossReview": { "score": null, "notes": "" }
+      "bossReview": {
+        "score": 24,
+        "notes": "A car now sits in the lane and bollards were added: the street feels alive. Shelter glass is still blotchy. Fix: smoother glass, car wheels and lights."
+      }
     }
   ],
   "bossDecisions": [
-    "Batch 3 built from the batch 2 boss fix list (priorities quoted in batch-002.json). Boss review pending for all seven pieces."
+    "Batch 3 boss review done. Progress is incremental: shapes are still basic. Batch 4 focus: Kaito head sculpt, Ryu wheel close-up and panel lines, smoke on the real car, hair shadow."
   ]
 }
