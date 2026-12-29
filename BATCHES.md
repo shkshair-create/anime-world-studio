@@ -225,3 +225,19 @@ Batch 11: one new piece, a ready-made 3D human base (man-photoreal-fullbody-11).
 ### Boss decisions
 
 - Batch 11 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 12 (2026-12-29)
+
+Batch 12: one new piece, a head and face pass on the ready-made 3D human base (man-photoreal-fullbody-12). The face colour is projected from a reference close-up photo onto the head, with a short hair cut, a canvas-iris eye pair, a plain shirt and shorts. Built only from CC0 inputs: the AGPL hair, eyebrow and clothes proxies from batch 11 are not used. Status: partial. The face colour is flat and the hair and clothes are simple shells. Boss review pending.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Man, head and face work on the ready-made 3D base (batch 12) | 64 | 64 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8. Set original to true and license to MIT in the settings block.
+
+### Boss decisions
+
+- Batch 12 boss review not done yet. Scores stay empty until the boss review is run.

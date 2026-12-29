@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-29",
   "scale": "70 automated points plus 30 boss review points",
-  "latestBatch": 11,
+  "latestBatch": 12,
   "entries": [
     {
       "rank": 1,
       "agent": "Mei",
       "role": "Characters",
-      "pieceId": "man-photoreal-fullbody-11",
-      "pieceName": "Man, ready-made 3D human base with clothes (batch 11)",
+      "pieceId": "man-photoreal-fullbody-12",
+      "pieceName": "Man, head and face work on the ready-made 3D base (batch 12)",
       "score": 64,
       "auto": 64,
       "boss": 0,
@@ -943,6 +943,37 @@
           "role": "Characters",
           "pieceId": "man-photoreal-fullbody-11",
           "pieceName": "Man, ready-made 3D human base with clothes (batch 11)",
+          "score": 64,
+          "auto": 64,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 6,
+            "originality": 8,
+            "boss": 0
+          },
+          "notes": [
+            "No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.",
+            "Set original to true and license to MIT in the settings block."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "date": "2026-12-29",
+      "entries": [
+        {
+          "rank": 1,
+          "agent": "Mei",
+          "role": "Characters",
+          "pieceId": "man-photoreal-fullbody-12",
+          "pieceName": "Man, head and face work on the ready-made 3D base (batch 12)",
           "score": 64,
           "auto": 64,
           "boss": 0,
