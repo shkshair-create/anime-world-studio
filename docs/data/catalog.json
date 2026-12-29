@@ -579,6 +579,63 @@
         "golden-hour",
         "neon-night"
       ]
+    },
+    {
+      "id": "aki-anime-fullbody-05",
+      "name": "Aki, anime full-body character (revision 5)",
+      "role": "Characters",
+      "agent": "Kaito",
+      "batch": 5,
+      "view": "3d",
+      "entry": "assets/characters/aki-anime-fullbody-05.js",
+      "description": "Aki is an original anime-style character, about 1.7 units tall, with a large head, layered blue eyes with two highlights and an upper lash line, and a fringe with a ponytail that sways. She wears a navy blazer open over a white shirt, a red ribbon tie and a pleated skirt that sways, with tights and white boots. Cel shading with a 3-step ramp and a clean outline on every solid part. Two poses (stand, wave) and two expressions (calm, happy) can be switched in the settings. She breathes, blinks, sways her hair and skirt, and turns her head toward a look-at point. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "character",
+        "anime",
+        "toon",
+        "outline",
+        "eyes",
+        "hair",
+        "cloth",
+        "rig",
+        "poses",
+        "expressions"
+      ],
+      "preview": null,
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
+    },
+    {
+      "id": "tomas-human-fullbody-05",
+      "name": "Tomas Hale, realistic full-body character (revision 5)",
+      "role": "Characters",
+      "agent": "Mei",
+      "batch": 5,
+      "view": "3d",
+      "entry": "assets/characters/tomas-human-fullbody-05.js",
+      "description": "Tomas Hale is an original realistic adult figure, about 1.82 units tall (about 7.5 heads), standing in a relaxed pose or a wave pose. He has a shaped head with a jaw, chin, cheekbones, brow ridge, nose with nostrils, lips and ears. His eyes have a sclera, an iris with fibres and a pupil, and upper and lower lids that close. His hair is a shell of clumps with a hairline, shadow on the forehead and flyaway strands. He wears an open-front jacket over a shirt, trousers, and leather shoes with soles and laces. Each hand has five jointed fingers and a thumb. The body breathes, blinks, shifts weight slightly and turns its head to a look-at target. Two poses and two expressions can be switched in the settings. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "character",
+        "realistic",
+        "human",
+        "full body",
+        "rig",
+        "skin",
+        "cloth",
+        "hair",
+        "eyes",
+        "hands",
+        "poses"
+      ],
+      "preview": null,
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
     }
   ],
   "batches": [
@@ -633,6 +690,15 @@
         "tomas-human-fullbody-04",
         "ryu-garage-04",
         "yuki-props-04"
+      ]
+    },
+    {
+      "batch": 5,
+      "date": "2026-12-29",
+      "summary": "Batch 5 is a second revision of the two batch 4 characters, and it holds only these two. Mei rebuilds Tomas Hale (realistic) with a shaped head (jaw, cheekbones, brow ridge, nose, lips, ears), eyes with lids that close, hair clumps with forehead shadow, an open jacket over a shirt, trousers, shoes with laces, five-finger hands, a breathing rig, blinking and a head look-at, and three light presets. Kaito rebuilds Aki (anime) with cel shading and an outline, larger layered eyes, layered hair clumps with a fringe, a ponytail and cloth sway, a school outfit, boots and a ribbon, and idle motion. Batch 4 stays as history. Cars and props are not in this batch. Scores stay empty until the boss review is run.",
+      "pieces": [
+        "aki-anime-fullbody-05",
+        "tomas-human-fullbody-05"
       ]
     }
   ]

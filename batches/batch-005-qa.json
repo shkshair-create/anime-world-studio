@@ -1,0 +1,72 @@
+{
+  "batch": 5,
+  "browser": "headless Chromium",
+  "pieces": {
+    "aki-anime-fullbody-05": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 123299,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 123299
+        },
+        {
+          "name": "neon-night",
+          "bytes": 55447
+        },
+        {
+          "name": "overcast",
+          "bytes": 95657
+        }
+      ],
+      "stats": {
+        "triangles": 27116,
+        "materials": [
+          "MeshToonMaterial",
+          "MeshBasicMaterial"
+        ],
+        "features": [
+          "gradientMap",
+          "outline"
+        ],
+        "pieceId": "aki-anime-fullbody-05",
+        "qaErrors": []
+      },
+      "ms": 36134
+    },
+    "tomas-human-fullbody-05": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 140979,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 140979
+        },
+        {
+          "name": "neon-night",
+          "bytes": 65922
+        },
+        {
+          "name": "overcast",
+          "bytes": 101510
+        }
+      ],
+      "stats": {
+        "triangles": 246256,
+        "materials": [
+          "MeshStandardMaterial",
+          "MeshPhysicalMaterial"
+        ],
+        "features": [
+          "sheen",
+          "clearcoat"
+        ],
+        "pieceId": "tomas-human-fullbody-05",
+        "qaErrors": []
+      },
+      "ms": 43620
+    }
+  }
+}

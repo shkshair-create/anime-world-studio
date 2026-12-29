@@ -103,3 +103,21 @@ Batch 4 narrows the scope to characters, cars and objects. Sora (lighting), Hana
 ### Boss decisions
 
 - Batch 4 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 5 (2026-12-29)
+
+Batch 5 is a second revision of the two batch 4 characters, and it holds only these two. Mei rebuilds Tomas Hale (realistic) with a shaped head (jaw, cheekbones, brow ridge, nose, lips, ears), eyes with lids that close, hair clumps with forehead shadow, an open jacket over a shirt, trousers, shoes with laces, five-finger hands, a breathing rig, blinking and a head look-at, and three light presets. Kaito rebuilds Aki (anime) with cel shading and an outline, larger layered eyes, layered hair clumps with a fringe, a ponytail and cloth sway, a school outfit, boots and a ribbon, and idle motion. Batch 4 stays as history. Cars and props are not in this batch. Scores stay empty until the boss review is run.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Tomas Hale, realistic full-body character (revision 5) | 68 | 68 | pending | Not ranked yet (boss review pending) |
+| 2 | Kaito | Characters | Aki, anime full-body character (revision 5) | 67 | 67 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Kaito: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+
+### Boss decisions
+
+- Batch 5 boss review not done yet. Scores stay empty until the boss review is run.

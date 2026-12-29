@@ -313,6 +313,14 @@ qa.setPreset = (name) => {
   qa.frames = 0;
 };
 
+// Used by tools/render-views.mjs to take close-up and side pictures of a piece.
+qa.setCamera = (pos, target) => {
+  camera.position.fromArray(pos);
+  controls.target.fromArray(target);
+  controls.update();
+  qa.frames = 0;
+};
+
 const clock = new THREE.Clock();
 function frame() {
   requestAnimationFrame(frame);

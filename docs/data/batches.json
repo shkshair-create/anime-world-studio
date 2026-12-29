@@ -65,5 +65,17 @@
     "bossDecisions": [
       "Batch 4 boss review not done yet. Scores stay empty until the boss review is run."
     ]
+  },
+  {
+    "batch": 5,
+    "date": "2026-12-29",
+    "summary": "Batch 5 is a second revision of the two batch 4 characters, and it holds only these two. Mei rebuilds Tomas Hale (realistic) with a shaped head (jaw, cheekbones, brow ridge, nose, lips, ears), eyes with lids that close, hair clumps with forehead shadow, an open jacket over a shirt, trousers, shoes with laces, five-finger hands, a breathing rig, blinking and a head look-at, and three light presets. Kaito rebuilds Aki (anime) with cel shading and an outline, larger layered eyes, layered hair clumps with a fringe, a ponytail and cloth sway, a school outfit, boots and a ribbon, and idle motion. Batch 4 stays as history. Cars and props are not in this batch. Scores stay empty until the boss review is run.",
+    "pieces": [
+      "aki-anime-fullbody-05",
+      "tomas-human-fullbody-05"
+    ],
+    "bossDecisions": [
+      "Batch 5 boss review not done yet. Scores stay empty until the boss review is run."
+    ]
   }
 ]
