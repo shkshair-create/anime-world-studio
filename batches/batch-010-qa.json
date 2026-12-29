@@ -1,0 +1,39 @@
+{
+  "batch": 10,
+  "browser": "headless Chromium",
+  "pieces": {
+    "man-photoreal-fullbody-10": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 134486,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 134486
+        },
+        {
+          "name": "neon-night",
+          "bytes": 39504
+        },
+        {
+          "name": "overcast",
+          "bytes": 104786
+        }
+      ],
+      "stats": {
+        "triangles": 43620,
+        "materials": [
+          "MeshToonMaterial",
+          "MeshBasicMaterial"
+        ],
+        "features": [
+          "gradientMap",
+          "outline"
+        ],
+        "pieceId": "kaito-hero-01",
+        "qaErrors": []
+      },
+      "ms": 36530
+    }
+  }
+}

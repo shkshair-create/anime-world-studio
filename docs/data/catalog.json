@@ -864,6 +864,35 @@
         "neon-night",
         "overcast"
       ]
+    },
+    {
+      "id": "man-photoreal-fullbody-10",
+      "name": "Man, photo-based realistic full-body character (batch 10)",
+      "role": "Characters",
+      "agent": "Mei",
+      "batch": 10,
+      "view": "3d",
+      "entry": "assets/characters/man-photoreal-fullbody-10.js",
+      "description": "A fictional adult man, about 1.80 units tall (about 7.5 heads), made as a 3D figure with textures taken from three AI reference photos (front, side and back) and a face close-up. The photos are projected onto the body in rest pose, so the textures stay on each body part while it moves. He wears a dark jacket with a collar, cuffs and a hem, dark jeans and white sneakers with soles. His head has a jaw, chin, cheekbones, a nose, lips, ears, carved eye sockets, eyes with irises and lids that blink, and dark hair with a hairline and strands. He breathes, shifts weight and turns his head toward a look-at point. Three poses are available: relaxed, crossed arms and walking. The shape is a sculpted approximation of the photos, not a scan.",
+      "tags": [
+        "character",
+        "realistic",
+        "human",
+        "full body",
+        "photo texture",
+        "rig",
+        "skin",
+        "cloth",
+        "hair",
+        "eyes",
+        "poses"
+      ],
+      "preview": "previews/man-photoreal-fullbody-10.png",
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
     }
   ],
   "batches": [
@@ -963,6 +992,14 @@
       "pieces": [
         "tomas-human-fullbody-09",
         "aki-anime-fullbody-09"
+      ]
+    },
+    {
+      "batch": 10,
+      "date": "2026-12-29",
+      "summary": "Batch 10: one new piece, a photo-based realistic man (man-photoreal-fullbody-10). Built from three AI reference photos (front, side, back) and a face close-up, projected onto a sculpted body in rest pose. Status: in progress. Boss review pending.",
+      "pieces": [
+        "man-photoreal-fullbody-10"
       ]
     }
   ]

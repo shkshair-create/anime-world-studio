@@ -193,3 +193,19 @@ Batch 9: design lock (docs/design/tomas-aki-design-04.md) and head and face work
 ### Boss decisions
 
 - Batch 9 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 10 (2026-12-29)
+
+Batch 10: one new piece, a photo-based realistic man (man-photoreal-fullbody-10). Built from three AI reference photos (front, side, back) and a face close-up, projected onto a sculpted body in rest pose. Status: in progress. Boss review pending.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Man, photo-based realistic full-body character (batch 10) | 68 | 68 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+
+### Boss decisions
+
+- Batch 10 boss review not done yet. Scores stay empty until the boss review is run.

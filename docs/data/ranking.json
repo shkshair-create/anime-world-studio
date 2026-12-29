@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-29",
   "scale": "70 automated points plus 30 boss review points",
-  "latestBatch": 9,
+  "latestBatch": 10,
   "entries": [
     {
       "rank": 1,
       "agent": "Mei",
       "role": "Characters",
-      "pieceId": "tomas-human-fullbody-09",
-      "pieceName": "Tomas Hale, realistic full-body character (revision 9)",
+      "pieceId": "man-photoreal-fullbody-10",
+      "pieceName": "Man, photo-based realistic full-body character (batch 10)",
       "score": 68,
       "auto": 68,
       "boss": 0,
@@ -23,30 +23,6 @@
       },
       "notes": [
         "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
-      ],
-      "tier": "Not ranked yet (boss review pending)"
-    },
-    {
-      "rank": 2,
-      "agent": "Kaito",
-      "role": "Characters",
-      "pieceId": "aki-anime-fullbody-09",
-      "pieceName": "Aki, anime full-body character (revision 9)",
-      "score": 67,
-      "auto": 67,
-      "boss": 0,
-      "bossPending": true,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 7,
-        "originality": 10,
-        "boss": 0
-      },
-      "notes": [
-        "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
-        "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
       ],
       "tier": "Not ranked yet (boss review pending)"
     }
@@ -921,6 +897,35 @@
           "notes": [
             "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
             "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "date": "2026-12-29",
+      "entries": [
+        {
+          "rank": 1,
+          "agent": "Mei",
+          "role": "Characters",
+          "pieceId": "man-photoreal-fullbody-10",
+          "pieceName": "Man, photo-based realistic full-body character (batch 10)",
+          "score": 68,
+          "auto": 68,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 8,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
           ],
           "tier": "Not ranked yet (boss review pending)"
         }

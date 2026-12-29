@@ -125,5 +125,16 @@
     "bossDecisions": [
       "Batch 9 boss review not done yet. Scores stay empty until the boss review is run."
     ]
+  },
+  {
+    "batch": 10,
+    "date": "2026-12-29",
+    "summary": "Batch 10: one new piece, a photo-based realistic man (man-photoreal-fullbody-10). Built from three AI reference photos (front, side, back) and a face close-up, projected onto a sculpted body in rest pose. Status: in progress. Boss review pending.",
+    "pieces": [
+      "man-photoreal-fullbody-10"
+    ],
+    "bossDecisions": [
+      "Batch 10 boss review not done yet. Scores stay empty until the boss review is run."
+    ]
   }
 ]
