@@ -602,7 +602,7 @@ export function build(THREE, params = {}) {
   const P = { ...meta.params, ...params };
   const phone = P.mode === 'phone' || (typeof globalThis.matchMedia === 'function' && globalThis.matchMedia('(max-width: 700px), (pointer: coarse)').matches);
   const rand = rng(P.seed);
-  const st = phone ? 1.6 : 1;
+  const st = phone ? 1.6 : 1.06;
 
   const grp = new THREE.Group();
   grp.name = meta.id;

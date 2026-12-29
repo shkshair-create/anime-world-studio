@@ -121,3 +121,21 @@ Batch 5 is a second revision of the two batch 4 characters, and it holds only th
 ### Boss decisions
 
 - Batch 5 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 6 (2026-12-29)
+
+Batch 6: Tomas Hale revision 6 (Partial: smoother face, belt over the hem, eyes bigger, hair off the cheeks) and Aki revision 6 (Partial: eyes and white shirt with red tie now show, fringe above the eyes, neck thicker). Both are about 230k and 31k triangles. Scores are automatic; boss review pending.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Tomas Hale, realistic full-body character (revision 6) | 68 | 68 | pending | Not ranked yet (boss review pending) |
+| 2 | Kaito | Characters | Aki, anime full-body character (revision 6) | 67 | 67 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Kaito: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+
+### Boss decisions
+
+- Batch 6 boss review not done yet. Scores stay empty until the boss review is run.

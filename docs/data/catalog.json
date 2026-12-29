@@ -601,7 +601,7 @@
         "poses",
         "expressions"
       ],
-      "preview": null,
+      "preview": "previews/aki-anime-fullbody-05.png",
       "presets": [
         "golden-hour",
         "neon-night",
@@ -630,7 +630,64 @@
         "hands",
         "poses"
       ],
-      "preview": null,
+      "preview": "previews/tomas-human-fullbody-05.png",
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
+    },
+    {
+      "id": "tomas-human-fullbody-06",
+      "name": "Tomas Hale, realistic full-body character (revision 6)",
+      "role": "Characters",
+      "agent": "Mei",
+      "batch": 6,
+      "view": "3d",
+      "entry": "assets/characters/tomas-human-fullbody-06.js",
+      "description": "Tomas Hale is an original realistic adult figure, about 1.82 units tall (about 7.5 heads), standing in a relaxed pose or a wave pose. His torso is a smooth loft with a chest and a waist. He wears a closed jacket with a zip and a V-collar that shows a shirt, trousers, and leather shoes with soles and laces. His head has a jaw, chin, cheekbones, brow ridge, a nose with wings and nostrils, lips with a cupid's bow, and ears. His eyes sit in carved sockets, with a sclera, an iris with fibres and a pupil, and upper and lower lids that close. His hair is a shell of clumps with a hairline and strands. Each hand is about face length, with five jointed digits and knuckles. The body breathes, blinks, shifts weight slightly and turns its head to a look-at target. Two poses and two expressions can be switched in the settings. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "character",
+        "realistic",
+        "human",
+        "full body",
+        "rig",
+        "skin",
+        "cloth",
+        "hair",
+        "eyes",
+        "hands",
+        "poses"
+      ],
+      "preview": "previews/tomas-human-fullbody-06.png",
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
+    },
+    {
+      "id": "aki-anime-fullbody-06",
+      "name": "Aki, anime full-body character (revision 6)",
+      "role": "Characters",
+      "agent": "Kaito",
+      "batch": 6,
+      "view": "3d",
+      "entry": "assets/characters/aki-anime-fullbody-06.js",
+      "description": "Aki is an original anime-style character, about 1.95 units tall (about 6.5 heads), with a large-eyed face, layered blue eyes with two highlights and an upper lash line, and layered bangs with a ponytail that sways. She wears a navy blazer open over a white shirt, a red ribbon tie and a pleated skirt that flares and sways, with tights and white boots. Cel shading with a 3-step ramp and an outline whose width changes by part. Two poses (stand, wave) and two expressions (calm, happy) can be switched in the settings. She breathes, blinks, sways her hair and skirt, and turns her head toward a look-at point. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "character",
+        "anime",
+        "toon",
+        "outline",
+        "eyes",
+        "hair",
+        "cloth",
+        "rig",
+        "poses",
+        "expressions"
+      ],
+      "preview": "previews/aki-anime-fullbody-06.png",
       "presets": [
         "golden-hour",
         "neon-night",
@@ -699,6 +756,15 @@
       "pieces": [
         "aki-anime-fullbody-05",
         "tomas-human-fullbody-05"
+      ]
+    },
+    {
+      "batch": 6,
+      "date": "2026-12-29",
+      "summary": "Batch 6: Tomas Hale revision 6 (Partial: smoother face, belt over the hem, eyes bigger, hair off the cheeks) and Aki revision 6 (Partial: eyes and white shirt with red tie now show, fringe above the eyes, neck thicker). Both are about 230k and 31k triangles. Scores are automatic; boss review pending.",
+      "pieces": [
+        "tomas-human-fullbody-06",
+        "aki-anime-fullbody-06"
       ]
     }
   ]

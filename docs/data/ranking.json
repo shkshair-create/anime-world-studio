@@ -1,60 +1,14 @@
 {
   "updated": "2026-12-29",
   "scale": "70 automated points plus 30 boss review points",
-  "latestBatch": 4,
+  "latestBatch": 6,
   "entries": [
     {
       "rank": 1,
-      "agent": "Ryu",
-      "role": "Vehicles",
-      "pieceId": "ryu-garage-04",
-      "pieceName": "Ryu garage: Tora GT upgrade and Nami City hatch",
-      "score": 69,
-      "auto": 69,
-      "boss": 0,
-      "bossPending": true,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 9,
-        "originality": 10,
-        "boss": 0
-      },
-      "notes": [
-        "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
-      ],
-      "tier": "Not ranked yet (boss review pending)"
-    },
-    {
-      "rank": 1,
-      "agent": "Yuki",
-      "role": "Environment, props and graphics",
-      "pieceId": "yuki-props-04",
-      "pieceName": "Yuki props: katana, backpack, helmet and vending machine",
-      "score": 69,
-      "auto": 69,
-      "boss": 0,
-      "bossPending": true,
-      "parts": {
-        "loads": 20,
-        "preview": 15,
-        "size": 15,
-        "pbr": 9,
-        "originality": 10,
-        "boss": 0
-      },
-      "notes": [
-        "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
-      ],
-      "tier": "Not ranked yet (boss review pending)"
-    },
-    {
-      "rank": 3,
       "agent": "Mei",
       "role": "Characters",
-      "pieceId": "tomas-human-fullbody-04",
-      "pieceName": "Tomas Hale, realistic full-body character",
+      "pieceId": "tomas-human-fullbody-06",
+      "pieceName": "Tomas Hale, realistic full-body character (revision 6)",
       "score": 68,
       "auto": 68,
       "boss": 0,
@@ -73,11 +27,11 @@
       "tier": "Not ranked yet (boss review pending)"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "agent": "Kaito",
       "role": "Characters",
-      "pieceId": "aki-anime-fullbody-04",
-      "pieceName": "Aki, anime full-body character",
+      "pieceId": "aki-anime-fullbody-06",
+      "pieceName": "Aki, anime full-body character (revision 6)",
       "score": 67,
       "auto": 67,
       "boss": 0,
@@ -687,6 +641,112 @@
           "role": "Characters",
           "pieceId": "aki-anime-fullbody-04",
           "pieceName": "Aki, anime full-body character",
+          "score": 67,
+          "auto": 67,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 7,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "date": "2026-12-29",
+      "entries": [
+        {
+          "rank": 1,
+          "agent": "Mei",
+          "role": "Characters",
+          "pieceId": "tomas-human-fullbody-05",
+          "pieceName": "Tomas Hale, realistic full-body character (revision 5)",
+          "score": 68,
+          "auto": 68,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 8,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 2,
+          "agent": "Kaito",
+          "role": "Characters",
+          "pieceId": "aki-anime-fullbody-05",
+          "pieceName": "Aki, anime full-body character (revision 5)",
+          "score": 67,
+          "auto": 67,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 7,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "date": "2026-12-29",
+      "entries": [
+        {
+          "rank": 1,
+          "agent": "Mei",
+          "role": "Characters",
+          "pieceId": "tomas-human-fullbody-06",
+          "pieceName": "Tomas Hale, realistic full-body character (revision 6)",
+          "score": 68,
+          "auto": 68,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 8,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 2,
+          "agent": "Kaito",
+          "role": "Characters",
+          "pieceId": "aki-anime-fullbody-06",
+          "pieceName": "Aki, anime full-body character (revision 6)",
           "score": 67,
           "auto": 67,
           "boss": 0,

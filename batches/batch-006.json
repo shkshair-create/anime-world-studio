@@ -1,13 +1,23 @@
 {
   "batch": 6,
   "date": "2026-12-29",
-  "summary": "Batch 6 (in progress).",
+  "summary": "Batch 6: Tomas Hale revision 6 (Partial: smoother face, belt over the hem, eyes bigger, hair off the cheeks) and Aki revision 6 (Partial: eyes and white shirt with red tie now show, fringe above the eyes, neck thicker). Both are about 230k and 31k triangles. Scores are automatic; boss review pending.",
   "pieces": [
     {
       "id": "tomas-human-fullbody-06",
       "agent": "Mei",
       "role": "Characters",
       "entry": "assets/characters/tomas-human-fullbody-06.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "aki-anime-fullbody-06",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/aki-anime-fullbody-06.js",
       "bossReview": {
         "score": null,
         "notes": ""
