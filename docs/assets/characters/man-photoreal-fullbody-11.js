@@ -1,6 +1,7 @@
 // Man, ready-made 3D human base, batch 11. Original code, MIT. Imports nothing: THREE is passed in.
 // The body is the MakeHuman base mesh (hm08, CC0), shaped with its young male macro target and scaled to 1.80 m.
-// Clothes, hair and eyebrows are MakeHuman CC0 proxies fitted to the base by barycentric weights.
+// Licence fix (batch 13): the clothes, hair and eyebrows were AGPLv3 files and have been removed from this piece.
+// Only the CC0 body is loaded now. The figure is unclothed until a CC0 replacement is fitted (see man-photoreal-fullbody-13).
 // The binary parts, skeleton and manifest live in docs/assets/models/man-11/ and are loaded by preload().
 // Rig: the MakeHuman default skeleton (163 bones, skin weights from the same CC0 source). Poses rotate bones.
 // Eyes are small spheres on the eye bones with a canvas iris and a lid cap for the blink.
@@ -10,20 +11,20 @@
 
 export const meta = {
   id: 'man-photoreal-fullbody-11',
-  name: 'Man, ready-made 3D human base with clothes (batch 11)',
+  name: 'Man, ready-made 3D human base, body only (batch 11, licence fix)',
   role: 'Characters',
   agent: 'Mei',
   batch: 11,
   view: '3d',
   tags: ['character', 'realistic', 'human', 'full body', 'rig', 'clothes', 'hair', 'poses', 'makehuman'],
   original: false,
-  license: 'CC0 1.0 (MakeHuman assets, see docs/ASSET-LICENSES.md)',
-  description: 'A fictional adult man built on the free MakeHuman base body (CC0). He wears a navy jacket, a white tee, blue jeans and white sneakers, with dark hair of medium length. Status: partial, the body shape, the lower legs and the clothes fit still look artificial. The body is rigged with the MakeHuman skeleton. Poses: relaxed, arms crossed, walking. Idle: breathing, weight shift, blinking and a head that looks at the viewer.',
+  license: 'CC0 1.0 (MakeHuman body, see docs/ASSET-LICENSES.md)',
+  description: 'A fictional adult man built on the free MakeHuman base body (CC0). Licence fix: the jacket, tee, jeans, sneakers, hair and eyebrows came from AGPLv3 files, so they were removed and this piece now shows the bare CC0 body only. Status: retired from the look, kept for reference; see man-photoreal-fullbody-13 for the replacement. Poses: relaxed, arms crossed, walking.',
   materials: [
-    'MeshStandardMaterial (skin, clothes, hair: skinned meshes with flat colours)',
+    'MeshPhysicalMaterial (skin: skinned mesh with flat colour)',
     'MeshPhysicalMaterial (eyes: sclera, canvas iris, clear coat)',
   ],
-  sources: ['MakeHuman base mesh hm08, skeleton and skin weights (CC0)', 'MakeHuman clothes, hair and eyebrow proxies (CC0)'],
+  sources: ['MakeHuman base mesh hm08, skeleton and skin weights (CC0)', 'MakeHuman clothes, hair and eyebrow proxies (removed: AGPLv3, not CC0)'],
   fonts: [],
   presets: ['golden-hour', 'neon-night', 'overcast'],
   params: { pose: 'relaxed', lookAt: [0.4, 1.66, 2.6] },

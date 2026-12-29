@@ -8,60 +8,6 @@
    "color": "#c8977a",
    "kind": "skin",
    "bytes": 1666312
-  },
-  {
-   "name": "eyebrows",
-   "file": "eyebrows.bin",
-   "vertices": 124,
-   "triangles": 192,
-   "color": "#2a1e16",
-   "kind": "hair",
-   "bytes": 9248
-  },
-  {
-   "name": "hair",
-   "file": "hair.bin",
-   "vertices": 2314,
-   "triangles": 3460,
-   "color": "#2a1e16",
-   "kind": "hair",
-   "bytes": 171104
-  },
-  {
-   "name": "tshirt",
-   "file": "tshirt.bin",
-   "vertices": 710,
-   "triangles": 1328,
-   "color": "#eeeeea",
-   "kind": "cloth",
-   "bytes": 55696
-  },
-  {
-   "name": "jeans",
-   "file": "jeans.bin",
-   "vertices": 886,
-   "triangles": 1712,
-   "color": "#3b5a86",
-   "kind": "cloth",
-   "bytes": 70160
-  },
-  {
-   "name": "jacket",
-   "file": "jacket.bin",
-   "vertices": 1563,
-   "triangles": 2900,
-   "color": "#1d2238",
-   "kind": "cloth",
-   "bytes": 122328
-  },
-  {
-   "name": "shoes",
-   "file": "shoes.bin",
-   "vertices": 1306,
-   "triangles": 2560,
-   "color": "#eeeeea",
-   "kind": "cloth",
-   "bytes": 103856
   }
  ],
  "units": "metres",
@@ -231,5 +177,6 @@
   "tongue06.R",
   "tongue07.L",
   "tongue07.R"
- ]
+ ],
+ "note": "Batch 13 licence fix: the hair, eyebrows, jacket, tshirt, jeans and shoes parts were removed because they came from AGPLv3 files. Only the CC0 body remains."
 }
