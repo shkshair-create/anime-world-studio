@@ -1,7 +1,7 @@
 // Takes extra pictures of one piece from chosen camera positions (front, three-quarter, side, close-ups).
 // Serves docs/ on localhost, opens the piece in the viewer in headless Chromium, then moves the camera
 // with the viewer's setCamera hook and saves one PNG per view.
-// Usage: node tools/render-views.mjs <piece-id> <views.json> <out-dir> [preset] [width] [height]
+// Usage: node tools/render-views.mjs <piece-id> <views.json> <out-dir> [preset] [width] [height] [params-json]
 // views.json is an object: { "front": { "pos": [x, y, z], "target": [x, y, z] }, ... }
 import { createServer } from 'node:http';
 import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
@@ -11,9 +11,9 @@ import puppeteer from 'puppeteer-core';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const docs = join(root, 'docs');
-const [pieceId, viewsPath, outDir, presetArg = 'golden-hour', wArg = '1280', hArg = '720'] = process.argv.slice(2);
+const [pieceId, viewsPath, outDir, presetArg = 'golden-hour', wArg = '1280', hArg = '720', paramsArg = ''] = process.argv.slice(2);
 if (!pieceId || !viewsPath || !outDir) {
-  console.error('Usage: node tools/render-views.mjs <piece-id> <views.json> <out-dir> [preset] [width] [height]');
+  console.error('Usage: node tools/render-views.mjs <piece-id> <views.json> <out-dir> [preset] [width] [height] [params-json]');
   process.exit(1);
 }
 const views = JSON.parse(readFileSync(viewsPath, 'utf8'));
@@ -52,6 +52,17 @@ page.on('pageerror', (e) => errors.push(String(e.message || e).slice(0, 200)));
 page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text().slice(0, 200)); });
 await page.goto(`${base}/viewer.html?piece=${pieceId}&clean=1&qa=1`, { waitUntil: 'load', timeout: 60000 });
 await page.waitForFunction(() => window.__qa && window.__qa.ready, { timeout: 120000, polling: 250 });
+if (paramsArg) {
+  // Optional JSON of settings to merge (for example {"pose":"pockets","expression":"smile"}), applied like the Apply button.
+  await page.evaluate((json) => {
+    const ta = document.getElementById('params');
+    const cur = JSON.parse(ta.value || '{}');
+    Object.assign(cur, JSON.parse(json));
+    ta.value = JSON.stringify(cur);
+    document.getElementById('apply').click();
+  }, paramsArg);
+  await new Promise((r) => setTimeout(r, 2500));
+}
 if (presetArg !== 'golden-hour') {
   await page.evaluate((n) => window.__qa.setPreset(n), presetArg);
 }

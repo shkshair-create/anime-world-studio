@@ -1,0 +1,30 @@
+{
+  "batch": 9,
+  "date": "2026-12-29",
+  "summary": "Batch 9: design lock (docs/design/tomas-aki-design-04.md) and head and face work. Tomas revision 9: pocket pose with hands in the pockets position, slimmer knuckles. Aki revision 9: head and hair rebuilt. Status: Partial. Boss review pending.",
+  "pieces": [
+    {
+      "id": "tomas-human-fullbody-09",
+      "agent": "Mei",
+      "role": "Characters",
+      "entry": "assets/characters/tomas-human-fullbody-09.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "aki-anime-fullbody-09",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/aki-anime-fullbody-09.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    }
+  ],
+  "bossDecisions": [
+    "Batch 9 boss review not done yet. Scores stay empty until the boss review is run."
+  ]
+}
