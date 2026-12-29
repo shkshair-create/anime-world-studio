@@ -209,3 +209,19 @@ Batch 10: one new piece, a photo-based realistic man (man-photoreal-fullbody-10)
 ### Boss decisions
 
 - Batch 10 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 11 (2026-12-29)
+
+Batch 11: one new piece, a ready-made 3D human base (man-photoreal-fullbody-11). Built on the MakeHuman base body (CC0), rigged with its skeleton, with CC0 clothes, hair and eyebrows fitted to the body. Poses: relaxed, arms crossed (weak), walking (not checked in renders). Status: partial. The figure loads and animates, but the legs, clothes fit and hair still look artificial, and it is not yet close to a real human. Boss review pending.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Man, ready-made 3D human base with clothes (batch 11) | 64 | 64 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8. Set original to true and license to MIT in the settings block.
+
+### Boss decisions
+
+- Batch 11 boss review not done yet. Scores stay empty until the boss review is run.

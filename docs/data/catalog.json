@@ -893,6 +893,33 @@
         "neon-night",
         "overcast"
       ]
+    },
+    {
+      "id": "man-photoreal-fullbody-11",
+      "name": "Man, ready-made 3D human base with clothes (batch 11)",
+      "role": "Characters",
+      "agent": "Mei",
+      "batch": 11,
+      "view": "3d",
+      "entry": "assets/characters/man-photoreal-fullbody-11.js",
+      "description": "A fictional adult man built on the free MakeHuman base body (CC0). He wears a navy jacket, a white tee, blue jeans and white sneakers, with dark hair of medium length. Status: partial, the body shape, the lower legs and the clothes fit still look artificial. The body is rigged with the MakeHuman skeleton. Poses: relaxed, arms crossed, walking. Idle: breathing, weight shift, blinking and a head that looks at the viewer.",
+      "tags": [
+        "character",
+        "realistic",
+        "human",
+        "full body",
+        "rig",
+        "clothes",
+        "hair",
+        "poses",
+        "makehuman"
+      ],
+      "preview": null,
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
     }
   ],
   "batches": [
@@ -1000,6 +1027,14 @@
       "summary": "Batch 10: one new piece, a photo-based realistic man (man-photoreal-fullbody-10). Built from three AI reference photos (front, side, back) and a face close-up, projected onto a sculpted body in rest pose. Status: in progress. Boss review pending.",
       "pieces": [
         "man-photoreal-fullbody-10"
+      ]
+    },
+    {
+      "batch": 11,
+      "date": "2026-12-29",
+      "summary": "Batch 11: one new piece, a ready-made 3D human base (man-photoreal-fullbody-11). Built on the MakeHuman base body (CC0), rigged with its skeleton, with CC0 clothes, hair and eyebrows fitted to the body. Poses: relaxed, arms crossed (weak), walking (not checked in renders). Status: partial. The figure loads and animates, but the legs, clothes fit and hair still look artificial, and it is not yet close to a real human. Boss review pending.",
+      "pieces": [
+        "man-photoreal-fullbody-11"
       ]
     }
   ]

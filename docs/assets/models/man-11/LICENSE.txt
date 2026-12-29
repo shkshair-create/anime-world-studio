@@ -1,0 +1,16 @@
+Attribution for the man-11 model files (docs/assets/models/man-11/).
+
+Body base mesh, skeleton (default.mhskel), skin weights (default_weights.mhw) and the young male
+macro target: MakeHuman base "hm08". The source file says it "was explicitly released as CC0 in
+September 2020". Copyright (c) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier.
+Source: https://github.com/makehumancommunity/makehuman (data/3dobjs, data/rigs, data/targets).
+
+Clothes (jacket01, tshirt01, jeans01, shoes02), hair (mhair01) and eyebrows (eyebrow001):
+MakeHuman community assets. Source: https://github.com/dmaugis/makehuman-py3-assets (branch 1.0.x).
+The MakeHuman asset repository lists the packs as CC0: https://github.com/Makehuman-2/MH2_Asset_Repository_CCO
+The clothes and hair files in the py3 repository carry no separate licence file; the CC0 basis is the
+MH2 asset repository listing. This is noted in docs/ASSET-LICENSES.md.
+
+The full CC0 1.0 Universal text is in LICENSE-CC0.txt in this folder.
+The binary and JSON files were produced from these sources by an original conversion script (no
+changes to the licence terms). No photos of real people are used in the model files.

@@ -1,0 +1,20 @@
+{
+  "batch": 11,
+  "date": "2026-12-29",
+  "summary": "Batch 11: one new piece, a ready-made 3D human base (man-photoreal-fullbody-11). Built on the MakeHuman base body (CC0), rigged with its skeleton, with CC0 clothes, hair and eyebrows fitted to the body. Poses: relaxed, arms crossed (weak), walking (not checked in renders). Status: partial. The figure loads and animates, but the legs, clothes fit and hair still look artificial, and it is not yet close to a real human. Boss review pending.",
+  "pieces": [
+    {
+      "id": "man-photoreal-fullbody-11",
+      "agent": "Mei",
+      "role": "Characters",
+      "entry": "assets/characters/man-photoreal-fullbody-11.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    }
+  ],
+  "bossDecisions": [
+    "Batch 11 boss review not done yet. Scores stay empty until the boss review is run."
+  ]
+}

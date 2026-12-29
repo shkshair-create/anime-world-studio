@@ -237,6 +237,8 @@ async function loadPiece(id) {
   state.loaded = false;
   setStatus('Loading piece...');
   const mod = await import(new URL('../' + item.entry, import.meta.url).href);
+  // Optional: pieces that load binary files or textures await them here, before build().
+  if (typeof mod.preload === 'function') await mod.preload(THREE);
   state.mod = mod;
   const meta = mod.meta;
   state.params = JSON.parse(JSON.stringify(meta.params || {}));
