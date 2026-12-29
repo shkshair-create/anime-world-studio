@@ -1,0 +1,122 @@
+{
+  "batch": 4,
+  "browser": "headless Chromium",
+  "pieces": {
+    "aki-anime-fullbody-04": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 112946,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 112946
+        },
+        {
+          "name": "overcast",
+          "bytes": 82976
+        }
+      ],
+      "stats": {
+        "triangles": 46776,
+        "materials": [
+          "MeshToonMaterial",
+          "MeshBasicMaterial"
+        ],
+        "features": [
+          "gradientMap",
+          "outline"
+        ],
+        "pieceId": "aki-anime-fullbody-04",
+        "qaErrors": []
+      },
+      "ms": 25052
+    },
+    "tomas-human-fullbody-04": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 104788,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 104788
+        },
+        {
+          "name": "overcast",
+          "bytes": 71182
+        }
+      ],
+      "stats": {
+        "triangles": 31468,
+        "materials": [
+          "MeshStandardMaterial",
+          "MeshPhysicalMaterial"
+        ],
+        "features": [
+          "sheen",
+          "clearcoat"
+        ],
+        "pieceId": "tomas-human-fullbody-04",
+        "qaErrors": []
+      },
+      "ms": 27314
+    },
+    "ryu-garage-04": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 192190,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 192190
+        },
+        {
+          "name": "overcast",
+          "bytes": 184863
+        }
+      ],
+      "stats": {
+        "triangles": 69210,
+        "materials": [
+          "MeshPhysicalMaterial",
+          "MeshStandardMaterial"
+        ],
+        "features": [
+          "clearcoat",
+          "emissive"
+        ],
+        "pieceId": "ryu-garage-04",
+        "qaErrors": []
+      },
+      "ms": 42212
+    },
+    "yuki-props-04": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 201497,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 201497
+        },
+        {
+          "name": "neon-night",
+          "bytes": 106055
+        }
+      ],
+      "stats": {
+        "triangles": 11396,
+        "materials": [
+          "MeshStandardMaterial",
+          "MeshPhysicalMaterial"
+        ],
+        "features": [
+          "clearcoat",
+          "emissive"
+        ],
+        "pieceId": "yuki-props-04",
+        "qaErrors": []
+      },
+      "ms": 34698
+    }
+  }
+}

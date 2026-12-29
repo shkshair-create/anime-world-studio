@@ -477,6 +477,108 @@
         "overcast",
         "neon-night"
       ]
+    },
+    {
+      "id": "aki-anime-fullbody-04",
+      "name": "Aki, anime full-body character",
+      "role": "Characters",
+      "agent": "Kaito",
+      "batch": 4,
+      "view": "3d",
+      "entry": "assets/characters/aki-anime-fullbody-04.js",
+      "description": "Aki is an original anime full-body figure about 1.7 units tall, with a jointed rig. Cel shading uses a three-step toon ramp and an inverted-hull outline. The eyes have a sclera, a layered iris with fibres, a pupil and two catchlights, plus an upper lash line; they blink. The hair is made of strand clumps in root-to-tip colour, with bangs, side locks, long back hair and a ponytail. The head has a jaw and chin shape, small nose and mouth, and brows. The jacket has fold displacement and a zip. Idle motion: breathing, blinking, head turn and arm sway. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "character",
+        "anime",
+        "full body",
+        "rig",
+        "toon",
+        "outline",
+        "eyes",
+        "hair",
+        "cloth"
+      ],
+      "preview": "previews/aki-anime-fullbody-04.png",
+      "presets": [
+        "golden-hour",
+        "overcast"
+      ]
+    },
+    {
+      "id": "tomas-human-fullbody-04",
+      "name": "Tomas Hale, realistic full-body character",
+      "role": "Characters",
+      "agent": "Mei",
+      "batch": 4,
+      "view": "3d",
+      "entry": "assets/characters/tomas-human-fullbody-04.js",
+      "description": "Tomas Hale is an original realistic adult figure about 1.8 units tall, standing in an idle pose. He has a head with brow ridge, nose, lips, chin and jaw, a real-looking iris with fibres, short hair made of strands, a neck, a shirt with folds and a watch, trousers, leather shoes with laces, and arms with five-finger hands. The skin uses a canvas albedo map and a pore normal map at normal strength 0.8. Idle motion: breathing, blinking, a slight head turn and arm sway. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "character",
+        "realistic",
+        "human",
+        "full body",
+        "rig",
+        "skin",
+        "cloth",
+        "hair",
+        "eyes",
+        "hands"
+      ],
+      "preview": "previews/tomas-human-fullbody-04.png",
+      "presets": [
+        "golden-hour",
+        "overcast"
+      ]
+    },
+    {
+      "id": "ryu-garage-04",
+      "name": "Ryu garage: Tora GT upgrade and Nami City hatch",
+      "role": "Vehicles",
+      "agent": "Ryu",
+      "batch": 4,
+      "view": "3d",
+      "entry": "assets/vehicles/ryu-garage-04.js",
+      "description": "Two original cars in one garage. The Tora GT is a low sports coupe in red with a smooth lofted body, a glass cabin with a paint roof band, seats and a steering wheel inside, panel gap lines, lens headlights and taillights, a front grille, side mirrors, and wheels with tread, rims, drilled brake discs and red calipers. The Nami City is a teal hatchback with a taller greenhouse, rear glass, a rear bench and the same wheel and light parts. Set the show parameter to tora, nami or both. Hero mode on desktop, lighter mode on phones.",
+      "tags": [
+        "vehicle",
+        "sports car",
+        "hatchback",
+        "wheels",
+        "brake disc",
+        "glass",
+        "interior",
+        "panel gaps",
+        "lights"
+      ],
+      "preview": "previews/ryu-garage-04.png",
+      "presets": [
+        "golden-hour",
+        "overcast"
+      ]
+    },
+    {
+      "id": "yuki-props-04",
+      "name": "Yuki props: katana, backpack, helmet and vending machine",
+      "role": "Environment",
+      "agent": "Yuki",
+      "batch": 4,
+      "view": "3d",
+      "entry": "assets/environment/yuki-props-04.js",
+      "description": "Four original props on a plain floor. A katana on two wooden cradles, with a curved extruded blade, a guard, a handle wrapped in a diamond cord pattern and a pommel. A dark green backpack with a front pocket, a zip, a top handle and side webbing. A matte full-face motorbike helmet with a tinted visor, a chin bar and vents. A vending machine with a glass display window, four rows of cans, a lit top sign and a selection panel with an emissive screen. Hero mode on desktop, lighter mode on phones. No bicycle in this batch.",
+      "tags": [
+        "props",
+        "katana",
+        "backpack",
+        "motorbike helmet",
+        "vending machine",
+        "objects"
+      ],
+      "preview": "previews/yuki-props-04.png",
+      "presets": [
+        "golden-hour",
+        "neon-night"
+      ]
     }
   ],
   "batches": [
@@ -520,6 +622,17 @@
         "mei-material-library-03",
         "daichi-sfx-pack-03",
         "yuki-street-scene-03"
+      ]
+    },
+    {
+      "batch": 4,
+      "date": "2026-12-29",
+      "summary": "Batch 4 narrows the scope to characters, cars and objects. Sora (lighting), Hana (VFX) and Daichi (sound) are skipped this batch. Kaito adds Aki, a full-body anime character built from cel shading, an outline, eyes with layered irises, strand hair, cloth folds, a rig and a breathing idle. Mei adds Tomas Hale, a full-body realistic character with skin, hair, shirt, trousers and shoes, with the skin, cloth and paint ideas re-implemented inside the file. Ryu adds a garage scene with the Tora GT sports car (curved body, panel gaps, round lamps, brake discs and calipers, tyre tread, interior behind the glass, mirrors and grille) and a new hatchback, Nami City. Yuki adds four props: a katana, a backpack, a full-face motorbike helmet and a vending machine. This is a first pass. Renders show the characters are still basic (small heads, blocky limbs, hair as strands), and the batch 3 gaps (hair shadow, brake disc visibility, headlight shape, panel gaps) are only partly closed. Each piece has a hero mode (desktop) and a lighter phone mode.",
+      "pieces": [
+        "aki-anime-fullbody-04",
+        "tomas-human-fullbody-04",
+        "ryu-garage-04",
+        "yuki-props-04"
       ]
     }
   ]

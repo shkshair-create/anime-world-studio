@@ -1,0 +1,50 @@
+{
+  "batch": 4,
+  "date": "2026-12-29",
+  "summary": "Batch 4 narrows the scope to characters, cars and objects. Sora (lighting), Hana (VFX) and Daichi (sound) are skipped this batch. Kaito adds Aki, a full-body anime character built from cel shading, an outline, eyes with layered irises, strand hair, cloth folds, a rig and a breathing idle. Mei adds Tomas Hale, a full-body realistic character with skin, hair, shirt, trousers and shoes, with the skin, cloth and paint ideas re-implemented inside the file. Ryu adds a garage scene with the Tora GT sports car (curved body, panel gaps, round lamps, brake discs and calipers, tyre tread, interior behind the glass, mirrors and grille) and a new hatchback, Nami City. Yuki adds four props: a katana, a backpack, a full-face motorbike helmet and a vending machine. This is a first pass. Renders show the characters are still basic (small heads, blocky limbs, hair as strands), and the batch 3 gaps (hair shadow, brake disc visibility, headlight shape, panel gaps) are only partly closed. Each piece has a hero mode (desktop) and a lighter phone mode.",
+  "pieces": [
+    {
+      "id": "aki-anime-fullbody-04",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/aki-anime-fullbody-04.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tomas-human-fullbody-04",
+      "agent": "Mei",
+      "role": "Characters",
+      "entry": "assets/characters/tomas-human-fullbody-04.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "ryu-garage-04",
+      "agent": "Ryu",
+      "role": "Vehicles",
+      "entry": "assets/vehicles/ryu-garage-04.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "yuki-props-04",
+      "agent": "Yuki",
+      "role": "Environment, props and graphics",
+      "entry": "assets/environment/yuki-props-04.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    }
+  ],
+  "bossDecisions": [
+    "Batch 4 boss review not done yet. Scores stay empty until the boss review is run."
+  ]
+}

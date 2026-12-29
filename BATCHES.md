@@ -81,3 +81,25 @@ Third batch: one new piece from each agent, each an improvement on its batch 2 v
 ### Boss decisions
 
 - Batch 3 boss review done. Progress is incremental: shapes are still basic. Batch 4 focus: Kaito head sculpt, Ryu wheel close-up and panel lines, smoke on the real car, hair shadow.
+
+## Batch 4 (2026-12-29)
+
+Batch 4 narrows the scope to characters, cars and objects. Sora (lighting), Hana (VFX) and Daichi (sound) are skipped this batch. Kaito adds Aki, a full-body anime character built from cel shading, an outline, eyes with layered irises, strand hair, cloth folds, a rig and a breathing idle. Mei adds Tomas Hale, a full-body realistic character with skin, hair, shirt, trousers and shoes, with the skin, cloth and paint ideas re-implemented inside the file. Ryu adds a garage scene with the Tora GT sports car (curved body, panel gaps, round lamps, brake discs and calipers, tyre tread, interior behind the glass, mirrors and grille) and a new hatchback, Nami City. Yuki adds four props: a katana, a backpack, a full-face motorbike helmet and a vending machine. This is a first pass. Renders show the characters are still basic (small heads, blocky limbs, hair as strands), and the batch 3 gaps (hair shadow, brake disc visibility, headlight shape, panel gaps) are only partly closed. Each piece has a hero mode (desktop) and a lighter phone mode.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Ryu | Vehicles | Ryu garage: Tora GT upgrade and Nami City hatch | 69 | 69 | pending | Not ranked yet (boss review pending) |
+| 1 | Yuki | Environment, props and graphics | Yuki props: katana, backpack, helmet and vending machine | 69 | 69 | pending | Not ranked yet (boss review pending) |
+| 3 | Mei | Characters | Tomas Hale, realistic full-body character | 68 | 68 | pending | Not ranked yet (boss review pending) |
+| 4 | Kaito | Characters | Aki, anime full-body character | 67 | 67 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Ryu: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Yuki: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Mei: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Kaito: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+
+### Boss decisions
+
+- Batch 4 boss review not done yet. Scores stay empty until the boss review is run.

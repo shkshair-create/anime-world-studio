@@ -36,6 +36,14 @@ Batch 3 notes (added by hand; `npm run score -- 003` rewrites BATCHES.md and ran
 - The viewer's shared lighting module moved to the batch 3 version, so batch 1 and 2 pieces were re-checked in the browser after the change.
 - Boss review fields are left empty for Hyv to fill in.
 
+## Batch 4 notes
+
+- Scope: characters, cars and objects only. Sora (lighting), Hana (VFX) and Daichi (sound) are skipped in this batch, so batch 3 versions of those pieces stay as they are.
+- New pieces: Aki (anime full body, Kaito), Tomas Hale (realistic full body, Mei), Ryu garage with the Tora GT and the Nami City hatch (Ryu), and Yuki props (katana, backpack, helmet, vending machine).
+- Renders were checked in headless Chromium from the default camera only. The characters are first-pass, basic shapes; see the batch 4 summary in BATCHES.md.
+- The batch 4 boss review is empty (score null) until Hyv fills it in. Batch 1 to 3 scores are unchanged.
+- Run the batch 4 checks with `npm run qa -- 004` and `npm run score -- 004`.
+
 The site is plain static files in `docs/`. three.js is vendored in `docs/vendor/three/` (MIT), so no CDN is needed.
 
 ## Rules
