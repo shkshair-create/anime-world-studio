@@ -1,0 +1,131 @@
+{
+ "parts": [
+  {
+   "name": "body",
+   "file": "body.bin",
+   "vertices": 21833,
+   "triangles": 36972,
+   "kind": "skin",
+   "bytes": 1666312,
+   "texture": "body_albedo.jpg",
+   "normal": "body_normal.jpg",
+   "roughness": "body_roughness.jpg"
+  },
+  {
+   "name": "hair",
+   "file": "hair.bin",
+   "vertices": 737,
+   "triangles": 1160,
+   "kind": "hair",
+   "bytes": 55192,
+   "texture": "hair_albedo.png",
+   "normal": "hair_normal.jpg",
+   "colour": [
+    63,
+    54,
+    49
+   ]
+  },
+  {
+   "name": "eyebrows",
+   "file": "eyebrows.bin",
+   "vertices": 126,
+   "triangles": 192,
+   "kind": "hair",
+   "bytes": 9360,
+   "texture": "eyebrow_albedo.png",
+   "colour": [
+    34,
+    24,
+    20
+   ]
+  },
+  {
+   "name": "jacket",
+   "file": "jacket.bin",
+   "vertices": 3178,
+   "triangles": 4712,
+   "kind": "cloth",
+   "bytes": 234512,
+   "texture": "jacket_albedo.jpg",
+   "normal": "jacket_normal.jpg",
+   "colour": [
+    24,
+    26,
+    38
+   ]
+  },
+  {
+   "name": "jeans",
+   "file": "jeans.bin",
+   "vertices": 670,
+   "triangles": 1118,
+   "kind": "cloth",
+   "bytes": 50936,
+   "texture": "jeans_albedo.jpg",
+   "colour": [
+    62,
+    92,
+    128
+   ]
+  },
+  {
+   "name": "tee",
+   "file": "tee.bin",
+   "vertices": 2648,
+   "triangles": 4758,
+   "kind": "cloth",
+   "bytes": 205384,
+   "texture": "tee_albedo.jpg",
+   "normal": "tee_normal.jpg",
+   "colour": [
+    200,
+    200,
+    206
+   ]
+  },
+  {
+   "name": "sneakers",
+   "file": "sneakers.bin",
+   "vertices": 1744,
+   "triangles": 3064,
+   "kind": "cloth",
+   "bytes": 134432,
+   "texture": "sneaker_albedo.jpg",
+   "colour": [
+    186,
+    184,
+    180
+   ]
+  }
+ ],
+ "units": "metres",
+ "height": 1.8,
+ "atlas": 1024,
+ "eyeOffset": {
+  "L": [
+   0.0,
+   0.0,
+   0.20376
+  ],
+  "R": [
+   0.0,
+   0.0,
+   0.20376
+  ]
+ },
+ "eyes": {
+  "irisRadius": 0.00522,
+  "eyeRadius": 0.012,
+  "sclera": "#e4dfd6",
+  "K": 4979.1
+ },
+ "face": {
+  "Ex": 0.0,
+  "Ey": 1.6721,
+  "Ez": 0.0022,
+  "K": 4979.1,
+  "jawFactor": 0.965
+ },
+ "note": "man-13: CC0 body (MakeHuman core) with CC0 hm08 hair, brows and clothes; lashes drawn in code. See LICENSE.txt."
+}

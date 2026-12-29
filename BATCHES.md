@@ -216,7 +216,7 @@ Batch 11: one new piece, a ready-made 3D human base (man-photoreal-fullbody-11).
 
 | Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
 |---|---|---|---|---|---|---|---|
-| 1 | Mei | Characters | Man, ready-made 3D human base with clothes (batch 11) | 64 | 64 | pending | Not ranked yet (boss review pending) |
+| 1 | Mei | Characters | Man, ready-made 3D human base, body only (batch 11, licence fix) | 64 | 64 | pending | Not ranked yet (boss review pending) |
 
 ### Needs rework
 
@@ -241,3 +241,19 @@ Batch 12: one new piece, a head and face pass on the ready-made 3D human base (m
 ### Boss decisions
 
 - Batch 12 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 13 (2026-12-29)
+
+Batch 13: one new piece, a full-body man on the ready-made 3D human base (man-photoreal-fullbody-13), with a licence fix to batch 11. The AGPLv3 clothes, hair and eyebrow files from batch 11 are removed from the repository (no force push). Batch 13 uses only CC0 inputs: the MakeHuman base body, the hm08 short hair, eyebrows, casual suit 05 (navy jacket and blue jeans), casual suit 06 (white tee) and shoes 05 (sneakers), all re-tinted to the reference photo colours. The skin colour is projected from the reference close-up photo onto one UV atlas, with a pore normal map, a roughness map, stubble and warm tints at the ears and nostrils. The eyes have a photo iris, a glossy cornea, a blinking lid and a lash row drawn in code. Status: partial. The viewer checks are in batches/batch-013-qa.json when generated. Boss review pending.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Man, full body with textured skin, hair and clothes (batch 13) | 64 | 64 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8. Set original to true and license to MIT in the settings block.
+
+### Boss decisions
+
+- Batch 13 boss review not done yet. Scores stay empty until the boss review is run.
