@@ -5,23 +5,23 @@
     "tomas-human-fullbody-09": {
       "errors": [],
       "ready": true,
-      "previewBytes": 156837,
+      "previewBytes": 156646,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 156837
+          "bytes": 156646
         },
         {
           "name": "neon-night",
-          "bytes": 74401
+          "bytes": 73707
         },
         {
           "name": "overcast",
-          "bytes": 116996
+          "bytes": 116699
         }
       ],
       "stats": {
-        "triangles": 234286,
+        "triangles": 245232,
         "materials": [
           "MeshStandardMaterial",
           "MeshPhysicalMaterial",
@@ -34,28 +34,28 @@
         "pieceId": "tomas-human-fullbody-09",
         "qaErrors": []
       },
-      "ms": 45620
+      "ms": 163669
     },
     "aki-anime-fullbody-09": {
       "errors": [],
       "ready": true,
-      "previewBytes": 123508,
+      "previewBytes": 122456,
       "presetShots": [
         {
           "name": "golden-hour",
-          "bytes": 123508
+          "bytes": 122456
         },
         {
           "name": "neon-night",
-          "bytes": 52991
+          "bytes": 52028
         },
         {
           "name": "overcast",
-          "bytes": 90980
+          "bytes": 90665
         }
       ],
       "stats": {
-        "triangles": 32980,
+        "triangles": 37508,
         "materials": [
           "MeshToonMaterial",
           "MeshBasicMaterial"
@@ -67,7 +67,7 @@
         "pieceId": "aki-anime-fullbody-09",
         "qaErrors": []
       },
-      "ms": 45120
+      "ms": 119819
     }
   }
 }

@@ -175,3 +175,21 @@ Batch 8: Tomas Hale revision 8 (human-style figure: relaxed stance with weight o
 ### Boss decisions
 
 - Batch 8 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 9 (2026-12-29)
+
+Batch 9: design lock (docs/design/tomas-aki-design-04.md) and head and face work. Tomas revision 9: pocket pose with hands in the pockets position, slimmer knuckles. Aki revision 9: head and hair rebuilt. Status: Partial. Boss review pending.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Tomas Hale, realistic full-body character (revision 9) | 68 | 68 | pending | Not ranked yet (boss review pending) |
+| 2 | Kaito | Characters | Aki, anime full-body character (revision 9) | 67 | 67 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Kaito: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+
+### Boss decisions
+
+- Batch 9 boss review not done yet. Scores stay empty until the boss review is run.

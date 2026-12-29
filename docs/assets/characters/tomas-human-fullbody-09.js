@@ -50,6 +50,15 @@ export const meta = {
     heroHair: 2200, phoneHair: 220, lookAt: [0.5, 1.66, 2.6],
   },
   camera: { pos: [1.9, 1.25, 3.0], target: [0, 0.95, 0] },
+  // Head close-ups for the viewer's close-up list.
+  headViews: {
+    'face-front': { label: 'Face front', pos: [0, 1.70, 0.85], target: [0, 1.68, 0] },
+    'face-34': { label: 'Face 3/4', pos: [0.55, 1.72, 0.68], target: [0, 1.68, 0] },
+    'face-profile': { label: 'Profile', pos: [0.9, 1.70, 0.0], target: [0, 1.68, 0] },
+    'eye-macro': { label: 'Eye close-up', pos: [0.03, 1.71, 0.36], target: [0.032, 1.705, 0.078] },
+    'hair-top': { label: 'Hair from above', pos: [0.0, 2.25, 0.35], target: [0, 1.74, 0] },
+    'hair-back': { label: 'Hair from behind', pos: [0, 1.80, -0.85], target: [0, 1.68, 0] },
+  },
 };
 
 const TAU = Math.PI * 2;
@@ -1015,8 +1024,9 @@ export function build(THREE, params = {}) {
   const flyCount = phone ? 4 : 12;
   for (let i = 0; i < flyCount; i++) {
     const side = i % 2 === 0 ? 1 : -1;
-    const r0 = new THREE.Vector3(side * (0.084 + rand() * 0.01), 1.71 + rand() * 0.05, -0.02 + rand() * 0.05);
-    const dir = new THREE.Vector3(side * (0.6 + rand() * 0.3), -0.05 + rand() * 0.25, -0.1 + rand() * 0.1).normalize();
+    const r0 = new THREE.Vector3(side * (0.078 + rand() * 0.006), 1.71 + rand() * 0.05, -0.02 + rand() * 0.05);
+    // Flyaways lie down along the side of the head (mostly downward, a little outward), so none float in the air.
+    const dir = new THREE.Vector3(side * (0.18 + rand() * 0.14), -0.4 - rand() * 0.2, -0.1 + rand() * 0.1).normalize();
     const pts = [];
     for (let j = 0; j <= 5; j++) {
       const t = j / 5;

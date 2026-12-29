@@ -244,6 +244,7 @@ async function loadPiece(id) {
   $('sub').textContent = `${meta.role} by ${meta.agent} - batch ${meta.batch}`;
   document.title = `${meta.name} - Anime World Studio`;
   $('params').value = JSON.stringify(state.params, null, 2);
+  fillHeadViews(meta);
   if (meta.camera) {
     camera.position.fromArray(meta.camera.pos);
     controls.target.fromArray(meta.camera.target);
@@ -267,6 +268,31 @@ async function loadPiece(id) {
 $('preset').addEventListener('change', () => {
   state.preset = $('preset').value;
   if (state.item) applyLighting();
+});
+// Close-up list: one entry per head view the piece declares in meta.headViews.
+function fillHeadViews(meta) {
+  const sel = $('headview');
+  const views = meta.headViews || {};
+  sel.innerHTML = '<option value="">Whole figure</option>';
+  for (const [key, v] of Object.entries(views)) {
+    const o = document.createElement('option');
+    o.value = key;
+    o.textContent = v.label || key;
+    sel.appendChild(o);
+  }
+  $('headview-label').hidden = Object.keys(views).length === 0;
+  sel.value = '';
+}
+$('headview').addEventListener('change', () => {
+  const key = $('headview').value;
+  const meta = state.mod && state.mod.meta;
+  if (!meta) return;
+  const view = key ? (meta.headViews || {})[key] : meta.camera;
+  if (!view) return;
+  camera.position.fromArray(view.pos);
+  controls.target.fromArray(view.target);
+  controls.autoRotate = !key && $('spin').checked && !qaMode;
+  controls.update();
 });
 $('spin').addEventListener('change', () => { controls.autoRotate = $('spin').checked && !qaMode; });
 $('bloom').addEventListener('change', () => { bloomOn = $('bloom').checked; });
