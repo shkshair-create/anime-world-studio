@@ -914,7 +914,34 @@
         "poses",
         "makehuman"
       ],
-      "preview": null,
+      "preview": "previews/man-photoreal-fullbody-11.png",
+      "presets": [
+        "golden-hour",
+        "neon-night",
+        "overcast"
+      ]
+    },
+    {
+      "id": "man-photoreal-fullbody-12",
+      "name": "Man, head and face work on the ready-made 3D base (batch 12)",
+      "role": "Characters",
+      "agent": "Mei",
+      "batch": 12,
+      "view": "3d",
+      "entry": "assets/characters/man-photoreal-fullbody-12.js",
+      "description": "A fictional adult man built on the free MakeHuman base body (CC0). This batch works on the head and face: the face colour is projected from a reference close-up photo, the hair is a short cut, and the eyes have a canvas iris. He wears a plain white shirt and navy shorts as simple shells. Status: partial, the face is still a flat colour projection and the hair and clothes are simple shells. Poses: relaxed, arms crossed, walking. Idle: breathing, weight shift, blinking and a head that looks at the viewer.",
+      "tags": [
+        "character",
+        "realistic",
+        "human",
+        "head",
+        "face",
+        "rig",
+        "hair",
+        "poses",
+        "makehuman"
+      ],
+      "preview": "previews/man-photoreal-fullbody-12.png",
       "presets": [
         "golden-hour",
         "neon-night",
@@ -1035,6 +1062,14 @@
       "summary": "Batch 11: one new piece, a ready-made 3D human base (man-photoreal-fullbody-11). Built on the MakeHuman base body (CC0), rigged with its skeleton, with CC0 clothes, hair and eyebrows fitted to the body. Poses: relaxed, arms crossed (weak), walking (not checked in renders). Status: partial. The figure loads and animates, but the legs, clothes fit and hair still look artificial, and it is not yet close to a real human. Boss review pending.",
       "pieces": [
         "man-photoreal-fullbody-11"
+      ]
+    },
+    {
+      "batch": 12,
+      "date": "2026-12-29",
+      "summary": "Batch 12: one new piece, a head and face pass on the ready-made 3D human base (man-photoreal-fullbody-12). The face colour is projected from a reference close-up photo onto the head, with a short hair cut, a canvas-iris eye pair, a plain shirt and shorts. Built only from CC0 inputs: the AGPL hair, eyebrow and clothes proxies from batch 11 are not used. Status: partial. The face colour is flat and the hair and clothes are simple shells. Boss review pending.",
+      "pieces": [
+        "man-photoreal-fullbody-12"
       ]
     }
   ]

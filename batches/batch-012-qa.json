@@ -1,0 +1,39 @@
+{
+  "batch": 12,
+  "browser": "headless Chromium",
+  "pieces": {
+    "man-photoreal-fullbody-12": {
+      "errors": [],
+      "ready": true,
+      "previewBytes": 120867,
+      "presetShots": [
+        {
+          "name": "golden-hour",
+          "bytes": 120867
+        },
+        {
+          "name": "neon-night",
+          "bytes": 62601
+        },
+        {
+          "name": "overcast",
+          "bytes": 87986
+        }
+      ],
+      "stats": {
+        "triangles": 42936,
+        "materials": [
+          "MeshPhysicalMaterial",
+          "MeshStandardMaterial"
+        ],
+        "features": [
+          "clearcoat",
+          "sheen"
+        ],
+        "pieceId": "man-photoreal-fullbody-12",
+        "qaErrors": []
+      },
+      "ms": 114904
+    }
+  }
+}

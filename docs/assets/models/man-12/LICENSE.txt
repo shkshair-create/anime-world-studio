@@ -1,0 +1,11 @@
+Batch 12 model files (man-12) licence notes
+
+Base body mesh (base.obj), macro shape asian-male-young, default skeleton (default.mhskel)
+and default skin weights (default_weights.mhw) come from the MakeHuman project assets.
+These are released under CC0 1.0 Universal (public domain dedication).
+Full CC0 text: see docs/assets/models/man-11/LICENSE-CC0.txt.
+Source: github.com/makehumancommunity/makehuman
+
+This folder contains no GNU AGPLv3 parts. The hair, shirt and shorts shells are generated
+in code by build_model12.py for this batch. No scan, photo or likeness of a real person is used
+in the geometry. The face colour is sampled from a generated reference image, not from a person's scan.

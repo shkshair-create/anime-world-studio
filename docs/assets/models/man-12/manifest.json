@@ -1,0 +1,57 @@
+{
+ "parts": [
+  {
+   "name": "body",
+   "file": "body.bin",
+   "vertices": 21833,
+   "triangles": 36972,
+   "color": "#c8977a",
+   "kind": "skin",
+   "colorOffset": 1666312,
+   "bytes": 1928308
+  },
+  {
+   "name": "hair",
+   "file": "hair.bin",
+   "vertices": 315,
+   "triangles": 400,
+   "color": "#2a1c14",
+   "kind": "hair",
+   "bytes": 22440
+  },
+  {
+   "name": "shirt",
+   "file": "shirt.bin",
+   "vertices": 1101,
+   "triangles": 1954,
+   "color": "#e9e6df",
+   "kind": "cloth",
+   "bytes": 85104
+  },
+  {
+   "name": "shorts",
+   "file": "shorts.bin",
+   "vertices": 603,
+   "triangles": 1002,
+   "color": "#2b3b58",
+   "kind": "cloth",
+   "bytes": 45792
+  }
+ ],
+ "units": "metres",
+ "height": 1.8,
+ "source": "MakeHuman hm08 base mesh, macro target, skeleton and skin weights (CC0)",
+ "faceMean": "#bf967e",
+ "eyeOffset": {
+  "L": [
+   0.0,
+   0.0,
+   0.20376
+  ],
+  "R": [
+   0.0,
+   0.0,
+   0.20376
+  ]
+ }
+}
