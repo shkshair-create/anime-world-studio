@@ -596,6 +596,9 @@ function headF(x, y, z) {
   d = smin(d, sph(x, y, z, 0, 1.62, 0.097, 0.015), 0.02);
   d = smin(d, ell(x, y, z, 0.017, 1.615, 0.092, 0.011, 0.011, 0.011), 0.015);
   d = smin(d, ell(x, y, z, -0.017, 1.615, 0.092, 0.011, 0.011, 0.011), 0.015);
+  // Eye sockets: a soft scoop under the brow so the eyeballs sit back in the skull.
+  d = smax(d, -ell(x, y, z, 0.032, 1.70, 0.074, 0.021, 0.017, 0.016), 0.012);
+  d = smax(d, -ell(x, y, z, -0.032, 1.70, 0.074, 0.021, 0.017, 0.016), 0.012);
   // Ears.
   d = smin(d, ell(x, y, z, 0.082, 1.68, -0.005, 0.014, 0.03, 0.02), 0.015);
   d = smin(d, ell(x, y, z, -0.082, 1.68, -0.005, 0.014, 0.03, 0.02), 0.015);
@@ -1017,7 +1020,13 @@ export function build(THREE, params = {}) {
   );
   for (const m of [mouthNeutral, mouthSmile]) { m.position.set(0, -1.5, 0); headG.add(m); }
   mouthSmile.visible = P.expression === 'smile';
-  mouthNeutral.visible = P.expression !== 'smile';
+  mouthNeutral.visible = P.expression === 'neutral' || !P.expression;
+  // Surprised: an open mouth, a dark oval with a lower lip line.
+  const mouthOpen = new THREE.Mesh(new THREE.SphereGeometry(0.0105, 16, 12), mDark);
+  mouthOpen.scale.set(1.5, 1.0, 0.45);
+  mouthOpen.position.set(0, 1.589 - 1.5, 0.094);
+  mouthOpen.visible = P.expression === 'surprised';
+  headG.add(mouthOpen);
   for (const s of SIDES) {
     const nos = new THREE.Mesh(new THREE.SphereGeometry(0.0032, 8, 6), mDark);
     nos.scale.set(1.2, 0.7, 1);
@@ -1037,6 +1046,10 @@ export function build(THREE, params = {}) {
     iris.material.polygonOffsetFactor = -2;
     eyeG.add(iris);
     eyeG.add(new THREE.Mesh(new THREE.SphereGeometry(0.0158, 24, 16), mCornea));
+    // Catchlight: a small white glint on the cornea, upper outer side.
+    const glint = new THREE.Mesh(new THREE.SphereGeometry(0.0021, 10, 8), new THREE.MeshBasicMaterial({ color: "#ffffff" }));
+    glint.position.set(-0.0058 * s, 0.0058, 0.0148);
+    eyeG.add(glint);
     const upper = new THREE.Group();
     eyeG.add(upper);
     upper.add(new THREE.Mesh(new THREE.SphereGeometry(0.0166, 24, 14, Math.PI / 2 - 0.95, 1.9, 0, 1.32), mSkin));
@@ -1097,7 +1110,8 @@ export function build(THREE, params = {}) {
     headG.rotation.set(-pitch, ps.headYaw + yawLook, ps.headZ);
     const bp = t % 4.3;
     const blink = bp < 0.16 ? Math.sin((Math.PI * bp) / 0.16) : 0;
-    for (const l of lids) l.rotation.x = 0.5 * blink;
+    const wide = P.expression === 'surprised' ? -0.14 : 0;
+    for (const l of lids) l.rotation.x = 0.5 * blink + wide * (1 - blink);
   };
   grp.userData.eyes = eyes;
   grp.userData.meshes = meshes;

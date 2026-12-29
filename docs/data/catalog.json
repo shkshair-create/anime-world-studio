@@ -830,7 +830,7 @@
         "hands",
         "poses"
       ],
-      "preview": null,
+      "preview": "previews/tomas-human-fullbody-09.png",
       "presets": [
         "golden-hour",
         "neon-night",
@@ -858,7 +858,7 @@
         "poses",
         "expressions"
       ],
-      "preview": null,
+      "preview": "previews/aki-anime-fullbody-09.png",
       "presets": [
         "golden-hour",
         "neon-night",
