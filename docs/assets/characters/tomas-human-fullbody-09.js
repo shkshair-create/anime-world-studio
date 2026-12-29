@@ -47,7 +47,7 @@ export const meta = {
   params: {
     mode: 'hero', skin: '#c99a7a', hair: '#3b2a20', jacket: '#4e5d4a', shirt: '#e8e4da', trousers: '#2f3a4d',
     shoes: '#4a2e1d', eyes: '#5b4a2e', seed: 7, pose: 'relaxed', expression: 'neutral',
-    heroHair: 140, phoneHair: 50, lookAt: [0.5, 1.66, 2.6],
+    heroHair: 2200, phoneHair: 220, lookAt: [0.5, 1.66, 2.6],
   },
   camera: { pos: [1.9, 1.25, 3.0], target: [0, 0.95, 0] },
 };
@@ -535,8 +535,16 @@ function torsoF(x, y, z) {
   d = smin(d, sph(x, y, z, -0.17, 1.44, 0, 0.05), 0.07);
   return d;
 }
+// Neck: a column that flares into the trapezius slope at the base, with two sternocleidomastoid cords
+// running from behind the ears to the notch of the collarbone, and a small Adam's apple at the front.
 function neckF(x, y, z) {
-  return cap(x, y, z, 0, 1.44, -0.012, 0, 1.6, -0.014, 0.05, 0.046);
+  let d = cap(x, y, z, 0, 1.42, -0.01, 0, 1.6, -0.014, 0.056, 0.047);
+  d = smin(d, ell(x, y, z, 0, 1.4, -0.012, 0.085, 0.035, 0.07), 0.04);
+  for (const s of [1, -1]) {
+    d = smin(d, cap(x, y, z, 0.034 * s, 1.6, -0.006, 0.02 * s, 1.45, 0.035, 0.0088, 0.0065), 0.01);
+  }
+  d = smin(d, ell(x, y, z, 0, 1.528, 0.036, 0.0105, 0.0155, 0.0105), 0.008);
+  return d;
 }
 // Jacket: a closed shell over the torso loft. A V-notch at the front top shows the shirt; a zip runs down the front.
 function jacketF(x, y, z) {
@@ -592,13 +600,13 @@ function headF(x, y, z) {
   d = smin(d, ell(x, y, z, -0.044, 1.668, 0.05, 0.024, 0.018, 0.02), 0.03);
   d = smin(d, ell(x, y, z, 0, 1.722, 0.07, 0.05, 0.011, 0.022), 0.02);
   // Nose: bridge from between the brows to the tip, a tip ball and two wings.
-  d = smin(d, cap(x, y, z, 0, 1.69, 0.084, 0, 1.63, 0.1, 0.0115, 0.0145), 0.02);
-  d = smin(d, sph(x, y, z, 0, 1.62, 0.097, 0.015), 0.02);
-  d = smin(d, ell(x, y, z, 0.017, 1.615, 0.092, 0.011, 0.011, 0.011), 0.015);
-  d = smin(d, ell(x, y, z, -0.017, 1.615, 0.092, 0.011, 0.011, 0.011), 0.015);
+  d = smin(d, cap(x, y, z, 0, 1.69, 0.084, 0, 1.63, 0.095, 0.0098, 0.0122), 0.02);
+  d = smin(d, sph(x, y, z, 0, 1.62, 0.092, 0.0125), 0.02);
+  d = smin(d, ell(x, y, z, 0.016, 1.615, 0.088, 0.0095, 0.0095, 0.0095), 0.015);
+  d = smin(d, ell(x, y, z, -0.016, 1.615, 0.088, 0.0095, 0.0095, 0.0095), 0.015);
   // Eye sockets: a soft scoop under the brow so the eyeballs sit back in the skull.
-  d = smax(d, -ell(x, y, z, 0.032, 1.70, 0.074, 0.021, 0.017, 0.016), 0.012);
-  d = smax(d, -ell(x, y, z, -0.032, 1.70, 0.074, 0.021, 0.017, 0.016), 0.012);
+  d = smax(d, -ell(x, y, z, 0.032, 1.70, 0.078, 0.017, 0.013, 0.012), 0.012);
+  d = smax(d, -ell(x, y, z, -0.032, 1.70, 0.078, 0.017, 0.013, 0.012), 0.012);
   // Ears.
   d = smin(d, ell(x, y, z, 0.082, 1.68, -0.005, 0.014, 0.03, 0.02), 0.015);
   d = smin(d, ell(x, y, z, -0.082, 1.68, -0.005, 0.014, 0.03, 0.02), 0.015);
@@ -614,17 +622,27 @@ function lipF(x, y, z) {
   d = smin(d, sph(x, y, z, 0.024, 1.6, 0.082, 0.0045), 0.004);
   return d;
 }
-// Hair shell: the skull pushed outwards, cut back from the hairline and the nape, with clumps.
-function hairF(x, y, z) {
-  let d = ell(x, y, z, 0, 1.70, -0.012, 0.089, 0.111, 0.105);
-  d = smin(d, ell(x, y, z, 0, 1.628, 0.005, 0.075, 0.061, 0.081), 0.04);
+// Hairline: the front edge of the hair. It sits a little higher at the centre and drops toward the temples.
+function hairlineY(x) {
+  return 1.758 - 0.012 * Math.min(1, (x / 0.09) * (x / 0.09));
+}
+// Scalp: a thin dark layer just under the strand roots, cut at the hairline. It only fills gaps between strands,
+// so the silhouette of the hair comes from the strands, not from a smooth shell.
+function scalpF(x, y, z) {
+  let d = ell(x, y, z, 0, 1.70, -0.012, 0.084, 0.106, 0.1);
+  d = smin(d, ell(x, y, z, 0, 1.628, 0.005, 0.072, 0.06, 0.078), 0.04);
   d = smax(d, -ell(x, y, z, 0, 1.66, 0.085, 0.105, 0.17, 0.08), 0.02);
-  d = smax(d, 1.69 - y, 0.01);
-  // Hairline: the shell is cut back off the forehead, so the face is open from the brow up.
-  d = smax(d, Math.min(z - 0.03, 1.79 - y), 0.02);
-  const a = Math.atan2(x, z + 0.012);
-  d += 0.0011 * Math.abs(Math.sin(a * 6 + 2.5 * Math.sin(y * 5))) + 0.0012 * (NOISE(a * 0.16 + 0.5, y * 3) - 0.5);
+  d = smax(d, 1.62 - y, 0.02);
+  d = smax(d, hairlineY(x) - y, 0.01);
   return d;
+}
+// Strand roots must sit above the hairline on the front, and stay out of the ear zone.
+function hairRootOk(p) {
+  if (p.z > 0.02 && p.y < hairlineY(p.x) + 0.004) return false;
+  if (p.z <= 0.02 && p.y < 1.6) return false;
+  if (Math.abs(p.x) > 0.07 && p.y < 1.7) return false;
+  if (Math.abs(p.x) > 0.075 && p.y < 1.72 && p.z > -0.03 && p.z < 0.05) return false;
+  return true;
 }
 // Palm, in wrist space. s mirrors the hand. Knuckles sit on the front of the palm.
 function palmF(s) {
@@ -708,6 +726,9 @@ function skinTint(x, y, z) {
   }
   const n = blob(0, 1.62, 0.095, 0.03, 1);
   r += 0.08 * n; g -= 0.045 * n; b -= 0.05 * n;
+  // Forehead shadow: the hair and brow cast a soft darkening just under the hairline.
+  const fs = blob(0, 1.755, 0.06, 0.06, 1) + 0.5 * blob(0.05, 1.752, 0.06, 0.04, 1) + 0.5 * blob(-0.05, 1.752, 0.06, 0.04, 1);
+  r -= 0.07 * fs; g -= 0.07 * fs; b -= 0.06 * fs;
   return [clamp(r, 0, 2), clamp(g, 0, 2), clamp(b, 0, 2)];
 }
 
@@ -744,7 +765,7 @@ export function build(THREE, params = {}) {
   const skin = skinTextures(THREE, S, P.seed + 3, P.skin);
   // mSkin: plain skin for capsules and spheres. mSkinTint: the same maps with a vertex tint, for the surface-net meshes.
   const mSkin = new THREE.MeshPhysicalMaterial({
-    color: 0xffffff, map: skin.alb, normalMap: skin.nrm, normalScale: new THREE.Vector2(0.8, 0.8),
+    color: 0xffffff, map: skin.alb, normalMap: skin.nrm, normalScale: new THREE.Vector2(0.4, 0.4),
     roughness: 1, roughnessMap: skin.rough, aoMap: skin.ao, aoMapIntensity: 0.5,
     sheen: 0.22, sheenRoughness: 0.5, sheenColor: new THREE.Color('#ffd7bf'), specularIntensity: 0.42,
   });
@@ -778,6 +799,7 @@ export function build(THREE, params = {}) {
   const mDark = new THREE.MeshStandardMaterial({ color: '#2a1c16', roughness: 0.5 });
   mDark.name = 'lash and crease';
   const mLash = new THREE.MeshStandardMaterial({ color: '#15110f', roughness: 0.6 });
+  const cLash = new THREE.Color('#15110f');
   mLash.name = 'lash';
   const mTrim = new THREE.MeshStandardMaterial({ color: '#d9d4cb', roughness: 0.5 });
   mTrim.name = 'shirt cuff';
@@ -940,74 +962,95 @@ export function build(THREE, params = {}) {
   const headG = group(chest, [0, 1.5, 0]);
   const headBox = [-0.11, 0.04, -0.12, 0.11, 0.36, 0.13];
   partRoot(headG, headF, headBox, 0.0024 * st, mSkinTint);
-  partRoot(headG, hairF, headBox, 0.0034 * st, mHair);
+  partRoot(headG, scalpF, headBox, 0.0042 * st, mHair);
   partRoot(headG, lipF, [-0.03, 0.08, 0.07, 0.03, 0.12, 0.11], 0.0011 * st, mLip).castShadow = false;
 
-  // Hair strands start on the hair shell and fall back and down. Flyaways start at the temples and leave the shell.
+  // Hair: strands grow in clumps from the scalp. Each clump shares a root and a lean, so the mass has
+  // natural parting, flow and volume. Roots sit just outside the scalp, so the outline comes from the strands.
   const hairCount = phone ? P.phoneHair : P.heroHair;
+  const perClump = phone ? 4 : 6;
   const HC = [0, 1.70, -0.012];
-  const HR = [0.089, 0.111, 0.105];
+  const HR = [0.092, 0.114, 0.108];
   const cA = new THREE.Color(P.hair);
-  const cB = new THREE.Color(P.hair).lerp(new THREE.Color('#000000'), 0.2);
+  const cB = new THREE.Color(P.hair).lerp(new THREE.Color('#000000'), 0.25);
+  const cHi = new THREE.Color(P.hair).lerp(new THREE.Color('#ffffff'), 0.1);
+  const PART_X = -0.035;
   const strands = [];
+  const clumps = Math.round(hairCount / perClump);
   let tries = 0;
-  while (strands.length < hairCount && tries < hairCount * 8) {
+  let clumpN = 0;
+  while (clumpN < clumps && tries < clumps * 12) {
     tries++;
-    const th = 0.25 + rand() * 1.45;
+    const th = 0.2 + Math.pow(rand(), 0.85) * 1.6;
     const ph = rand() * TAU;
     const u = new THREE.Vector3(Math.sin(th) * Math.sin(ph), Math.cos(th), Math.sin(th) * Math.cos(ph));
-    const root2 = new THREE.Vector3(HC[0] + u.x * HR[0], HC[1] + u.y * HR[1] - 0.004, HC[2] + u.z * HR[2]);
-    if (root2.y < 1.6) continue;
-    if (root2.z > -0.012 && root2.y < 1.8) continue;
-    const n = new THREE.Vector3(u.x / HR[0], u.y / HR[1], u.z / HR[2]).normalize();
-    const outward = n.clone().multiplyScalar(0.45).add(new THREE.Vector3(0, -0.8, 0)).normalize();
-    const len = 0.022 + rand() * 0.02;
-    const pts = [];
-    for (let j = 0; j <= 6; j++) {
-      const t = j / 6;
-      const p = root2.clone().addScaledVector(outward, len * t);
-      p.y -= 0.005 * t * t;
-      p.addScaledVector(new THREE.Vector3(-outward.z, 0, outward.x), 0.003 * Math.sin(t * 3 + rand()) * t);
-      pts.push(p);
+    const centre = new THREE.Vector3(HC[0] + u.x * HR[0], HC[1] + u.y * HR[1], HC[2] + u.z * HR[2]);
+    if (!hairRootOk(centre)) continue;
+    clumpN++;
+    const nrm = new THREE.Vector3(u.x / HR[0], u.y / HR[1], u.z / HR[2]).normalize();
+    // Side part: hair on each side of the parting leans away from it, strongest on the crown.
+    const lean = Math.max(0, Math.min(1, u.y)) * 0.42 * Math.sign(centre.x - PART_X || 1);
+    const clumpLen = 0.024 + rand() * 0.02;
+    const clumpCol = u.y > 0.62 ? cHi : cA;
+    for (let k = 0; k < perClump; k++) {
+      const root = centre.clone().add(new THREE.Vector3((rand() - 0.5) * 0.008, (rand() - 0.5) * 0.008, (rand() - 0.5) * 0.008));
+      if (!hairRootOk(root)) continue;
+      const outward = nrm.clone().multiplyScalar(0.5).add(new THREE.Vector3(lean + (rand() - 0.5) * 0.12, -0.75 - rand() * 0.2, (rand() - 0.5) * 0.12)).normalize();
+      const len = clumpLen * (0.8 + 0.4 * rand());
+      const wave = (rand() - 0.5) * 0.004;
+      const pts = [];
+      for (let j = 0; j <= 6; j++) {
+        const t = j / 6;
+        const p = root.clone().addScaledVector(outward, len * t);
+        p.y -= 0.006 * t * t;
+        p.addScaledVector(new THREE.Vector3(-outward.z, 0, outward.x), wave * Math.sin(t * 3 + k) * t);
+        pts.push(p);
+      }
+      if (pts.some((p) => p.z > 0.045 && p.y < hairlineY(p.x) - 0.004)) continue;
+      if (pts.some((p) => p.y < 1.58)) continue;
+      strands.push({ pts, w0: 0.0044 + rand() * 0.002, c0: clumpCol, c1: cB });
     }
-    if (pts.some((p) => p.z > 0.03 && p.y < 1.76)) continue;
-    if (pts.some((p) => p.y < 1.68)) continue;
-    strands.push({ pts, w0: 0.009 + rand() * 0.003, c0: cA, c1: cB });
   }
-  const flyCount = phone ? 6 : 18;
+  // Flyaways: a few fine loose strands at the temples and crown that leave the mass.
+  const flyCount = phone ? 4 : 12;
   for (let i = 0; i < flyCount; i++) {
     const side = i % 2 === 0 ? 1 : -1;
-    const r0 = new THREE.Vector3(side * (0.078 + rand() * 0.008), 1.71 + rand() * 0.03, -0.02 + rand() * 0.05);
-    const dir = new THREE.Vector3(side * (0.55 + rand() * 0.3), 0.3 + rand() * 0.4, -0.1 + rand() * 0.1).normalize();
+    const r0 = new THREE.Vector3(side * (0.084 + rand() * 0.01), 1.71 + rand() * 0.05, -0.02 + rand() * 0.05);
+    const dir = new THREE.Vector3(side * (0.6 + rand() * 0.3), -0.05 + rand() * 0.25, -0.1 + rand() * 0.1).normalize();
     const pts = [];
-    for (let j = 0; j <= 4; j++) {
-      const t = j / 4;
-      pts.push(r0.clone().addScaledVector(dir, 0.02 + 0.03 * rand() * t).add(new THREE.Vector3(0, -0.012 * t * t, 0.002 * Math.sin(t * 4 + i))));
+    for (let j = 0; j <= 5; j++) {
+      const t = j / 5;
+      pts.push(r0.clone().addScaledVector(dir, 0.012 + 0.022 * rand() * t).add(new THREE.Vector3(0, -0.02 * t * t, 0)));
     }
-    strands.push({ pts, w0: 0.0028, c0: cA, c1: cA });
+    strands.push({ pts, w0: 0.0018, c0: cA, c1: cA });
   }
-  // Eyebrows as hair strands that follow the brow line (a fan of fine strands, not a solid bar).
+  // Eyebrows: fine strands that lie along each brow and point the way brow hair grows. The group rises when surprised.
+  const browG = group(headG, [0, 1.5 + (P.expression === 'surprised' ? 0.0045 : 0), 0]);
+  const browStrands = [];
   for (const s of SIDES) {
     const path = [];
     for (let i = 0; i <= 10; i++) {
       const t = i / 10;
       path.push(new THREE.Vector3(s * (0.014 + 0.05 * t), 1.742 + 0.01 * Math.sin(Math.PI * t * 0.9) - 0.004 * t, 0.084 + 0.004 * t));
     }
-    for (let i = 0; i < (phone ? 14 : 36); i++) {
-      const t0 = 0.02 + rand() * 0.9;
+    for (let i = 0; i < (phone ? 22 : 64); i++) {
+      const t0 = rand() * 0.98;
       const k0 = Math.min(9, Math.floor(t0 * 10));
       const f = t0 * 10 - k0;
       const base = path[k0].clone().lerp(path[k0 + 1], f);
-      const dir = path[k0 + 1].clone().sub(path[k0]).normalize().multiplyScalar(0.7).add(new THREE.Vector3(0, 0.45 + rand() * 0.25, 0.1)).normalize();
-      const L = 0.006 + rand() * 0.006;
+      const tan = path[k0 + 1].clone().sub(path[k0]).normalize();
+      const dir = tan.multiplyScalar(0.8).add(new THREE.Vector3(0, 0.3 + rand() * 0.25, 0.1)).normalize();
+      const L = 0.006 + rand() * 0.005;
       const pts = [];
       for (let j = 0; j <= 3; j++) {
         const t = j / 3;
-        pts.push(base.clone().addScaledVector(dir, L * t).add(new THREE.Vector3(0, 0.0015 * rand(), 0.0005 * t)));
+        pts.push(base.clone().addScaledVector(dir, L * t).add(new THREE.Vector3(0, 0.0012 * rand(), 0.0005 * t)).sub(new THREE.Vector3(0, 1.5, 0)));
       }
-      strands.push({ pts, w0: 0.0022, c0: cB, c1: cB });
+      browStrands.push({ pts, w0: 0.0021, c0: cB, c1: cB });
     }
   }
+  const browMesh = new THREE.Mesh(strandGeometry(THREE, browStrands), mStrand);
+  browG.add(browMesh);
   const strandMesh = new THREE.Mesh(strandGeometry(THREE, strands.map((s) => ({ ...s, pts: s.pts.map((p) => p.clone().sub(new THREE.Vector3(0, 1.5, 0))) }))), mStrand);
   headG.add(strandMesh);
   meshes.push(strandMesh);
@@ -1053,13 +1096,22 @@ export function build(THREE, params = {}) {
     const upper = new THREE.Group();
     eyeG.add(upper);
     upper.add(new THREE.Mesh(new THREE.SphereGeometry(0.0166, 24, 14, Math.PI / 2 - 0.95, 1.9, 0, 1.32), mSkin));
-    const lash = [];
-    for (let i = 0; i <= 12; i++) {
-      const ph = Math.PI / 2 - 0.92 + (1.84 * i) / 12;
-      const th = 1.3;
-      lash.push(new THREE.Vector3(-0.0168 * Math.cos(ph) * Math.sin(th), 0.0168 * Math.cos(th), 0.0168 * Math.sin(ph) * Math.sin(th)));
+    // Lashes: fine strands that grow from the upper lid line, sweeping up and out, and move with the lid.
+    const lashes = [];
+    for (let i = 0; i < 12; i++) {
+      const ph = Math.PI / 2 - 0.9 + (1.8 * (i + 0.5 * rand())) / 12;
+      const th = 1.3 + 0.04 * (rand() - 0.5);
+      const root = new THREE.Vector3(-0.0168 * Math.cos(ph) * Math.sin(th), 0.0168 * Math.cos(th), 0.0168 * Math.sin(ph) * Math.sin(th));
+      const dir = root.clone().normalize().multiplyScalar(0.55).add(new THREE.Vector3(-0.35 * s, 0.75, 0)).normalize();
+      const L = 0.0048 + 0.0028 * rand() * (1 - Math.abs(i - 6) / 12);
+      const pts = [];
+      for (let j = 0; j <= 3; j++) {
+        const t = j / 3;
+        pts.push(root.clone().addScaledVector(dir, L * t).add(new THREE.Vector3(0, -0.0009 * t * t, 0)));
+      }
+      lashes.push({ pts, w0: 0.0016, c0: cLash, c1: cLash });
     }
-    upper.add(new THREE.Mesh(tube(lash, 0.0013, 18), mLash));
+    upper.add(new THREE.Mesh(strandGeometry(THREE, lashes), mStrand));
     eyeG.add(new THREE.Mesh(new THREE.SphereGeometry(0.0166, 24, 10, Math.PI / 2 - 0.95, 1.9, 1.84, 1.3), mSkin));
     eyes.push(eyeG);
     lids.push(upper);
