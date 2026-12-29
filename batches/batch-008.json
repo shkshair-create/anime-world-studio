@@ -1,0 +1,30 @@
+{
+  "batch": 8,
+  "date": "2026-12-29",
+  "summary": "Batch 8: Tomas Hale revision 8 (human-style figure: relaxed stance with weight on one leg, hip tilt, S-curve spine, asymmetric shoulders, bent elbows, curled fingers, turned head; three poses relaxed/pockets/walk; idle breathing, weight shift, blink, head look-at; shirt now only behind the collar so the jacket no longer shows white flecks) and Aki revision 8 (relaxed, hands together and walk poses; hair cap rebuilt to hug the skull with the fringe over the forehead). Status: Partial, both still stylised rather than photographic. Boss review pending.",
+  "pieces": [
+    {
+      "id": "tomas-human-fullbody-08",
+      "agent": "Mei",
+      "role": "Characters",
+      "entry": "assets/characters/tomas-human-fullbody-08.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "aki-anime-fullbody-08",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/aki-anime-fullbody-08.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    }
+  ],
+  "bossDecisions": [
+    "Batch 8 boss review not done yet. Scores stay empty until the boss review is run."
+  ]
+}

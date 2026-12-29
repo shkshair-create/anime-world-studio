@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-29",
   "scale": "70 automated points plus 30 boss review points",
-  "latestBatch": 7,
+  "latestBatch": 8,
   "entries": [
     {
       "rank": 1,
       "agent": "Mei",
       "role": "Characters",
-      "pieceId": "tomas-human-fullbody-07",
-      "pieceName": "Tomas Hale, realistic full-body character (revision 7)",
+      "pieceId": "tomas-human-fullbody-08",
+      "pieceName": "Tomas Hale, realistic full-body character (revision 8)",
       "score": 68,
       "auto": 68,
       "boss": 0,
@@ -30,8 +30,8 @@
       "rank": 2,
       "agent": "Kaito",
       "role": "Characters",
-      "pieceId": "aki-anime-fullbody-07",
-      "pieceName": "Aki, anime full-body character (revision 7)",
+      "pieceId": "aki-anime-fullbody-08",
+      "pieceName": "Aki, anime full-body character (revision 8)",
       "score": 67,
       "auto": 67,
       "boss": 0,
@@ -800,6 +800,59 @@
           "role": "Characters",
           "pieceId": "aki-anime-fullbody-07",
           "pieceName": "Aki, anime full-body character (revision 7)",
+          "score": 67,
+          "auto": 67,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 7,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.",
+            "Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "date": "2026-12-29",
+      "entries": [
+        {
+          "rank": 1,
+          "agent": "Mei",
+          "role": "Characters",
+          "pieceId": "tomas-human-fullbody-08",
+          "pieceName": "Tomas Hale, realistic full-body character (revision 8)",
+          "score": 68,
+          "auto": 68,
+          "boss": 0,
+          "bossPending": true,
+          "parts": {
+            "loads": 20,
+            "preview": 15,
+            "size": 15,
+            "pbr": 8,
+            "originality": 10,
+            "boss": 0
+          },
+          "notes": [
+            "Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material."
+          ],
+          "tier": "Not ranked yet (boss review pending)"
+        },
+        {
+          "rank": 2,
+          "agent": "Kaito",
+          "role": "Characters",
+          "pieceId": "aki-anime-fullbody-08",
+          "pieceName": "Aki, anime full-body character (revision 8)",
           "score": 67,
           "auto": 67,
           "boss": 0,
