@@ -1,0 +1,30 @@
+{
+  "batch": 7,
+  "date": "2026-12-29",
+  "summary": "Batch 7: Tomas Hale revision 7 (Partial: smoother face and cheek, belt now a thin line under the hem, clean waist, bigger hands, bump map on the jacket; jacket edge flecks and sleeve edges still visible; 234,112 triangles) and Aki revision 7 (Partial: deeper skirt pleats, shorter neck, rounder shoulder and elbow joints, hands about 1.3 times larger; crown still blocky with a forehead band; 32,980 triangles). Boss review pending.",
+  "pieces": [
+    {
+      "id": "tomas-human-fullbody-07",
+      "agent": "Mei",
+      "role": "Characters",
+      "entry": "assets/characters/tomas-human-fullbody-07.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "aki-anime-fullbody-07",
+      "agent": "Kaito",
+      "role": "Characters",
+      "entry": "assets/characters/aki-anime-fullbody-07.js",
+      "bossReview": {
+        "score": null,
+        "notes": ""
+      }
+    }
+  ],
+  "bossDecisions": [
+    "Batch 7 boss review not done yet. Scores stay empty until the boss review is run."
+  ]
+}

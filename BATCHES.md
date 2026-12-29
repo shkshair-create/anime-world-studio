@@ -139,3 +139,21 @@ Batch 6: Tomas Hale revision 6 (Partial: smoother face, belt over the hem, eyes 
 ### Boss decisions
 
 - Batch 6 boss review not done yet. Scores stay empty until the boss review is run.
+
+## Batch 7 (2026-12-29)
+
+Batch 7: Tomas Hale revision 7 (Partial: smoother face and cheek, belt now a thin line under the hem, clean waist, bigger hands, bump map on the jacket; jacket edge flecks and sleeve edges still visible; 234,112 triangles) and Aki revision 7 (Partial: deeper skirt pleats, shorter neck, rounder shoulder and elbow joints, hands about 1.3 times larger; crown still blocky with a forehead band; 32,980 triangles). Boss review pending.
+
+| Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
+|---|---|---|---|---|---|---|---|
+| 1 | Mei | Characters | Tomas Hale, realistic full-body character (revision 7) | 68 | 68 | pending | Not ranked yet (boss review pending) |
+| 2 | Kaito | Characters | Aki, anime full-body character (revision 7) | 67 | 67 | pending | Not ranked yet (boss review pending) |
+
+### Needs rework
+
+- Mei: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material.
+- Kaito: Some materials do not declare all nine PBR maps. Fix: list albedo, roughness, normal, bump, AO, cavity, edge wear, dust mask and fingerprints for every material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8.
+
+### Boss decisions
+
+- Batch 7 boss review not done yet. Scores stay empty until the boss review is run.
