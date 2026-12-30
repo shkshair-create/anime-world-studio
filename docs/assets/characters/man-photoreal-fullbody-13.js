@@ -1,28 +1,29 @@
-// Man, full body with textured skin, hair, clothes and eyes, batch 13. Original code, MIT. Imports nothing: THREE is passed in.
-// The body is the MakeHuman base mesh (hm08 pack, CC0) with its young male macro target, scaled to 1.80 m, with the MakeHuman skeleton and skin weights (CC0).
-// The skin colour is projected from a reference close-up photo onto one fixed UV atlas (smooth blend to a neutral skin colour outside the face).
-// Hair, eyebrows, jacket, tee, jeans and sneakers are CC0 hm08 assets (short02, eyebrow001, casualsuit05/06, shoes05), re-tinted to the photo colours.
+// Man, full body with smooth skin colour, closed clothes, drawn hair and brows, and drawn eyes, batch 13 (rebuild). Original code, MIT. Imports nothing: THREE is passed in.
+// The body is the MakeHuman base mesh (CC0) with its young male macro target, scaled to 1.80 m, with the MakeHuman skeleton and skin weights (CC0).
+// The skin colour is one colour per vertex, taken from a reference close-up photo on the face and blended to a neutral skin colour elsewhere. No UV atlas is used for colour, so there are no island seams.
+// Jacket, trousers and sneakers are closed shells made from the body surface with thickness. Hair and eyebrows are strands grown from the body. All of this is generated in code, not taken from another pack.
 // No AGPL file is used (see docs/ASSET-LICENSES.md and docs/assets/models/man-13/LICENSE.txt).
-// Eyes: sclera sphere, iris disc cut from the photo, glossy cornea dome, a lid cap that blinks, and a lash row drawn in code.
-// The binary parts, skeleton, textures and manifest live in docs/assets/models/man-13/ and are loaded by preload().
+// Eyes: a sclera sphere with faint veins, a procedural iris (radial fibres, limbal ring, pupil) on a spherical cap, a clearcoat cornea, a skin lid cap that blinks, and a thin lash line.
+// The binary parts, colour files, skeleton and manifest live in docs/assets/models/man-13/ and are loaded by preload().
 
 export const meta = {
   id: 'man-photoreal-fullbody-13',
-  name: 'Man, full body with textured skin, hair and clothes (batch 13)',
+  name: 'Man, full body with smooth skin, closed clothes and drawn eyes (batch 13)',
   role: 'Characters',
   agent: 'Mei',
   batch: 13,
   view: '3d',
   tags: ['character', 'realistic', 'human', 'head', 'face', 'rig', 'hair', 'clothes', 'eyes', 'poses', 'makehuman'],
   original: false,
-  license: 'CC0 1.0 (MakeHuman base body, hm08 hair, brows and clothes, see docs/ASSET-LICENSES.md)',
-  description: 'A fictional adult man on the free MakeHuman base body (CC0). Batch 13 adds a photo-based skin texture on the head, short hair, brows, a navy jacket, a white tee, blue jeans and white sneakers, all CC0 assets re-tinted to the reference photo. The eyes have a photo iris, a glossy cornea and a blinking lid. Status: partial, see the batch notes for what still looks fake. Poses: relaxed. Idle: breathing, weight shift, blinking and a head that looks at the viewer.',
+  license: 'CC0 1.0 (MakeHuman base body, see docs/ASSET-LICENSES.md). Clothes, hair and brows are generated in this project.',
+  description: 'A fictional adult man on the free MakeHuman base body (CC0). Skin colour is smooth per vertex from a reference photo. Clothes are closed shells: a navy jacket, blue trousers and white sneakers. Hair and brows are drawn strands. Eyes have a procedural iris, a clearcoat cornea and a blinking lid. Status: partial. The clothes are closed and the skin is smooth, but the face still reads as a 3D model, the eyes still look like balls on the face, and the trousers still read as a skirt from the front. Not realistic yet. Poses: relaxed. Idle: breathing, weight shift, blinking and a head that looks at the viewer.',
   materials: [
-    'MeshPhysicalMaterial (skin: UV atlas with albedo, pore normal and roughness maps)',
-    'MeshStandardMaterial (hair, brows, clothes: textured CC0 parts with normal maps where present)',
-    'MeshPhysicalMaterial (eyes: sclera, photo iris, clearcoat cornea, lid cap)',
+    'MeshPhysicalMaterial (skin: vertex colour, grain map, roughness map)',
+    'MeshStandardMaterial (clothes: vertex colour, double sided)',
+    'MeshStandardMaterial (hair and brows: vertex colour, strands)',
+    'MeshPhysicalMaterial (eyes: sclera with veins, procedural iris, clearcoat cornea, lid cap)',
   ],
-  sources: ['MakeHuman base mesh, macro target, skeleton and skin weights (CC0)', 'MakeHuman hm08 assets: short02, eyebrow001, male_casualsuit05, male_casualsuit06, shoes05 (CC0)'],
+  sources: ['MakeHuman base mesh, macro target, skeleton and skin weights (CC0)', 'Clothes, hair and brows generated in this project from the body surface'],
   fonts: [],
   presets: ['overcast', 'golden-hour', 'neon-night'],
   params: { pose: 'relaxed', lookAt: [0.4, 1.66, 2.6] },
@@ -38,7 +39,7 @@ export const meta = {
 const MODEL_DIR = '../models/man-13/';
 let data = null;
 
-// Loads the binary parts, skeleton and manifest once. The viewer awaits this before build().
+// Loads the binary parts, their colour files, skeleton and manifest once. The viewer awaits this before build().
 export async function preload(THREE) {
   if (data) return;
   const base = new URL(MODEL_DIR, import.meta.url);
@@ -47,13 +48,14 @@ export async function preload(THREE) {
   const parts = [];
   for (const p of man.parts) {
     const buf = await (await fetch(new URL(p.file, base))).arrayBuffer();
-    parts.push({ info: p, buf });
+    const col = p.colours ? await (await fetch(new URL(p.colours, base))).arrayBuffer() : null;
+    parts.push({ info: p, buf, col });
   }
   data = { man, skel, parts, base };
 }
 
 function partGeometry(THREE, p) {
-  const { info, buf } = p;
+  const { info, buf, col } = p;
   const N = info.vertices, T = info.triangles;
   const o1 = 0, o2 = N * 12, o3 = N * 24, o4 = N * 32, o5 = N * 40, o6 = N * 56;
   const geo = new THREE.BufferGeometry();
@@ -63,6 +65,7 @@ function partGeometry(THREE, p) {
   geo.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(new Uint16Array(buf, o4, N * 4), 4));
   geo.setAttribute('skinWeight', new THREE.BufferAttribute(new Float32Array(buf, o5, N * 4), 4));
   geo.setIndex(new THREE.BufferAttribute(new Uint32Array(buf, o6, T * 3), 1));
+  if (col) geo.setAttribute('color', new THREE.BufferAttribute(new Float32Array(col, 0, N * 3), 3));
   geo.computeBoundingSphere();
   return geo;
 }
@@ -75,49 +78,100 @@ function loadTex(THREE, file, srgb) {
 }
 
 function materialFor(THREE, info) {
-  const opts = {};
-  if (info.texture) opts.map = loadTex(THREE, info.texture, true);
-  if (info.normal) opts.normalMap = loadTex(THREE, info.normal, false);
+  const vc = !!info.colours;
+  const base = { color: '#ffffff', vertexColors: vc };
   if (info.kind === 'skin') {
+    const opts = { ...base };
+    if (info.texture) opts.map = loadTex(THREE, info.texture, false);
     if (info.roughness) opts.roughnessMap = loadTex(THREE, info.roughness, false);
     return new THREE.MeshPhysicalMaterial({
-      ...opts, color: '#ffffff', roughness: 1.0, metalness: 0, normalScale: new THREE.Vector2(0.45, 0.45),
+      ...opts, roughness: 1.0, metalness: 0,
       sheen: 0.25, sheenRoughness: 0.5, sheenColor: new THREE.Color('#ffd6c2'), clearcoat: 0.04, clearcoatRoughness: 0.5,
     });
   }
   if (info.kind === 'hair') {
-    return new THREE.MeshStandardMaterial({ ...opts, color: '#ffffff', roughness: 0.6, alphaTest: 0.5, side: THREE.DoubleSide });
+    return new THREE.MeshStandardMaterial({ ...base, roughness: 0.55, side: THREE.DoubleSide });
   }
   if (info.kind === 'cloth') {
-    return new THREE.MeshStandardMaterial({ ...opts, color: '#ffffff', roughness: 0.82, side: THREE.DoubleSide });
+    return new THREE.MeshStandardMaterial({ ...base, roughness: 0.82, side: THREE.DoubleSide });
   }
-  return new THREE.MeshStandardMaterial({ ...opts, color: '#ffffff', roughness: 0.8, side: THREE.DoubleSide });
+  return new THREE.MeshStandardMaterial({ ...base, roughness: 0.8, side: THREE.DoubleSide });
 }
 
-// Iris disc: the photo crop cut to a circle, the iris edge filling the disc.
-function irisTexture(THREE, url) {
+// Procedural iris: a base colour from the reference photo, radial fibres, a collarette ring, a dark limbal ring and a pupil.
+function irisTexture(THREE, rgb) {
+  const S = 512, R = S / 2, cx = S / 2;
   const c = document.createElement('canvas');
-  c.width = c.height = 256;
+  c.width = c.height = S;
   const g = c.getContext('2d');
-  g.fillStyle = '#2a1a10';
-  g.fillRect(0, 0, 256, 256);
+  const [br, bg, bb] = rgb;
+  const mix = (k, a = 1) => `rgba(${Math.min(255, Math.round(br * k))},${Math.min(255, Math.round(bg * k))},${Math.min(255, Math.round(bb * k))},${a})`;
+  const grad = g.createRadialGradient(cx, cx, 0, cx, cx, R);
+  grad.addColorStop(0, mix(1.7));
+  grad.addColorStop(0.5, mix(1.0));
+  grad.addColorStop(1, mix(0.55));
+  g.fillStyle = grad;
+  g.fillRect(0, 0, S, S);
+  let seed = 7;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 260; i++) {
+    const a = rnd() * Math.PI * 2;
+    const r0 = R * (0.24 + rnd() * 0.08);
+    const r1 = R * (0.86 + rnd() * 0.12);
+    const bend = (rnd() - 0.5) * 0.12;
+    g.strokeStyle = mix(0.5 + rnd() * 0.9, 0.22 + rnd() * 0.3);
+    g.lineWidth = 1 + rnd() * 2.2;
+    g.beginPath();
+    g.moveTo(cx + Math.cos(a) * r0, cx + Math.sin(a) * r0);
+    g.quadraticCurveTo(cx + Math.cos(a + bend) * (r0 + r1) / 2, cx + Math.sin(a + bend) * (r0 + r1) / 2, cx + Math.cos(a) * r1, cx + Math.sin(a) * r1);
+    g.stroke();
+  }
+  g.strokeStyle = mix(1.4, 0.35);
+  g.lineWidth = 10;
+  g.beginPath(); g.arc(cx, cx, R * 0.5, 0, Math.PI * 2); g.stroke();
+  const limb = g.createRadialGradient(cx, cx, R * 0.84, cx, cx, R);
+  limb.addColorStop(0, 'rgba(20,13,9,0)');
+  limb.addColorStop(0.85, 'rgba(20,13,9,0.85)');
+  limb.addColorStop(1, 'rgba(12,8,6,1)');
+  g.fillStyle = limb;
+  g.beginPath(); g.arc(cx, cx, R, 0, Math.PI * 2); g.fill();
+  const pup = g.createRadialGradient(cx, cx, 0, cx, cx, R * 0.44);
+  pup.addColorStop(0, 'rgba(4,3,2,1)');
+  pup.addColorStop(0.82, 'rgba(6,4,3,1)');
+  pup.addColorStop(1, 'rgba(6,4,3,0)');
+  g.fillStyle = pup;
+  g.beginPath(); g.arc(cx, cx, R * 0.44, 0, Math.PI * 2); g.fill();
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
-  const img = new Image();
-  img.onload = () => {
-    g.save();
+  return tex;
+}
+
+// Sclera: off-white with a few faint red veins.
+function scleraTexture(THREE, hex) {
+  const S = 512;
+  const c = document.createElement('canvas');
+  c.width = c.height = S;
+  const g = c.getContext('2d');
+  g.fillStyle = hex;
+  g.fillRect(0, 0, S, S);
+  let seed = 11;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 140; i++) {
+    let x = rnd() * S, y = rnd() * S;
+    const a = rnd() * Math.PI * 2;
+    g.strokeStyle = `rgba(170,70,70,${0.05 + rnd() * 0.08})`;
+    g.lineWidth = 0.5 + rnd() * 0.8;
     g.beginPath();
-    g.arc(128, 128, 128, 0, Math.PI * 2);
-    g.clip();
-    // The crop is 68 px wide and the iris radius is 26 px: scale so the iris edge meets the disc edge.
-    const s = 128 / 98;
-    g.translate(128, 128);
-    g.scale(s, s);
-    g.drawImage(img, -128, -128, 256, 256);
-    g.restore();
-    tex.needsUpdate = true;
-  };
-  img.src = url;
+    g.moveTo(x, y);
+    for (let k = 0; k < 4; k++) {
+      x += Math.cos(a + (rnd() - 0.5) * 1.2) * 14;
+      y += Math.sin(a + (rnd() - 0.5) * 1.2) * 14;
+      g.lineTo(x, y);
+    }
+    g.stroke();
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
   return tex;
 }
 
@@ -136,7 +190,7 @@ export function build(THREE, params = {}) {
   group.userData.update = () => {};
   if (!data) return group;
 
-  const { skel, parts, man, base } = data;
+  const { skel, parts, man } = data;
   const bones = skel.names.map((n) => {
     const b = new THREE.Bone();
     b.name = n;
@@ -170,10 +224,15 @@ export function build(THREE, params = {}) {
   const eyes = [];
   const E = man.eyes;
   const r = E.eyeRadius;
-  const sclera = new THREE.MeshPhysicalMaterial({ color: E.sclera, roughness: 0.2, clearcoat: 0.9, clearcoatRoughness: 0.08 });
+  const sclera = new THREE.MeshPhysicalMaterial({
+    map: scleraTexture(THREE, E.sclera), roughness: 0.25, clearcoat: 0.6, clearcoatRoughness: 0.12,
+  });
   const lidMat = new THREE.MeshStandardMaterial({ color: '#d2a58c', roughness: 0.6, side: THREE.DoubleSide });
   const lashMat = new THREE.MeshStandardMaterial({ color: '#17110d', roughness: 0.7 });
   const eyeOff = man.eyeOffset;
+  const irisRGB = E.irisColour || [49, 41, 40];
+  const irisMap = irisTexture(THREE, irisRGB);
+  const irisMat = new THREE.MeshPhysicalMaterial({ map: irisMap, roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.04 });
   for (const side of ['L', 'R']) {
     const eb = byName['eye.' + side];
     if (!eb) continue;
@@ -182,21 +241,26 @@ export function build(THREE, params = {}) {
     eyeGroup.position.set(o[0], o[1], o[2]);
     eb.add(eyeGroup);
 
-    const ball = new THREE.Mesh(new THREE.SphereGeometry(r, 32, 20), sclera);
+    const ball = new THREE.Mesh(new THREE.SphereGeometry(r, 40, 24), sclera);
     eyeGroup.add(ball);
 
-    const irisMat = new THREE.MeshPhysicalMaterial({
-      map: irisTexture(THREE, new URL(`iris_${side}.jpg`, base).href),
-      roughness: 0.25, clearcoat: 1, clearcoatRoughness: 0.04,
-    });
-    const iris = new THREE.Mesh(new THREE.CircleGeometry(E.irisRadius, 48), irisMat);
-    iris.position.set(0, 0, r * 0.99 + 0.0005);
+    // Iris: a spherical cap on the front of the eyeball, UVs projected from the cap so the iris pattern is radial.
+    const capAngle = Math.asin(Math.min(0.95, E.irisRadius / r)) * 1.04;
+    const cap = new THREE.SphereGeometry(r * 1.003, 48, 12, 0, Math.PI * 2, 0, capAngle);
+    const pos = cap.attributes.position;
+    const uv = cap.attributes.uv;
+    const ir = E.irisRadius;
+    for (let i = 0; i < pos.count; i++) {
+      uv.setXY(i, 0.5 + pos.getX(i) / (2 * ir * 1.04), 0.5 + pos.getY(i) / (2 * ir * 1.04));
+    }
+    const iris = new THREE.Mesh(cap, irisMat);
+    iris.rotation.x = Math.PI / 2;
     eyeGroup.add(iris);
 
     // Glossy cornea: a faint clear dome over the iris.
     const cornea = new THREE.Mesh(
-      new THREE.SphereGeometry(r * 1.03, 32, 12, 0, Math.PI * 2, 0, 0.5),
-      new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.02, clearcoat: 1, transparent: true, opacity: 0.12, depthWrite: false })
+      new THREE.SphereGeometry(r * 1.01, 32, 12, 0, Math.PI * 2, 0, capAngle * 1.1),
+      new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.02, clearcoat: 1, transparent: true, opacity: 0.1, depthWrite: false })
     );
     cornea.rotation.x = Math.PI / 2;
     eyeGroup.add(cornea);
@@ -207,25 +271,15 @@ export function build(THREE, params = {}) {
     const lid = new THREE.Mesh(new THREE.SphereGeometry(r * 1.06, 32, 14, 0, Math.PI * 2, 0, 1.05), lidMat);
     lidGroup.add(lid);
 
-    // Lashes along the upper rim (drawn, not an asset): a thin arc plus short dark strands pointing up and out.
-    const R = r * 1.08;
+    // Thin lash line along the upper rim (drawn, not an asset).
+    const R = r * 1.07;
     const arc = [];
-    for (let i = 0; i <= 12; i++) {
-      const a = -0.95 + (1.9 * i) / 12;
+    for (let i = 0; i <= 14; i++) {
+      const a = -0.95 + (1.9 * i) / 14;
       arc.push(new THREE.Vector3(R * Math.sin(1.0) * Math.sin(a), R * Math.cos(1.0), R * Math.sin(1.0) * Math.cos(a)));
     }
     const curve = new THREE.CatmullRomCurve3(arc);
-    lidGroup.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 24, r * 0.05, 6, false), lashMat));
-    for (let i = 0; i <= 10; i++) {
-      const a = -0.85 + (1.7 * i) / 10;
-      const pos = new THREE.Vector3(R * Math.sin(1.0) * Math.sin(a), R * Math.cos(1.0), R * Math.sin(1.0) * Math.cos(a));
-      const dir = pos.clone().normalize().add(new THREE.Vector3(0, 0.55, 0)).normalize();
-      const len = r * (0.32 + 0.1 * Math.cos(a * 1.5));
-      const strand = new THREE.Mesh(new THREE.CylinderGeometry(r * 0.012, r * 0.04, len, 5), lashMat);
-      strand.position.copy(pos).addScaledVector(dir, len * 0.5);
-      strand.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
-      lidGroup.add(strand);
-    }
+    lidGroup.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 28, r * 0.022, 6, false), lashMat));
     eyes.push({ lid: lidGroup, side });
   }
 

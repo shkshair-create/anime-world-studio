@@ -19,7 +19,18 @@ and docs/assets/models/man-11/LICENSE-CC0.txt.
 | Batch 12 base body, rig, eyes (man-photoreal-fullbody-12) | MakeHuman base mesh, default.mhskel, default_weights.mhw and macro asian-male-young, as in the rows above | CC0 1.0 only. Batch 12 uses no AGPLv3 parts: its hair, shirt and shorts are generated in code | docs/assets/models/man-12/ (LICENSE.txt) |
 
 
-Batch 13 licence fix: no AGPLv3 file is in docs/ any more (the py3 pack clothes, hair, eyebrows and the AGPL colour variants of the hair in the hm08 pack were checked file by file). Replacement CC0 parts are listed in the batch 13 section below once they are fitted.
+Batch 13 licence fix: no AGPLv3 file is in docs/ any more (the py3 pack clothes, hair, eyebrows and the AGPL colour variants of the hair in the hm08 pack were checked file by file).
+
+Batch 13 (piece man-photoreal-fullbody-13, folder docs/assets/models/man-13/, see LICENSE.txt there):
+
+| Asset | Source | Licence | Use in this repo |
+|---|---|---|---|
+| MakeHuman base body, default skeleton and skin weights (as in the rows above) | MakeHuman, github.com/makehumancommunity/makehuman | CC0 1.0 | body.bin, skeleton.json, body.col.bin (colours made in code), body_roughness.jpg (made in code) |
+| Jacket, jeans, sneakers | Made in this project: closed shells offset from the CC0 body surface | Own work | jacket.bin, jeans.bin, sneakers.bin with .col.bin colours |
+| Hair and eyebrows | Made in this project: strands written in code | Own work | hair.bin, eyebrows.bin with .col.bin colours |
+| Eyes (sclera, iris, cornea, lids, lashes) | Drawn in code in the viewer | Own work | none (no file) |
+
+The hm08 CC0 clothes and hair files used in earlier batch 13 drafts were removed from docs/ and are not used.
 
 Not used: eye proxy (the MakeHuman eye file was not in the checkout, so the eyes are plain shapes made in code), teeth and eyelashes (not found in the checkout).
 

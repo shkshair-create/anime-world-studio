@@ -1,13 +1,14 @@
 {
   "batch": 13,
   "date": "2026-12-29",
-  "summary": "Batch 13: one new piece, a full-body man on the ready-made 3D human base (man-photoreal-fullbody-13), with a licence fix to batch 11. The AGPLv3 clothes, hair and eyebrow files from batch 11 are removed from the repository (no force push). Batch 13 uses only CC0 inputs: the MakeHuman base body, the hm08 short hair, eyebrows, casual suit 05 (navy jacket and blue jeans), casual suit 06 (white tee) and shoes 05 (sneakers), all re-tinted to the reference photo colours. The skin colour is projected from the reference close-up photo onto one UV atlas, with a pore normal map, a roughness map, stubble and warm tints at the ears and nostrils. The eyes have a photo iris, a glossy cornea, a blinking lid and a lash row drawn in code. Status: partial. The viewer checks are in batches/batch-013-qa.json when generated. Boss review pending.",
+  "summary": "Batch 13: one piece, a full-body man on the ready-made 3D human base (man-photoreal-fullbody-13), and a licence fix to batch 11. The AGPLv3 clothes, hair and eyebrow files from batch 11 are removed from the repository (no force push). Built only from CC0 inputs (the MakeHuman base body, skeleton and skin weights) plus own-made parts: closed clothes shells cut from the body surface, hair strands and eyebrow strands written in code. The final build has no normal map and no body texture. The skin is one smooth colour sampled from the reference photo, stored per vertex. The eyes are drawn in code. Renders show: no blotches on the face, thin vertical shading lines still visible, closed jacket, jeans, sneakers with no holes, jeans still read as a skirt, eyes still read as balls on the face, hair sparse with loose spikes. Status: partial, not realistic yet. Automated QA passes with no errors (batches/batch-013-qa.json). Boss review pending.",
   "pieces": [
     {
       "id": "man-photoreal-fullbody-13",
       "agent": "Mei",
       "role": "Characters",
       "entry": "assets/characters/man-photoreal-fullbody-13.js",
+      "status": "partial",
       "bossReview": {
         "score": null,
         "notes": ""

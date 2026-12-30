@@ -950,13 +950,13 @@
     },
     {
       "id": "man-photoreal-fullbody-13",
-      "name": "Man, full body with textured skin, hair and clothes (batch 13)",
+      "name": "Man, full body with smooth skin, closed clothes and drawn eyes (batch 13)",
       "role": "Characters",
       "agent": "Mei",
       "batch": 13,
       "view": "3d",
       "entry": "assets/characters/man-photoreal-fullbody-13.js",
-      "description": "A fictional adult man on the free MakeHuman base body (CC0). Batch 13 adds a photo-based skin texture on the head, short hair, brows, a navy jacket, a white tee, blue jeans and white sneakers, all CC0 assets re-tinted to the reference photo. The eyes have a photo iris, a glossy cornea and a blinking lid. Status: partial, see the batch notes for what still looks fake. Poses: relaxed. Idle: breathing, weight shift, blinking and a head that looks at the viewer.",
+      "description": "A fictional adult man on the free MakeHuman base body (CC0). Skin colour is smooth per vertex from a reference photo. Clothes are closed shells: a navy jacket, blue trousers and white sneakers. Hair and brows are drawn strands. Eyes have a procedural iris, a clearcoat cornea and a blinking lid. Status: partial. The clothes are closed and the skin is smooth, but the face still reads as a 3D model, the eyes still look like balls on the face, and the trousers still read as a skirt from the front. Not realistic yet. Poses: relaxed. Idle: breathing, weight shift, blinking and a head that looks at the viewer.",
       "tags": [
         "character",
         "realistic",
@@ -1104,7 +1104,7 @@
     {
       "batch": 13,
       "date": "2026-12-29",
-      "summary": "Batch 13: one new piece, a full-body man on the ready-made 3D human base (man-photoreal-fullbody-13), with a licence fix to batch 11. The AGPLv3 clothes, hair and eyebrow files from batch 11 are removed from the repository (no force push). Batch 13 uses only CC0 inputs: the MakeHuman base body, the hm08 short hair, eyebrows, casual suit 05 (navy jacket and blue jeans), casual suit 06 (white tee) and shoes 05 (sneakers), all re-tinted to the reference photo colours. The skin colour is projected from the reference close-up photo onto one UV atlas, with a pore normal map, a roughness map, stubble and warm tints at the ears and nostrils. The eyes have a photo iris, a glossy cornea, a blinking lid and a lash row drawn in code. Status: partial. The viewer checks are in batches/batch-013-qa.json when generated. Boss review pending.",
+      "summary": "Batch 13: one piece, a full-body man on the ready-made 3D human base (man-photoreal-fullbody-13), and a licence fix to batch 11. The AGPLv3 clothes, hair and eyebrow files from batch 11 are removed from the repository (no force push). Built only from CC0 inputs (the MakeHuman base body, skeleton and skin weights) plus own-made parts: closed clothes shells cut from the body surface, hair strands and eyebrow strands written in code. The final build has no normal map and no body texture. The skin is one smooth colour sampled from the reference photo, stored per vertex. The eyes are drawn in code. Renders show: no blotches on the face, thin vertical shading lines still visible, closed jacket, jeans, sneakers with no holes, jeans still read as a skirt, eyes still read as balls on the face, hair sparse with loose spikes. Status: partial, not realistic yet. Automated QA passes with no errors (batches/batch-013-qa.json). Boss review pending.",
       "pieces": [
         "man-photoreal-fullbody-13"
       ]

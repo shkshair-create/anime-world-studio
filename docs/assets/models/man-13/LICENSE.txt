@@ -1,35 +1,24 @@
+
 Batch 13 model files (man-13) licence notes
 
-Every file in this folder comes from a CC0 1.0 Universal source (public domain dedication).
+Every file in this folder is either CC0 1.0 (public domain dedication) or made in this project.
 No GNU AGPLv3 file is used. Full CC0 text: LICENSE-CC0.txt in this folder.
 
-Base body (body.bin, skeleton.json, body_albedo.jpg, body_normal.jpg, body_roughness.jpg):
+Base body (body.bin, skeleton.json, body_roughness.jpg):
   MakeHuman base mesh (base.obj), young male macro target, default skeleton and skin weights.
   Source: https://github.com/makehumancommunity/makehuman (assets released as CC0).
-  The skin albedo, pore normal map and roughness map are generated in code from a reference
-  close-up image; the face colour is projected onto the body UVs.
+  body.col.bin holds the per-vertex skin colour, made in code from a reference close-up image.
+  body_roughness.jpg is a constant roughness map made in code.
 
-Hair (hair.bin, hair_albedo.png, hair_normal.jpg):
-  hm08 asset "short02" (hair/short02, short02.mhclo, short02_diffuse.png, short02_normal.png).
-  Its header says: "This asset was explicitly released as CC0 in september 2020."
-  Colour re-tinted in code. Pack: https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-mh_system_CC0.zip
-  Release page: https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/tag/CC0
+Jacket (jacket.bin, jacket.col.bin), jeans (jeans.bin, jeans.col.bin), sneakers (sneakers.bin, sneakers.col.bin):
+  Closed shells made in this project by offsetting the body surface (no MakeHuman clothes file is used).
+  The colours (.col.bin) are set in code.
 
-Eyebrows (eyebrows.bin, eyebrow_albedo.png):
-  hm08 asset "eyebrow001" (eyebrows/eyebrow001). Same CC0 header. Pack as above.
+Hair (hair.bin, hair.col.bin) and eyebrows (eyebrows.bin, eyebrows.col.bin):
+  Strands made in this project in code. No hair or eyebrow asset file is used.
 
-Jacket (jacket.bin, jacket_albedo.jpg, jacket_normal.jpg), jeans (jeans.bin, jeans_albedo.jpg):
-  hm08 asset "male_casualsuit05" (clothes/male_casualsuit05). Same CC0 header. Pack as above.
-  The jacket and jeans are split from this one file by code. Colour re-tinted in code.
+Eyes:
+  Drawn in code (sclera, iris, cornea, lids, lashes). No eye asset file is used.
+  The iris colour is sampled from the reference close-up image.
 
-Tee (tee.bin, tee_albedo.jpg, tee_normal.jpg):
-  hm08 asset "male_casualsuit06" (clothes/male_casualsuit06). Same CC0 header. Pack as above.
-
-Sneakers (sneakers.bin, sneaker_albedo.jpg):
-  hm08 asset "shoes05" (clothes/shoes05). Same CC0 header. Pack as above.
-
-Eyes (iris_L.jpg, iris_R.jpg):
-  Cropped from the reference close-up photo supplied for this project (a fictional AI-made man).
-  No real person's likeness is used.
-
-Eyelashes: no asset is used. The lashes are drawn in code (the CC0 eyelash file has no fitting data).
+No scan, photo or likeness of a real person is used. The reference close-up is an AI-made image of a fictional man.

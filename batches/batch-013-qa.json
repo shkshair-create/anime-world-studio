@@ -5,23 +5,23 @@
     "man-photoreal-fullbody-13": {
       "errors": [],
       "ready": true,
-      "previewBytes": 150452,
+      "previewBytes": 130464,
       "presetShots": [
         {
           "name": "overcast",
-          "bytes": 104177
+          "bytes": 77552
         },
         {
           "name": "golden-hour",
-          "bytes": 150452
+          "bytes": 130464
         },
         {
           "name": "neon-night",
-          "bytes": 86881
+          "bytes": 55141
         }
       ],
       "stats": {
-        "triangles": 58720,
+        "triangles": 86848,
         "materials": [
           "MeshPhysicalMaterial",
           "MeshStandardMaterial"
@@ -33,7 +33,7 @@
         "pieceId": "man-photoreal-fullbody-13",
         "qaErrors": []
       },
-      "ms": 136995
+      "ms": 74642
     }
   }
 }

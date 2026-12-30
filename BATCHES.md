@@ -244,15 +244,27 @@ Batch 12: one new piece, a head and face pass on the ready-made 3D human base (m
 
 ## Batch 13 (2026-12-29)
 
-Batch 13: one new piece, a full-body man on the ready-made 3D human base (man-photoreal-fullbody-13), with a licence fix to batch 11. The AGPLv3 clothes, hair and eyebrow files from batch 11 are removed from the repository (no force push). Batch 13 uses only CC0 inputs: the MakeHuman base body, the hm08 short hair, eyebrows, casual suit 05 (navy jacket and blue jeans), casual suit 06 (white tee) and shoes 05 (sneakers), all re-tinted to the reference photo colours. The skin colour is projected from the reference close-up photo onto one UV atlas, with a pore normal map, a roughness map, stubble and warm tints at the ears and nostrils. The eyes have a photo iris, a glossy cornea, a blinking lid and a lash row drawn in code. Status: partial. The viewer checks are in batches/batch-013-qa.json when generated. Boss review pending.
+Batch 13: one piece, a full-body man on the ready-made 3D human base (man-photoreal-fullbody-13), and a licence fix to batch 11. The AGPLv3 clothes, hair and eyebrow files from batch 11 are removed from the repository (no force push). Built only from CC0 inputs (the MakeHuman base body, skeleton and skin weights) plus own-made parts: closed clothes shells cut from the body surface, hair strands and eyebrow strands written in code. The earlier draft notes claimed a pore normal map, a photo iris, a glossy cornea, a blinking lid and projected skin texture. The final build does not use a normal map or a body texture. The skin is one smooth colour sampled from the reference photo, stored per vertex. The eyes are drawn in code.
+
+What the renders show (overcast preset, front, 3/4, side, back and face views):
+- The face has no blotches and no strong banding, but thin vertical shading lines still show.
+- The jacket, jeans and sneakers are closed shells with no holes.
+- The jeans still read as a long blue skirt from the front and 3/4 views, so the legs are not yet convincing.
+- The eyes still read as white balls with a grey iris. They look like sculpted spheres, not eyes in a socket.
+- Hair has loose spikes at the sides and is sparse.
+
+Status: Partial. Not realistic yet. Realistic eyes, eyelid and face need denser face geometry, and the legs need proper trouser shapes. Automated checks: headless QA passes with no errors (batches/batch-013-qa.json). Boss review pending.
 
 | Place | Agent | Role | Piece | Score | Automated | Boss review | Tier |
 |---|---|---|---|---|---|---|---|
-| 1 | Mei | Characters | Man, full body with textured skin, hair and clothes (batch 13) | 64 | 64 | pending | Not ranked yet (boss review pending) |
+| 1 | Mei | Characters | Man, full body with smooth skin, closed clothes and drawn eyes (batch 13) | pending re-score | QA pass | pending | Not ranked yet (boss review pending) |
 
 ### Needs rework
 
-- Mei: No PBR maps are declared. Fix: add a pbr block that lists the nine maps for each material. Normal strength is not declared as 0.8. Fix: set pbr.normalStrength to 0.8. Set original to true and license to MIT in the settings block.
+- Mei: The face shows thin vertical shading lines. Fix: denser face mesh or normal detail from a real map.
+- Mei: The eyes read as balls on the face. Fix: a real eye socket and eyelid geometry in the face mesh.
+- Mei: The jeans read as a skirt. Fix: separate leg shapes with a real crotch and per-leg trouser meshes.
+- Mei: Hair has loose spikes and sparse strands. Fix: denser strands with a proper scalp fall.
 
 ### Boss decisions
 

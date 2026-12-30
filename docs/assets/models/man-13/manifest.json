@@ -3,122 +3,83 @@
   {
    "name": "body",
    "file": "body.bin",
+   "colours": "body.col.bin",
    "vertices": 21833,
    "triangles": 36972,
    "kind": "skin",
-   "bytes": 1666312,
-   "texture": "body_albedo.jpg",
-   "normal": "body_normal.jpg",
+   "bytes": 1928308,
    "roughness": "body_roughness.jpg"
-  },
-  {
-   "name": "hair",
-   "file": "hair.bin",
-   "vertices": 737,
-   "triangles": 1160,
-   "kind": "hair",
-   "bytes": 55192,
-   "texture": "hair_albedo.png",
-   "normal": "hair_normal.jpg",
-   "colour": [
-    63,
-    54,
-    49
-   ]
-  },
-  {
-   "name": "eyebrows",
-   "file": "eyebrows.bin",
-   "vertices": 126,
-   "triangles": 192,
-   "kind": "hair",
-   "bytes": 9360,
-   "texture": "eyebrow_albedo.png",
-   "colour": [
-    34,
-    24,
-    20
-   ]
   },
   {
    "name": "jacket",
    "file": "jacket.bin",
-   "vertices": 3178,
-   "triangles": 4712,
+   "colours": "jacket.col.bin",
+   "vertices": 8282,
+   "triangles": 16416,
    "kind": "cloth",
-   "bytes": 234512,
-   "texture": "jacket_albedo.jpg",
-   "normal": "jacket_normal.jpg",
-   "colour": [
-    24,
-    26,
-    38
-   ]
+   "bytes": 760168
   },
   {
    "name": "jeans",
    "file": "jeans.bin",
-   "vertices": 670,
-   "triangles": 1118,
+   "colours": "jeans.col.bin",
+   "vertices": 4988,
+   "triangles": 9952,
    "kind": "cloth",
-   "bytes": 50936,
-   "texture": "jeans_albedo.jpg",
-   "colour": [
-    62,
-    92,
-    128
-   ]
-  },
-  {
-   "name": "tee",
-   "file": "tee.bin",
-   "vertices": 2648,
-   "triangles": 4758,
-   "kind": "cloth",
-   "bytes": 205384,
-   "texture": "tee_albedo.jpg",
-   "normal": "tee_normal.jpg",
-   "colour": [
-    200,
-    200,
-    206
-   ]
+   "bytes": 458608
   },
   {
    "name": "sneakers",
    "file": "sneakers.bin",
-   "vertices": 1744,
-   "triangles": 3064,
+   "colours": "sneakers.col.bin",
+   "vertices": 5760,
+   "triangles": 11168,
    "kind": "cloth",
-   "bytes": 134432,
-   "texture": "sneaker_albedo.jpg",
-   "colour": [
-    186,
-    184,
-    180
-   ]
+   "bytes": 525696
+  },
+  {
+   "name": "hair",
+   "file": "hair.bin",
+   "colours": "hair.col.bin",
+   "vertices": 2192,
+   "triangles": 1644,
+   "kind": "hair",
+   "bytes": 168784
+  },
+  {
+   "name": "eyebrows",
+   "file": "eyebrows.bin",
+   "colours": "eyebrows.col.bin",
+   "vertices": 1248,
+   "triangles": 936,
+   "kind": "hair",
+   "bytes": 96096
   }
  ],
  "units": "metres",
  "height": 1.8,
- "atlas": 1024,
+ "atlas": 512,
  "eyeOffset": {
   "L": [
    0.0,
    0.0,
-   0.20376
+   0.19973
   ],
   "R": [
    0.0,
    0.0,
-   0.20376
+   0.19973
   ]
  },
  "eyes": {
-  "irisRadius": 0.00522,
+  "irisRadius": 0.0052,
   "eyeRadius": 0.012,
-  "sclera": "#e4dfd6",
-  "K": 4979.1
+  "sclera": "#e6e1d8",
+  "irisColour": [
+   49,
+   41,
+   40
+  ]
  },
  "face": {
   "Ex": 0.0,
@@ -127,5 +88,5 @@
   "K": 4979.1,
   "jawFactor": 0.965
  },
- "note": "man-13: CC0 body (MakeHuman core) with CC0 hm08 hair, brows and clothes; lashes drawn in code. See LICENSE.txt."
+ "note": "man-13 (batch 13 rebuild): CC0 body (MakeHuman base). Clothes, hair and brows are made from the body mesh in code. No hm08 or AGPL file is used. See LICENSE.txt."
 }
